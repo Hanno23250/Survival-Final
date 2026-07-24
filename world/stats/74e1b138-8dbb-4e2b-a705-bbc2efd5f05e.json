@@ -1,0 +1,23 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:oak_leaves": 1,
+      "minecraft:birch_leaves": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 2995,
+      "minecraft:time_since_rest": 1177,
+      "minecraft:fall_one_cm": 1250,
+      "minecraft:walk_one_cm": 987,
+      "minecraft:total_world_time": 1177,
+      "minecraft:fly_one_cm": 1748,
+      "minecraft:damage_taken": 30,
+      "minecraft:crouch_one_cm": 186,
+      "minecraft:sneak_time": 80,
+      "minecraft:play_time": 1177,
+      "minecraft:jump": 44,
+      "minecraft:time_since_death": 1177
+    }
+  },
+  "DataVersion": 4671
+}
