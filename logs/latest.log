@@ -1,5 +1,7 @@
-[00:04:28] [main/INFO]: Loading Minecraft 1.21.11 with Fabric Loader 0.19.3
-[00:04:29] [main/INFO]: Loading 51 mods:
+[00:29:37] [main/INFO]: Loading Minecraft 1.21.11 with Fabric Loader 0.19.3
+[00:29:37] [main/INFO]: Loading 54 mods:
+	- carpet 1.4.194+v251223
+	- chunky 1.4.55
 	- fabric-api 0.141.5+1.21.11
 	   |-- fabric-api-base 1.0.5+4ebb5c083e
 	   |-- fabric-api-lookup-api-v1 1.6.114+20dc27073e
@@ -48,6 +50,7 @@
 	   \-- mixinextras 0.5.4
 	- java 21
 	- minecraft 1.21.11
+	- passivearmour 1.0.2
 	- squidserversitems 1.0.0-SNAPSHOT
 	   |-- com_squidservers_squidserversitems_engine-api 1.0.0-SNAPSHOT
 	   |-- com_squidservers_squidserversitems_engine-core 1.0.0-SNAPSHOT
@@ -62,93 +65,165 @@
 	   \-- polymer-virtual-entity 0.15.2+1.21.11
 	        \-- polymer-common 0.15.2+1.21.11
 	             \-- packet_tweaker 0.6.0+1.21.10
-[00:04:29] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/F:/Mc%20Server/MyMinecraftServer-copy/Survival/libraries/net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
-[00:04:29] [main/INFO]: Compatibility level set to JAVA_21
-[00:04:30] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.4).
-[00:04:40] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
-[00:04:43] [main/INFO]: Loaded 1488 recipes
-[00:04:43] [main/INFO]: Loaded 1584 advancements
-[00:04:43] [main/INFO]: Applied 0 biome modifications to 0 of 65 new biomes in 6.374 ms
-[00:04:43] [Server thread/INFO]: Starting minecraft server version 1.21.11
-[00:04:43] [Server thread/INFO]: Loading properties
-[00:04:43] [Server thread/INFO]: Default game type: SURVIVAL
-[00:04:43] [Server thread/INFO]: Generating keypair
-[00:04:43] [Server thread/INFO]: Starting Minecraft server on *:25565
-[00:04:44] [Server thread/WARN]: Failed to load operators list: 
-com.google.gson.JsonSyntaxException: java.io.EOFException: End of input at line 5 column 4 path $[1]
-	at knot//com.google.gson.Gson.fromJson(Gson.java:1379)
-	at knot//com.google.gson.Gson.fromJson(Gson.java:1259)
-	at knot//com.google.gson.Gson.fromJson(Gson.java:1197)
-	at knot//net.minecraft.class_3331.method_14630(class_3331.java:141)
-	at knot//net.minecraft.class_3174.method_13934(class_3174.java:73)
-	at knot//net.minecraft.class_3174.<init>(class_3174.java:26)
-	at knot//net.minecraft.class_3176.method_3823(class_3176.java:253)
-	at knot//net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:739)
+[00:29:37] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/F:/Mc%20Server/MyMinecraftServer-copy/Survival/libraries/net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[00:29:37] [main/INFO]: Compatibility level set to JAVA_17
+[00:29:37] [main/INFO]: Compatibility level set to JAVA_21
+[00:29:38] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.4).
+[00:29:49] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[00:29:53] [main/INFO]: Loaded 1488 recipes
+[00:29:53] [main/INFO]: Loaded 1584 advancements
+[00:29:53] [main/INFO]: Applied 0 biome modifications to 0 of 65 new biomes in 3.883 ms
+[00:29:53] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[00:29:53] [Server thread/INFO]: Loading properties
+[00:29:53] [Server thread/INFO]: Default game type: SURVIVAL
+[00:29:53] [Server thread/INFO]: Generating keypair
+[00:29:53] [Server thread/INFO]: Starting Minecraft server on *:25565
+[00:29:53] [Server thread/INFO]: Preparing level "world"
+[00:29:54] [Server thread/INFO]: Loading 0 persistent chunks...
+[00:29:54] [Server thread/INFO]: Preparing spawn area: 100%
+[00:29:54] [Server thread/INFO]: Time elapsed: 77 ms
+[00:29:54] [Server thread/INFO]: Done (0.841s)! For help, type "help"
+[00:29:54] [User Authenticator #1/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
+[00:29:55] [Server thread/INFO]: [Not Secure] [Server] SquidServers Setup Complete
+[00:29:59] [Server thread/INFO]: Hanno23250[/127.33.176.253:50219] logged in with entity id 72 at (12.41945298905922, 84.11865236311154, 3.970764540344394)
+[00:29:59] [Server thread/INFO]: Hanno23250 joined the game
+[00:30:11] [Server thread/INFO]: Incorrect argument for command
+[00:30:11] [Server thread/INFO]: ...anno23250 perm 2<--[HERE]
+[00:30:19] [Server thread/WARN]: Couldn't find profile with name: hanno223250
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Couldn't find any profile with name hanno223250
+	at knot//com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:103)
+	at knot//com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:56)
+	at knot//com.mojang.authlib.yggdrasil.YggdrasilGameProfileRepository.findProfileByName(YggdrasilGameProfileRepository.java:110)
+	at knot//net.minecraft.class_3312.method_14509(class_3312.java:75)
+	at knot//net.minecraft.class_3312.method_14515(class_3312.java:136)
+	at knot//net.minecraft.class_2191.method_9328(class_2191.java:66)
+	at knot//net.minecraft.class_2191.method_9330(class_2191.java:32)
+	at knot//net.minecraft.class_3083.method_13468(class_3083.java:33)
+	at knot//com.mojang.brigadier.context.ContextChain.runExecutable$mixinextras$wrapped$10(ContextChain.java:73)
+	at knot//com.mojang.brigadier.context.ContextChain.mixinextras$bridge$runExecutable$mixinextras$wrapped$10$11(ContextChain.java)
+	at knot//com.mojang.brigadier.context.ContextChain.wrapMethod$zkp000$fabric-entity-events-v1$onRunExecutable(ContextChain.java:1057)
+	at knot//com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java)
+	at knot//net.minecraft.class_8865.method_54416(class_8865.java:29)
+	at knot//net.minecraft.class_8865.execute(class_8865.java:13)
+	at knot//net.minecraft.class_8856.method_54405(class_8856.java:8)
+	at knot//net.minecraft.class_8847.method_54388$mixinextras$wrapped$8(class_8847.java:8)
+	at knot//net.minecraft.class_8847.mixinextras$bridge$method_54388$mixinextras$wrapped$8$9(class_8847.java)
+	at knot//net.minecraft.class_8847.wrapMethod$zko000$fabric-entity-events-v1$onExecute(class_8847.java:549)
+	at knot//net.minecraft.class_8847.method_54388(class_8847.java)
+	at knot//net.minecraft.class_8854.method_54390(class_8854.java:106)
+	at knot//net.minecraft.class_2170.method_54313(class_2170.java:430)
+	at knot//net.minecraft.class_2170.method_9249(class_2170.java:362)
+	at knot//net.minecraft.class_2170.method_44252(class_2170.java:348)
+	at knot//net.minecraft.class_3176.method_13941(class_3176.java:449)
+	at knot//net.minecraft.class_3176.method_61254(class_3176.java:439)
+	at knot//net.minecraft.server.MinecraftServer.method_3813(MinecraftServer.java:1156)
+	at knot//net.minecraft.server.MinecraftServer.method_3748(MinecraftServer.java:1016)
+	at knot//net.minecraft.class_3176.method_3748(class_3176.java:318)
+	at knot//net.minecraft.server.MinecraftServer.method_76677(MinecraftServer.java:1049)
+	at knot//net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:771)
 	at knot//net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:301)
 	at java.base/java.lang.Thread.run(Thread.java:1583)
-Caused by: java.io.EOFException: End of input at line 5 column 4 path $[1]
-	at knot//com.google.gson.stream.JsonReader.nextNonWhitespace(JsonReader.java:1605)
-	at knot//com.google.gson.stream.JsonReader.doPeek(JsonReader.java:590)
-	at knot//com.google.gson.stream.JsonReader.hasNext(JsonReader.java:538)
-	at knot//com.google.gson.internal.bind.JsonElementTypeAdapter.read(JsonElementTypeAdapter.java:95)
-	at knot//com.google.gson.internal.bind.JsonElementTypeAdapter.read(JsonElementTypeAdapter.java:35)
-	at knot//com.google.gson.internal.bind.TypeAdapters$32$1.read(TypeAdapters.java:915)
-	at knot//com.google.gson.Gson.fromJson(Gson.java:1358)
-	... 9 more
-[00:04:44] [Server thread/WARN]: Failed to load white-list: 
-com.google.gson.JsonSyntaxException: java.io.EOFException: End of input at line 9 column 4 path $[2]
-	at knot//com.google.gson.Gson.fromJson(Gson.java:1379)
-	at knot//com.google.gson.Gson.fromJson(Gson.java:1259)
-	at knot//com.google.gson.Gson.fromJson(Gson.java:1197)
-	at knot//net.minecraft.class_3331.method_14630(class_3331.java:141)
-	at knot//net.minecraft.class_3174.method_13936(class_3174.java:89)
-	at knot//net.minecraft.class_3174.<init>(class_3174.java:27)
-	at knot//net.minecraft.class_3176.method_3823(class_3176.java:253)
-	at knot//net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:739)
+[00:30:19] [Server thread/INFO]: That player does not exist
+[00:30:26] [Server thread/WARN]: Couldn't find profile with name: hanno223250
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Couldn't find any profile with name hanno223250
+	at knot//com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:103)
+	at knot//com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:56)
+	at knot//com.mojang.authlib.yggdrasil.YggdrasilGameProfileRepository.findProfileByName(YggdrasilGameProfileRepository.java:110)
+	at knot//net.minecraft.class_3312.method_14509(class_3312.java:75)
+	at knot//net.minecraft.class_3312.method_14515(class_3312.java:136)
+	at knot//net.minecraft.class_2191.method_9328(class_2191.java:66)
+	at knot//net.minecraft.class_2191.method_9330(class_2191.java:32)
+	at knot//net.minecraft.class_3083.method_13468(class_3083.java:33)
+	at knot//com.mojang.brigadier.context.ContextChain.runExecutable$mixinextras$wrapped$10(ContextChain.java:73)
+	at knot//com.mojang.brigadier.context.ContextChain.mixinextras$bridge$runExecutable$mixinextras$wrapped$10$11(ContextChain.java)
+	at knot//com.mojang.brigadier.context.ContextChain.wrapMethod$zkp000$fabric-entity-events-v1$onRunExecutable(ContextChain.java:1057)
+	at knot//com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java)
+	at knot//net.minecraft.class_8865.method_54416(class_8865.java:29)
+	at knot//net.minecraft.class_8865.execute(class_8865.java:13)
+	at knot//net.minecraft.class_8856.method_54405(class_8856.java:8)
+	at knot//net.minecraft.class_8847.method_54388$mixinextras$wrapped$8(class_8847.java:8)
+	at knot//net.minecraft.class_8847.mixinextras$bridge$method_54388$mixinextras$wrapped$8$9(class_8847.java)
+	at knot//net.minecraft.class_8847.wrapMethod$zko000$fabric-entity-events-v1$onExecute(class_8847.java:549)
+	at knot//net.minecraft.class_8847.method_54388(class_8847.java)
+	at knot//net.minecraft.class_8854.method_54390(class_8854.java:106)
+	at knot//net.minecraft.class_2170.method_54313(class_2170.java:430)
+	at knot//net.minecraft.class_2170.method_9249(class_2170.java:362)
+	at knot//net.minecraft.class_2170.method_44252(class_2170.java:348)
+	at knot//net.minecraft.class_3176.method_13941(class_3176.java:449)
+	at knot//net.minecraft.class_3176.method_61254(class_3176.java:439)
+	at knot//net.minecraft.server.MinecraftServer.method_3813(MinecraftServer.java:1156)
+	at knot//net.minecraft.server.MinecraftServer.method_3748(MinecraftServer.java:1016)
+	at knot//net.minecraft.class_3176.method_3748(class_3176.java:318)
+	at knot//net.minecraft.server.MinecraftServer.method_76677(MinecraftServer.java:1049)
+	at knot//net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:771)
 	at knot//net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:301)
 	at java.base/java.lang.Thread.run(Thread.java:1583)
-Caused by: java.io.EOFException: End of input at line 9 column 4 path $[2]
-	at knot//com.google.gson.stream.JsonReader.nextNonWhitespace(JsonReader.java:1605)
-	at knot//com.google.gson.stream.JsonReader.doPeek(JsonReader.java:590)
-	at knot//com.google.gson.stream.JsonReader.hasNext(JsonReader.java:538)
-	at knot//com.google.gson.internal.bind.JsonElementTypeAdapter.read(JsonElementTypeAdapter.java:95)
-	at knot//com.google.gson.internal.bind.JsonElementTypeAdapter.read(JsonElementTypeAdapter.java:35)
-	at knot//com.google.gson.internal.bind.TypeAdapters$32$1.read(TypeAdapters.java:915)
-	at knot//com.google.gson.Gson.fromJson(Gson.java:1358)
-	... 9 more
-[00:04:44] [Server thread/INFO]: Preparing level "world"
-[00:04:44] [Server thread/INFO]: Loading 0 persistent chunks...
-[00:04:44] [Server thread/INFO]: Preparing spawn area: 100%
-[00:04:44] [Server thread/INFO]: Time elapsed: 69 ms
-[00:04:44] [Server thread/INFO]: Done (0.568s)! For help, type "help"
-[00:04:45] [Server thread/INFO]: [Not Secure] [Server] SquidServers Setup Complete
-[00:05:01] [User Authenticator #1/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[00:05:01] [Server thread/INFO]: Disconnecting Hanno23250 (/127.33.176.253:57942): You are not white-listed on this server!
-[00:05:01] [Server thread/INFO]: Hanno23250 (/127.33.176.253:57942) lost connection: You are not white-listed on this server!
-[00:05:01] [Server thread/WARN]: handleDisconnection() called twice
-[00:05:44] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[00:05:58] [User Authenticator #2/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[00:05:58] [Server thread/INFO]: Disconnecting Hanno23250 (/127.33.176.253:56309): You are not white-listed on this server!
-[00:05:58] [Server thread/INFO]: Hanno23250 (/127.33.176.253:56309) lost connection: You are not white-listed on this server!
-[00:05:58] [Server thread/WARN]: handleDisconnection() called twice
-[00:06:05] [Server thread/INFO]: Added Hanno23250 to the whitelist
-[00:06:07] [Server thread/INFO]: Added Invis_Macer to the whitelist
-[00:06:16] [User Authenticator #3/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[00:06:17] [Server thread/INFO]: Made Hanno23250 a server operator
-[00:06:21] [Server thread/INFO]: Hanno23250[/127.33.176.253:57363] logged in with entity id 61 at (15.309013467998048, 77.0, 12.872947023233657)
-[00:06:22] [Server thread/INFO]: Hanno23250 joined the game
-[00:06:48] [Server thread/INFO]: [Hanno23250: Set own game mode to Creative Mode]
-[00:07:19] [Server thread/INFO]: [Hanno23250: Made Invis_Macer a server operator]
-[00:07:21] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[00:07:21] [Server thread/INFO]: Hanno23250 left the game
-[00:07:26] [Server thread/INFO]: Stopping the server
-[00:07:26] [Server thread/INFO]: Stopping server
-[00:07:26] [Server thread/INFO]: Saving players
-[00:07:26] [Server thread/INFO]: Saving worlds
-[00:07:26] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[00:07:26] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[00:07:26] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[00:07:26] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[00:07:26] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[00:07:26] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[00:07:26] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[00:30:26] [Server thread/INFO]: That player does not exist
+[00:30:31] [Server thread/INFO]: Made Hanno23250 a server operator
+[00:30:36] [Server thread/WARN]: Couldn't find profile with name: hanno223250
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Couldn't find any profile with name hanno223250
+	at knot//com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:103)
+	at knot//com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:56)
+	at knot//com.mojang.authlib.yggdrasil.YggdrasilGameProfileRepository.findProfileByName(YggdrasilGameProfileRepository.java:110)
+	at knot//net.minecraft.class_3312.method_14509(class_3312.java:75)
+	at knot//net.minecraft.class_3312.method_14515(class_3312.java:136)
+	at knot//net.minecraft.class_2191.method_9328(class_2191.java:66)
+	at knot//net.minecraft.class_2191.method_9330(class_2191.java:32)
+	at knot//net.minecraft.class_3083.method_13468(class_3083.java:33)
+	at knot//com.mojang.brigadier.context.ContextChain.runExecutable$mixinextras$wrapped$10(ContextChain.java:73)
+	at knot//com.mojang.brigadier.context.ContextChain.mixinextras$bridge$runExecutable$mixinextras$wrapped$10$11(ContextChain.java)
+	at knot//com.mojang.brigadier.context.ContextChain.wrapMethod$zkp000$fabric-entity-events-v1$onRunExecutable(ContextChain.java:1057)
+	at knot//com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java)
+	at knot//net.minecraft.class_8865.method_54416(class_8865.java:29)
+	at knot//net.minecraft.class_8865.execute(class_8865.java:13)
+	at knot//net.minecraft.class_8856.method_54405(class_8856.java:8)
+	at knot//net.minecraft.class_8847.method_54388$mixinextras$wrapped$8(class_8847.java:8)
+	at knot//net.minecraft.class_8847.mixinextras$bridge$method_54388$mixinextras$wrapped$8$9(class_8847.java)
+	at knot//net.minecraft.class_8847.wrapMethod$zko000$fabric-entity-events-v1$onExecute(class_8847.java:549)
+	at knot//net.minecraft.class_8847.method_54388(class_8847.java)
+	at knot//net.minecraft.class_8854.method_54390(class_8854.java:106)
+	at knot//net.minecraft.class_2170.method_54313(class_2170.java:430)
+	at knot//net.minecraft.class_2170.method_9249(class_2170.java:362)
+	at knot//net.minecraft.class_2170.method_44252(class_2170.java:348)
+	at knot//net.minecraft.class_3176.method_13941(class_3176.java:449)
+	at knot//net.minecraft.class_3176.method_61254(class_3176.java:439)
+	at knot//net.minecraft.server.MinecraftServer.method_3813(MinecraftServer.java:1156)
+	at knot//net.minecraft.server.MinecraftServer.method_3748(MinecraftServer.java:1016)
+	at knot//net.minecraft.class_3176.method_3748(class_3176.java:318)
+	at knot//net.minecraft.server.MinecraftServer.method_76677(MinecraftServer.java:1049)
+	at knot//net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:771)
+	at knot//net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:301)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[00:30:36] [Server thread/INFO]: That player does not exist
+[00:31:21] [Server thread/INFO]: [Hanno23250: Rule allowListingFakePlayers will now default to true]
+[00:31:44] [Server thread/INFO]: [Hanno23250: Rule carpets will now default to true]
+[00:32:18] [Server thread/INFO]: [Hanno23250: Rule allowSpawningOfflinePlayers will now default to true]
+[00:32:30] [Server thread/INFO]: [Hanno23250: Rule xpNoCooldown will now default to true]
+[00:33:09] [Server thread/INFO]: [Hanno23250: Made Hanno23250 no longer a server operator]
+[00:34:01] [Server thread/INFO]: Made Hanno23250 a server operator
+[00:34:25] [Server thread/INFO]: [Hanno23250: Rule stackableShulkerBoxes will now default to 16]
+[00:34:33] [Server thread/INFO]: [Hanno23250: Rule stackableShulkerBoxes will now default to false]
+[00:35:27] [Server thread/INFO]: [Hanno23250: commandPlayer: true, [Change permanently?]]
+[00:35:28] [Server thread/INFO]: [Hanno23250: Set own game mode to Survival Mode]
+[00:35:31] [Server thread/INFO]: [Hanno23250: Rule commandPlayer will now default to true]
+[00:35:32] [Server thread/INFO]: [Hanno23250: Rule commandPlayer will now default to true]
+[00:35:34] [Server thread/INFO]: [Hanno23250: Made Hanno23250 no longer a server operator]
+[00:36:06] [Server thread/INFO]: Made Hanno23250 a server operator
+[00:36:08] [Server thread/INFO]: [Hanno23250: Set own game mode to Creative Mode]
+[00:36:14] [Server thread/INFO]: [Hanno23250: Set own game mode to Survival Mode]
+[00:36:19] [Server thread/INFO]: [Hanno23250: Set own game mode to Creative Mode]
+[00:36:22] [Server thread/INFO]: [Hanno23250: Set own game mode to Survival Mode]
+[00:36:30] [Server thread/INFO]: Made Hanno23250 no longer a server operator
+[00:36:32] [Server thread/INFO]: Stopping the server
+[00:36:32] [Server thread/INFO]: Stopping server
+[00:36:32] [Server thread/INFO]: Saving players
+[00:36:32] [Server thread/INFO]: Hanno23250 lost connection: Server closed
+[00:36:32] [Server thread/INFO]: Hanno23250 left the game
+[00:36:32] [Server thread/INFO]: Saving worlds
+[00:36:32] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[00:36:32] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[00:36:32] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[00:36:32] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[00:36:32] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[00:36:32] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[00:36:32] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
