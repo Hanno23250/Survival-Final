@@ -1,0 +1,33 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:leaf_litter": 6,
+      "minecraft:wheat_seeds": 1
+    },
+    "minecraft:mined": {
+      "minecraft:leaf_litter": 2
+    },
+    "minecraft:used": {
+      "minecraft:leaf_litter": 3
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 888,
+      "minecraft:time_since_rest": 2227,
+      "minecraft:walk_one_cm": 3774,
+      "minecraft:total_world_time": 2227,
+      "minecraft:fly_one_cm": 1270,
+      "minecraft:crouch_one_cm": 176,
+      "minecraft:sneak_time": 47,
+      "minecraft:play_time": 2227,
+      "minecraft:damage_dealt": 90,
+      "minecraft:jump": 65,
+      "minecraft:time_since_death": 2227,
+      "minecraft:drop": 4
+    },
+    "minecraft:dropped": {
+      "minecraft:wheat_seeds": 1,
+      "minecraft:leaf_litter": 3
+    }
+  },
+  "DataVersion": 4671
+}

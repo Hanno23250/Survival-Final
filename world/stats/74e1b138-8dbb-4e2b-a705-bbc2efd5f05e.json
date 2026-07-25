@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:leaf_litter": 4
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 357,
+      "minecraft:total_world_time": 357,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 205,
+      "minecraft:play_time": 357,
+      "minecraft:time_since_death": 357
+    }
+  },
+  "DataVersion": 4671
+}
