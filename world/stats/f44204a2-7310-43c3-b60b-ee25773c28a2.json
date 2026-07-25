@@ -1,11 +1,17 @@
 {
   "stats": {
     "minecraft:custom": {
-      "minecraft:time_since_rest": 12642,
-      "minecraft:total_world_time": 12642,
-      "minecraft:leave_game": 1,
-      "minecraft:play_time": 12642,
-      "minecraft:time_since_death": 12642
+      "minecraft:time_since_rest": 59426,
+      "minecraft:total_world_time": 59426,
+      "minecraft:leave_game": 4,
+      "minecraft:damage_taken": 30,
+      "minecraft:play_time": 59426,
+      "minecraft:damage_dealt": 6,
+      "minecraft:time_since_death": 59426,
+      "minecraft:drop": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:oak_door": 1
     },
     "minecraft:picked_up": {
       "minecraft:oak_door": 1
