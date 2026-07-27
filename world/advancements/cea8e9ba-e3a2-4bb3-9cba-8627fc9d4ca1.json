@@ -1073,6 +1073,7 @@
   },
   "minecraft:adventure/kill_all_mobs": {
     "criteria": {
+      "minecraft:pillager": "2026-07-27 11:41:13 +0200",
       "minecraft:skeleton": "2026-07-25 18:54:54 +0200",
       "minecraft:enderman": "2026-07-26 03:02:58 +0200",
       "minecraft:spider": "2026-07-25 18:50:22 +0200",
@@ -2599,15 +2600,15 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/lime_stained_glass_pane_from_glass_pane": {
+  "minecraft:recipes/decorations/glow_item_frame": {
     "criteria": {
-      "has_glass_pane": "2026-07-27 00:51:58 +0200"
+      "has_item_frame": "2026-07-27 00:49:21 +0200"
     },
     "done": true
   },
-  "eg_invisible_frames:make_item_frame_invisible": {
+  "minecraft:recipes/decorations/lime_stained_glass_pane_from_glass_pane": {
     "criteria": {
-      "eg_invisible_frames:invisible_item_frame": "2026-07-27 00:52:12 +0200"
+      "has_glass_pane": "2026-07-27 00:51:58 +0200"
     },
     "done": true
   },
@@ -2620,12 +2621,6 @@
   "minecraft:recipes/decorations/blue_stained_glass_pane_from_glass_pane": {
     "criteria": {
       "has_glass_pane": "2026-07-27 00:51:58 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/glow_item_frame": {
-    "criteria": {
-      "has_item_frame": "2026-07-27 00:49:21 +0200"
     },
     "done": true
   },
@@ -2698,6 +2693,54 @@
   "minecraft:recipes/decorations/cyan_stained_glass_pane_from_glass_pane": {
     "criteria": {
       "has_glass_pane": "2026-07-27 00:51:58 +0200"
+    },
+    "done": true
+  },
+  "eg_invisible_frames:make_item_frame_invisible": {
+    "criteria": {
+      "eg_invisible_frames:invisible_item_frame": "2026-07-27 00:52:12 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/voluntary_exile": {
+    "criteria": {
+      "voluntary_exile": "2026-07-27 11:41:13 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_cobblestone_stairs_from_mossy_cobblestone_stonecutting": {
+    "criteria": {
+      "has_mossy_cobblestone": "2026-07-27 12:20:55 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_cobblestone_slab": {
+    "criteria": {
+      "has_mossy_cobblestone": "2026-07-27 12:20:55 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_cobblestone_stairs": {
+    "criteria": {
+      "has_mossy_cobblestone": "2026-07-27 12:20:55 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/mossy_cobblestone_wall": {
+    "criteria": {
+      "has_mossy_cobblestone": "2026-07-27 12:20:55 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_cobblestone_slab_from_mossy_cobblestone_stonecutting": {
+    "criteria": {
+      "has_mossy_cobblestone": "2026-07-27 12:20:55 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/mossy_cobblestone_wall_from_mossy_cobblestone_stonecutting": {
+    "criteria": {
+      "has_mossy_cobblestone": "2026-07-27 12:20:55 +0200"
     },
     "done": true
   },
