@@ -1,5 +1,5 @@
-[12:12:40] [main/INFO]: Loading Minecraft 1.21.11 with Fabric Loader 0.19.3
-[12:12:40] [main/INFO]: Loading 66 mods:
+[23:15:51] [main/INFO]: Loading Minecraft 1.21.11 with Fabric Loader 0.19.3
+[23:15:52] [main/INFO]: Loading 66 mods:
 	- carpet 1.4.194+v251223
 	- chunky 1.4.55
 	- cicada 0.14.3+1.21.9-1.21.10
@@ -77,62 +77,64 @@
 	   \-- polymer-virtual-entity 0.15.2+1.21.11
 	        \-- polymer-common 0.15.2+1.21.11
 	             \-- packet_tweaker 0.6.0+1.21.10
-[12:12:40] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/F:/Mc%20Server/MyMinecraftServer-copy/Survival/libraries/net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
-[12:12:40] [main/INFO]: Compatibility level set to JAVA_17
-[12:12:40] [main/INFO]: Compatibility level set to JAVA_21
-[12:12:40] [main/WARN]: Reference map 'eg_invisible_frames.refmap.json' for eg_invisible_frames.mixins.json could not be read. If this is a development environment you can ignore this message
-[12:12:40] [main/WARN]: Reference map 'eg_invisible_frames.refmap.json' for eg_invisible_frames.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
-[12:12:41] [main/WARN]: Error loading class: net/minecraft/class_12225$class_12226 (java.lang.ClassNotFoundException: net/minecraft/class_12225$class_12226)
-[12:12:41] [main/WARN]: @Mixin target net.minecraft.class_12225$class_12226 was not found owo.mixins.json:braid.ClickableStyleFinderAccessor from mod owo
-[12:12:41] [main/WARN]: Error loading class: net/minecraft/class_1921 (java.lang.ClassNotFoundException: net/minecraft/class_1921)
-[12:12:41] [main/WARN]: @Mixin target net.minecraft.class_1921 was not found owo.mixins.json:braid.RenderTypeInvoker from mod owo
-[12:12:41] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/LanguageReader (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/LanguageReader)
-[12:12:41] [main/WARN]: @Mixin target xyz.nucleoid.server.translations.impl.language.LanguageReader was not found owo.mixins.json:extension.json5.LanguageReaderMixin from mod owo
-[12:12:41] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage)
-[12:12:41] [main/WARN]: Error loading class: com/wildfire/render/GenderArmorLayer (java.lang.ClassNotFoundException: com/wildfire/render/GenderArmorLayer)
-[12:12:41] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.4).
-[12:12:46] [main/INFO]: eg_invisible_frames.mixins.json:access.HangingEntityAccess from mod eg_invisible_frames->@Accessor[FIELD_GETTER]::invisible_frames$getDirection()Lnet/minecraft/class_2940; should be static as its target is
-[12:12:50] [main/INFO]: [Invisible Frames]: Mod is loading in a Fabric environment!
-[12:12:50] [main/INFO]: My Seethenhagen factory makes 331 pounds of licorice per hour
-[12:12:52] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
-[12:12:57] [main/INFO]: Loaded 1488 recipes
-[12:12:57] [main/INFO]: Loaded 1585 advancements
-[12:12:57] [main/INFO]: Applied 0 biome modifications to 0 of 65 new biomes in 8.165 ms
-[12:12:57] [Server thread/INFO]: Starting minecraft server version 1.21.11
-[12:12:57] [Server thread/INFO]: Loading properties
-[12:12:57] [Server thread/INFO]: Default game type: SURVIVAL
-[12:12:57] [Server thread/INFO]: Generating keypair
-[12:12:57] [Server thread/INFO]: Starting Minecraft server on *:25565
-[12:12:58] [Server thread/INFO]: Preparing level "world"
-[12:12:58] [Server thread/INFO]: [CM] Loaded 6 settings from carpet.conf
-[12:12:58] [Server thread/INFO]: Loading 0 persistent chunks...
-[12:12:58] [Server thread/INFO]: Preparing spawn area: 100%
-[12:12:58] [Server thread/INFO]: Time elapsed: 67 ms
-[12:12:59] [Server thread/INFO]: Done (0.975s)! For help, type "help"
-[12:12:59] [Server thread/INFO]: [Not Secure] [Server] SquidServers Setup Complete
-[12:13:09] [User Authenticator #1/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[12:13:14] [Server thread/INFO]: Hanno23250[/127.35.49.250:64835] logged in with entity id 111 at (-454.3805895076561, 56.0, -703.535489217668)
-[12:13:14] [Server thread/INFO]: Hanno23250 joined the game
-[12:13:16] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2385ms or 47 ticks behind
-[12:16:46] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[12:16:46] [Server thread/INFO]: Hanno23250 left the game
-[12:17:02] [User Authenticator #2/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[12:17:06] [Server thread/INFO]: Hanno23250[/127.35.49.250:51541] logged in with entity id 1697 at (-455.3437023471709, 56.0, -715.5536906947113)
-[12:17:06] [Server thread/INFO]: Hanno23250 joined the game
-[12:18:59] [Server thread/INFO]: <Hanno23250> Hanno23250#
-[12:18:59] [Server thread/INFO]: [Hanno23250: Can only manipulate existing players]
-[12:19:01] [Server thread/INFO]: [Hanno23250: Can only manipulate existing players]
-[12:19:10] [Server thread/INFO]: [Hanno23250: Whitelisted players can only be spawned by operators]
-[12:21:15] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[12:21:15] [Server thread/INFO]: Hanno23250 left the game
-[12:21:20] [Server thread/INFO]: Stopping the server
-[12:21:20] [Server thread/INFO]: Stopping server
-[12:21:20] [Server thread/INFO]: Saving players
-[12:21:20] [Server thread/INFO]: Saving worlds
-[12:21:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[12:21:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[12:21:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[12:21:20] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[12:21:20] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[12:21:20] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[12:21:20] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[23:15:54] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/F:/Mc%20Server/MyMinecraftServer-copy/Survival/libraries/net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[23:15:59] [main/INFO]: Compatibility level set to JAVA_17
+[23:15:59] [main/INFO]: Compatibility level set to JAVA_21
+[23:15:59] [main/WARN]: Reference map 'eg_invisible_frames.refmap.json' for eg_invisible_frames.mixins.json could not be read. If this is a development environment you can ignore this message
+[23:15:59] [main/WARN]: Reference map 'eg_invisible_frames.refmap.json' for eg_invisible_frames.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[23:16:00] [main/WARN]: Error loading class: net/minecraft/class_12225$class_12226 (java.lang.ClassNotFoundException: net/minecraft/class_12225$class_12226)
+[23:16:00] [main/WARN]: @Mixin target net.minecraft.class_12225$class_12226 was not found owo.mixins.json:braid.ClickableStyleFinderAccessor from mod owo
+[23:16:00] [main/WARN]: Error loading class: net/minecraft/class_1921 (java.lang.ClassNotFoundException: net/minecraft/class_1921)
+[23:16:00] [main/WARN]: @Mixin target net.minecraft.class_1921 was not found owo.mixins.json:braid.RenderTypeInvoker from mod owo
+[23:16:00] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/LanguageReader (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/LanguageReader)
+[23:16:00] [main/WARN]: @Mixin target xyz.nucleoid.server.translations.impl.language.LanguageReader was not found owo.mixins.json:extension.json5.LanguageReaderMixin from mod owo
+[23:16:00] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage)
+[23:16:01] [main/WARN]: Error loading class: com/wildfire/render/GenderArmorLayer (java.lang.ClassNotFoundException: com/wildfire/render/GenderArmorLayer)
+[23:16:01] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.4).
+[23:16:13] [main/INFO]: eg_invisible_frames.mixins.json:access.HangingEntityAccess from mod eg_invisible_frames->@Accessor[FIELD_GETTER]::invisible_frames$getDirection()Lnet/minecraft/class_2940; should be static as its target is
+[23:16:18] [main/INFO]: [Invisible Frames]: Mod is loading in a Fabric environment!
+[23:16:18] [main/INFO]: I saw ppl complain that minor updates between big updates will ruin it for modders but I thought modders were very good and they can do what we do in a week so they should be ok with updating their mods to new versions in a day, right? :titantroll:
+[23:16:19] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[23:16:23] [main/INFO]: Loaded 1488 recipes
+[23:16:23] [main/INFO]: Loaded 1585 advancements
+[23:16:23] [main/INFO]: Applied 0 biome modifications to 0 of 65 new biomes in 1.468 ms
+[23:16:23] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[23:16:23] [Server thread/INFO]: Loading properties
+[23:16:23] [Server thread/INFO]: Default game type: SURVIVAL
+[23:16:23] [Server thread/INFO]: Generating keypair
+[23:16:23] [Server thread/INFO]: Starting Minecraft server on *:25565
+[23:16:23] [Server thread/INFO]: Preparing level "world"
+[23:16:23] [Server thread/INFO]: [CM] Loaded 6 settings from carpet.conf
+[23:16:24] [Server thread/INFO]: Loading 0 persistent chunks...
+[23:16:24] [Server thread/INFO]: Preparing spawn area: 100%
+[23:16:24] [Server thread/INFO]: Time elapsed: 65 ms
+[23:16:24] [Server thread/INFO]: Done (0.717s)! For help, type "help"
+[23:16:25] [Server thread/INFO]: [Not Secure] [Server] SquidServers Setup Complete
+[23:16:27] [User Authenticator #1/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
+[23:16:33] [Server thread/INFO]: Hanno23250[/127.35.49.250:50964] logged in with entity id 109 at (-437.31825655796774, 71.0, -724.3452855361536)
+[23:16:33] [Server thread/INFO]: Hanno23250 joined the game
+[23:16:35] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2119ms or 42 ticks behind
+[23:17:40] [Server thread/INFO]: Oraphium[local] logged in with entity id 681 at (-454.24009079041457, 56.0, -718.8677338555141)
+[23:17:40] [Server thread/INFO]: Oraphium joined the game
+[23:21:16] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
+[23:21:16] [Server thread/INFO]: Hanno23250 left the game
+[23:21:43] [User Authenticator #2/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
+[23:21:53] [Server thread/INFO]: Hanno23250[/127.35.49.250:65121] logged in with entity id 2293 at (-458.7287541935093, 56.0, -718.9853416553034)
+[23:21:53] [Server thread/INFO]: Hanno23250 joined the game
+[23:23:24] [Server thread/INFO]: Villager class_1646['Villager'/2328, l='ServerLevel[world]', x=-456.71, y=56.41, z=-712.93] died, message: 'Villager tried to swim in lava'
+[23:23:28] [Server thread/INFO]: Villager class_1646['Villager'/80, l='ServerLevel[world]', x=-453.14, y=56.19, z=-709.50] died, message: 'Villager burned to death'
+[23:26:31] [Server thread/INFO]: Oraphium lost connection: Killed
+[23:26:31] [Server thread/INFO]: Oraphium left the game
+[23:32:42] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
+[23:32:42] [Server thread/INFO]: Hanno23250 left the game
+[23:32:44] [Server thread/INFO]: Stopping the server
+[23:32:44] [Server thread/INFO]: Stopping server
+[23:32:44] [Server thread/INFO]: Saving players
+[23:32:44] [Server thread/INFO]: Saving worlds
+[23:32:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[23:32:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[23:32:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[23:32:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[23:32:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[23:32:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[23:32:44] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
