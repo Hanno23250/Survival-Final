@@ -1,24 +1,24 @@
 {
   "stats": {
+    "minecraft:killed_by": {
+      "minecraft:player": 7
+    },
     "minecraft:picked_up": {
       "minecraft:oak_door": 1
     },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 33506,
+      "minecraft:total_world_time": 356570,
+      "minecraft:leave_game": 23,
+      "minecraft:damage_taken": 1800,
+      "minecraft:play_time": 356570,
+      "minecraft:damage_dealt": 6,
+      "minecraft:deaths": 7,
+      "minecraft:time_since_death": 33506,
+      "minecraft:drop": 1
+    },
     "minecraft:dropped": {
       "minecraft:oak_door": 1
-    },
-    "minecraft:killed_by": {
-      "minecraft:player": 3
-    },
-    "minecraft:custom": {
-      "minecraft:time_since_rest": 151746,
-      "minecraft:total_world_time": 243230,
-      "minecraft:leave_game": 17,
-      "minecraft:damage_taken": 737,
-      "minecraft:play_time": 243230,
-      "minecraft:damage_dealt": 6,
-      "minecraft:deaths": 3,
-      "minecraft:time_since_death": 151746,
-      "minecraft:drop": 1
     }
   },
   "DataVersion": 4671
