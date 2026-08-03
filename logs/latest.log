@@ -1,224 +1,370 @@
-[14:29:21] [main/INFO]: Loading Minecraft 1.21.11 with Fabric Loader 0.19.3
-[14:29:22] [main/INFO]: Loading 66 mods:
-	- carpet 1.4.194+v251223
-	- chunky 1.4.55
-	- cicada 0.14.3+1.21.9-1.21.10
-	   \-- org_yaml_snakeyaml 2.2
-	- eg_invisible_frames 2.2.1
-	- fabric-api 0.141.5+1.21.11
-	   |-- fabric-api-base 1.0.5+4ebb5c083e
-	   |-- fabric-api-lookup-api-v1 1.6.114+20dc27073e
-	   |-- fabric-biome-api-v1 17.1.1+4fc5413f3e
-	   |-- fabric-block-api-v1 1.1.10+4ebb5c083e
-	   |-- fabric-block-view-api-v2 1.0.39+4ebb5c083e
-	   |-- fabric-command-api-v2 2.4.7+6b42a6003e
-	   |-- fabric-content-registries-v0 10.2.14+4fc5413f3e
-	   |-- fabric-convention-tags-v1 2.1.55+7f945d5b3e
-	   |-- fabric-convention-tags-v2 2.17.3+8ef948ba3e
-	   |-- fabric-crash-report-info-v1 0.3.23+4ebb5c083e
-	   |-- fabric-data-attachment-api-v1 1.8.48+eed0806f3e
-	   |-- fabric-data-generation-api-v1 23.5.0+88d7da613e
-	   |-- fabric-dimensions-v1 4.0.28+4fc5413f3e
-	   |-- fabric-entity-events-v1 3.1.1+1d0ab4303e
-	   |-- fabric-events-interaction-v0 4.1.1+3b89ecf63e
-	   |-- fabric-game-rule-api-v1 2.0.3+4fc5413f3e
-	   |-- fabric-item-api-v1 11.5.20+d0c46b9e3e
-	   |-- fabric-item-group-api-v1 4.2.36+4fc5413f3e
-	   |-- fabric-key-binding-api-v1 1.1.7+4fc5413f3e
-	   |-- fabric-lifecycle-events-v1 2.6.15+4ebb5c083e
-	   |-- fabric-loot-api-v2 3.0.73+3f89f5a53e
-	   |-- fabric-loot-api-v3 2.0.20+78c8b4663e
-	   |-- fabric-message-api-v1 6.1.12+4ebb5c083e
-	   |-- fabric-model-loading-api-v1 6.0.15+4fc5413f3e
-	   |-- fabric-networking-api-v1 5.1.6+6b6d71a53e
-	   |-- fabric-object-builder-api-v1 21.1.40+4fc5413f3e
-	   |-- fabric-particles-v1 4.2.12+4fc5413f3e
-	   |-- fabric-recipe-api-v1 8.2.4+4ebb5c083e
-	   |-- fabric-registry-sync-v0 6.2.6+1718722b3e
-	   |-- fabric-renderer-api-v1 8.0.3+f4ffd2e53e
-	   |-- fabric-renderer-indigo 5.0.3+f4ffd2e53e
-	   |-- fabric-rendering-fluids-v1 3.1.43+4ebb5c083e
-	   |-- fabric-rendering-v1 16.2.10+0290ad933e
-	   |-- fabric-resource-conditions-api-v1 5.0.35+4fc5413f3e
-	   |-- fabric-resource-loader-v0 3.3.4+4fc5413f3e
-	   |-- fabric-resource-loader-v1 1.0.10+78c8b4663e
-	   |-- fabric-screen-api-v1 3.1.7+4ebb5c083e
-	   |-- fabric-screen-handler-api-v1 1.3.162+4fc5413f3e
-	   |-- fabric-serialization-api-v1 1.0.5+4ebb5c083e
-	   |-- fabric-sound-api-v1 1.0.51+4fc5413f3e
-	   |-- fabric-tag-api-v1 1.3.0+88d7da613e
-	   |-- fabric-transfer-api-v1 6.0.25+4fc5413f3e
-	   \-- fabric-transitive-access-wideners-v1 7.1.0+014c8cec3e
-	- fabricloader 0.19.3
-	   \-- mixinextras 0.5.4
-	- java 21
-	- minecraft 1.21.11
-	- owo 0.13.0+1.21.11
-	   |-- blue_endless_jankson 1.2.2
-	   |-- com_github_kdl-org_kdl4j 1.0.1
-	   |-- io_wispforest_endec 0.1.12
-	   |-- io_wispforest_endec_gson 0.1.7
-	   |-- io_wispforest_endec_jankson 0.1.7
-	   \-- io_wispforest_endec_netty 0.1.6
-	- showmeyourskin 2.0.2+1.21.11
-	   |-- cardinal-components-base 7.3.0
-	   \-- cardinal-components-entity 7.3.0
-	- squidserversitems 1.0.0-SNAPSHOT
-	   |-- com_squidservers_squidserversitems_engine-api 1.0.0-SNAPSHOT
-	   |-- com_squidservers_squidserversitems_engine-core 1.0.0-SNAPSHOT
-	   |-- polymer-core 0.15.2+1.21.11
-	   |    |-- polymer-networking 0.15.2+1.21.11
-	   |    |    \-- polymer-common 0.15.2+1.21.11
-	   |    |         \-- packet_tweaker 0.6.0+1.21.10
-	   |    \-- polymer-registry-sync-manipulator 0.15.2+1.21.11
-	   |-- polymer-resource-pack 0.15.2+1.21.11
-	   |    \-- polymer-common 0.15.2+1.21.11
-	   |         \-- packet_tweaker 0.6.0+1.21.10
-	   \-- polymer-virtual-entity 0.15.2+1.21.11
-	        \-- polymer-common 0.15.2+1.21.11
-	             \-- packet_tweaker 0.6.0+1.21.10
-[14:29:23] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/F:/Mc%20Server/MyMinecraftServer-copy/Survival/libraries/net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
-[14:29:28] [main/INFO]: Compatibility level set to JAVA_17
-[14:29:28] [main/INFO]: Compatibility level set to JAVA_21
-[14:29:28] [main/WARN]: Reference map 'eg_invisible_frames.refmap.json' for eg_invisible_frames.mixins.json could not be read. If this is a development environment you can ignore this message
-[14:29:28] [main/WARN]: Reference map 'eg_invisible_frames.refmap.json' for eg_invisible_frames.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
-[14:29:30] [main/WARN]: Error loading class: net/minecraft/class_12225$class_12226 (java.lang.ClassNotFoundException: net/minecraft/class_12225$class_12226)
-[14:29:30] [main/WARN]: @Mixin target net.minecraft.class_12225$class_12226 was not found owo.mixins.json:braid.ClickableStyleFinderAccessor from mod owo
-[14:29:30] [main/WARN]: Error loading class: net/minecraft/class_1921 (java.lang.ClassNotFoundException: net/minecraft/class_1921)
-[14:29:30] [main/WARN]: @Mixin target net.minecraft.class_1921 was not found owo.mixins.json:braid.RenderTypeInvoker from mod owo
-[14:29:30] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/LanguageReader (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/LanguageReader)
-[14:29:30] [main/WARN]: @Mixin target xyz.nucleoid.server.translations.impl.language.LanguageReader was not found owo.mixins.json:extension.json5.LanguageReaderMixin from mod owo
-[14:29:30] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage)
-[14:29:30] [main/WARN]: Error loading class: com/wildfire/render/GenderArmorLayer (java.lang.ClassNotFoundException: com/wildfire/render/GenderArmorLayer)
-[14:29:30] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.4).
-[14:29:41] [main/INFO]: eg_invisible_frames.mixins.json:access.HangingEntityAccess from mod eg_invisible_frames->@Accessor[FIELD_GETTER]::invisible_frames$getDirection()Lnet/minecraft/class_2940; should be static as its target is
-[14:29:44] [main/INFO]: [Invisible Frames]: Mod is loading in a Fabric environment!
-[14:29:44] [main/INFO]: I bet DeetHunter will never see this one!
-[14:29:45] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
-[14:29:48] [main/INFO]: Loaded 1488 recipes
-[14:29:48] [main/INFO]: Loaded 1585 advancements
-[14:29:48] [main/INFO]: Applied 0 biome modifications to 0 of 65 new biomes in 1.663 ms
-[14:29:48] [Server thread/INFO]: Starting minecraft server version 1.21.11
-[14:29:48] [Server thread/INFO]: Loading properties
-[14:29:48] [Server thread/INFO]: Default game type: SURVIVAL
-[14:29:48] [Server thread/INFO]: Generating keypair
-[14:29:48] [Server thread/INFO]: Starting Minecraft server on *:25565
-[14:29:48] [Server thread/INFO]: Preparing level "world"
-[14:29:48] [Server thread/INFO]: [CM] Loaded 6 settings from carpet.conf
-[14:29:49] [Server thread/INFO]: Loading 0 persistent chunks...
-[14:29:49] [Server thread/INFO]: Preparing spawn area: 100%
-[14:29:49] [Server thread/INFO]: Time elapsed: 58 ms
-[14:29:49] [Server thread/INFO]: Done (0.635s)! For help, type "help"
-[14:29:50] [Server thread/INFO]: [Not Secure] [Server] SquidServers Setup Complete
-[14:29:53] [Server thread/INFO]: Hanno23250 (/127.33.176.253:53181) lost connection: Disconnected
-[14:29:54] [User Authenticator #1/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[14:30:05] [User Authenticator #2/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[14:30:11] [Server thread/INFO]: Hanno23250[/127.33.176.253:63421] logged in with entity id 129 at (-458.0638317454109, 57.166109260938214, -707.9363866970305)
-[14:30:11] [Server thread/INFO]: Hanno23250 joined the game
-[14:30:13] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2285ms or 45 ticks behind
-[14:34:56] [Server thread/INFO]: Hanno23250 has made the advancement [Minecraft: Trial(s) Edition]
-[14:37:03] [User Authenticator #3/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
-[14:37:09] [Server thread/INFO]: Invis_Macer[/127.135.160.199:62506] logged in with entity id 1655 at (-456.17967122867543, 56.0, -720.3729699609961)
-[14:37:09] [Server thread/INFO]: Invis_Macer joined the game
-[14:38:32] [Server thread/INFO]: Invis_Macer has made the advancement [Cover Me with Diamonds]
-[14:39:46] [Server thread/INFO]: Invis_Macer has made the advancement [What a Deal!]
-[14:40:53] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[14:40:53] [Server thread/INFO]: Hanno23250 left the game
-[14:41:02] [User Authenticator #4/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[14:41:06] [Server thread/INFO]: Hanno23250[/127.33.176.253:51512] logged in with entity id 2349 at (-458.5, 56.0, -727.5)
-[14:41:06] [Server thread/INFO]: Hanno23250 joined the game
-[14:41:15] [Server thread/INFO]: Oraphium[local] logged in with entity id 2370 at (-453.6995640736368, 56.0, -720.2298802959615)
-[14:41:16] [Server thread/INFO]: Oraphium joined the game
-[14:41:23] [Server thread/INFO]: Oraphium lost connection: Killed
-[14:41:23] [Server thread/INFO]: Oraphium left the game
-[14:53:33] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[14:53:33] [Server thread/INFO]: Hanno23250 left the game
-[14:53:43] [User Authenticator #5/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[14:53:46] [Server thread/INFO]: Hanno23250[/127.33.176.253:56883] logged in with entity id 5852 at (-456.4548498803499, 56.0, -727.0045611748006)
-[14:53:46] [Server thread/INFO]: Hanno23250 joined the game
-[14:59:34] [Server thread/INFO]: <Hanno23250> ʀᴇᴅᴇɴ?
-[15:02:09] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
-[15:02:09] [Server thread/INFO]: Invis_Macer left the game
-[15:03:52] [User Authenticator #6/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
-[15:04:01] [Server thread/INFO]: Invis_Macer[/127.135.160.199:55915] logged in with entity id 10197 at (-455.5081813810822, 56.0, -709.2138064453228)
-[15:04:01] [Server thread/INFO]: Invis_Macer joined the game
-[15:06:05] [Server thread/INFO]: <Hanno23250> ʀᴇᴅᴇɴ?
-[15:07:28] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[15:07:28] [Server thread/INFO]: Hanno23250 left the game
-[15:07:35] [User Authenticator #7/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[15:07:38] [Server thread/INFO]: Hanno23250[/127.33.176.253:52487] logged in with entity id 11467 at (-452.30000001192093, 56.0, -695.6999999880791)
-[15:07:38] [Server thread/INFO]: Hanno23250 joined the game
-[15:08:13] [Server thread/INFO]: [Hanno23250: Can only manipulate existing players]
-[15:08:15] [Server thread/INFO]: Oraphium[local] logged in with entity id 11710 at (-458.5, 56.6875, -725.5)
-[15:08:15] [Server thread/INFO]: Oraphium joined the game
-[15:08:25] [Server thread/INFO]: Oraphium was slain by Invis_Macer
-[15:08:25] [Server thread/INFO]: Oraphium lost connection: Oraphium died
-[15:08:25] [Server thread/INFO]: Oraphium left the game
-[15:11:16] [Server thread/INFO]: Villager class_1646['Villager'/338, l='ServerLevel[world]', x=-452.33, y=56.05, z=-695.51] died, message: 'Villager drowned'
-[15:14:55] [Server thread/INFO]: Villager class_1646['Librarian'/44, l='ServerLevel[world]', x=-460.68, y=56.04, z=-695.47] died, message: 'Librarian drowned'
-[15:30:15] [Server thread/INFO]: <Hanno23250> gib ems
-[15:30:28] [Server thread/INFO]: <Hanno23250> ggs
-[15:33:39] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
-[15:33:39] [Server thread/INFO]: Invis_Macer left the game
-[16:31:02] [Server thread/INFO]: Hanno23250 lost connection: Timed out
-[16:31:02] [Server thread/INFO]: Hanno23250 left the game
-[16:31:14] [User Authenticator #8/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[16:31:17] [Server thread/INFO]: Hanno23250[/127.33.176.253:53494] logged in with entity id 43053 at (-459.4514876276067, 56.0, -727.6540510132488)
-[16:31:17] [Server thread/INFO]: Hanno23250 joined the game
-[16:33:46] [Server thread/INFO]: Oraphium[local] logged in with entity id 44220 at (-453.63227064548033, 56.0, -720.4592659378982)
-[16:33:46] [Server thread/INFO]: Oraphium joined the game
-[16:52:16] [User Authenticator #9/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
-[16:52:21] [Server thread/INFO]: Invis_Macer[/127.135.160.199:61549] logged in with entity id 62116 at (-456.5283186560347, 56.0, -741.6999999880791)
-[16:52:21] [Server thread/INFO]: Invis_Macer joined the game
-[16:52:24] [Server thread/INFO]: <Hanno23250> ʙᴇᴡɴɴᴇᴛ
-[16:52:27] [Server thread/INFO]: <Invis_Macer> moin
-[16:59:13] [Server thread/INFO]: Invis_Macer lost connection: Timed out
-[16:59:13] [Server thread/INFO]: Invis_Macer left the game
-[16:59:20] [User Authenticator #10/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
-[16:59:26] [Server thread/INFO]: Invis_Macer[/127.135.160.199:55268] logged in with entity id 66493 at (-458.74128159788313, 56.1875, -713.6999999880791)
-[16:59:26] [Server thread/INFO]: Invis_Macer joined the game
-[17:01:41] [Server thread/INFO]: Oraphium lost connection: Killed
-[17:01:41] [Server thread/INFO]: Oraphium left the game
-[17:03:48] [Server thread/WARN]: Invis_Macer moved too quickly! -1.1893991497396996,0.12129684053919476,10.185971673906465
-[17:06:41] [Server thread/INFO]: Invis_Macer lost connection: Timed out
-[17:06:41] [Server thread/INFO]: Invis_Macer left the game
-[17:06:54] [User Authenticator #11/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
-[17:07:00] [Server thread/INFO]: Invis_Macer[/127.135.160.199:49675] logged in with entity id 70570 at (-465.69999998807907, 56.0, -717.8332796022421)
-[17:07:00] [Server thread/INFO]: Invis_Macer joined the game
-[17:07:52] [Server thread/INFO]: Invis_Macer lost connection: Timed out
-[17:07:52] [Server thread/INFO]: Invis_Macer left the game
-[17:08:50] [Server thread/INFO]: Hanno23250 has completed the challenge [Hot Tourist Destinations]
-[17:08:59] [User Authenticator #12/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
-[17:09:04] [Server thread/INFO]: Invis_Macer[/127.135.160.199:60368] logged in with entity id 71543 at (-459.56240978822143, 56.1875, -711.919822787623)
-[17:09:04] [Server thread/INFO]: Invis_Macer joined the game
-[17:12:15] [Server thread/INFO]: Invis_Macer lost connection: Timed out
-[17:12:15] [Server thread/INFO]: Invis_Macer left the game
-[17:13:22] [User Authenticator #13/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
-[17:13:26] [Server thread/INFO]: Invis_Macer[/127.135.160.199:51412] logged in with entity id 73827 at (-455.9029526706733, 56.0, -726.0214936341928)
-[17:13:26] [Server thread/INFO]: Invis_Macer joined the game
-[17:46:45] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[17:46:45] [Server thread/INFO]: Hanno23250 left the game
-[17:49:04] [User Authenticator #14/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[17:49:08] [Server thread/INFO]: Hanno23250[/127.33.176.253:57436] logged in with entity id 101402 at (-203.54850571199944, -40.82324072493576, -735.8809032019686)
-[17:49:08] [Server thread/INFO]: Hanno23250 joined the game
-[17:49:37] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[17:49:37] [Server thread/INFO]: Hanno23250 left the game
-[17:51:31] [User Authenticator #15/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[17:51:35] [Server thread/INFO]: Hanno23250[/127.33.176.253:53896] logged in with entity id 102595 at (-200.44531254264896, -42.2032643993313, -736.9768410068269)
-[17:51:35] [Server thread/INFO]: Hanno23250 joined the game
-[18:01:55] [Server thread/WARN]: Invis_Macer moved too quickly! -0.30650235865476816,1.1661092609382138,-10.172680638757015
-[18:02:41] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[18:02:41] [Server thread/INFO]: Hanno23250 left the game
-[18:02:42] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
-[18:02:42] [Server thread/INFO]: Invis_Macer left the game
-[18:02:49] [Server thread/INFO]: Stopping the server
-[18:02:49] [Server thread/INFO]: Stopping server
-[18:02:49] [Server thread/INFO]: Saving players
-[18:02:49] [Server thread/INFO]: Saving worlds
-[18:02:49] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[18:02:49] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[18:02:49] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[18:02:49] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[18:02:49] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[18:02:49] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[18:02:49] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[00:01:36] [Server thread/WARN]: Hanno23250 moved wrongly!
+[00:06:10] [Server thread/INFO]: Oraphium lost connection: Killed
+[00:06:10] [Server thread/INFO]: Oraphium left the game
+[00:08:04] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
+[00:08:04] [Server thread/INFO]: Invis_Macer left the game
+[00:08:39] [User Authenticator #23/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
+[00:08:44] [Server thread/INFO]: Invis_Macer[/127.200.165.142:59380] logged in with entity id 190647 at (2269.699999988079, 57.0, 6326.38898712267)
+[00:08:44] [Server thread/INFO]: Invis_Macer joined the game
+[00:13:50] [Server thread/INFO]: Unknown rule: playerNoToolDamage
+[00:13:53] [Server thread/INFO]: Unknown rule: playerNoToolDamage
+[00:14:06] [Server thread/INFO]: Made Hanno23250 a server operator
+[00:14:33] [Server thread/INFO]: Made Hanno23250 no longer a server operator
+[00:15:17] [Server thread/INFO]: Oraphium[local] logged in with entity id 191777 at (-457.30000001192093, 62.0, -724.6999999880791)
+[00:15:17] [Server thread/INFO]: Oraphium joined the game
+[00:15:48] [Server thread/INFO]: Oraphium was slain by Hanno23250
+[00:15:48] [Server thread/INFO]: Oraphium lost connection: Oraphium died
+[00:15:48] [Server thread/INFO]: Oraphium left the game
+[00:16:00] [Server thread/INFO]: [Hanno23250: Can only manipulate existing players]
+[00:16:03] [Server thread/INFO]: Oraphium[local] logged in with entity id 191980 at (-457.449454934933, 62.0, -724.6999999880791)
+[00:16:03] [Server thread/INFO]: Oraphium joined the game
+[00:17:37] [Server thread/INFO]: Hanno23250 has made the advancement [Withering Heights]
+[00:17:37] [Server thread/INFO]: Invis_Macer has made the advancement [Withering Heights]
+[00:26:54] [Server thread/INFO]: Oraphium lost connection: Killed
+[00:26:54] [Server thread/INFO]: Oraphium left the game
+[00:35:42] [Server thread/INFO]: Oraphium[local] logged in with entity id 204091 at (-457.3213540673832, 62.0, -724.6820322776513)
+[00:35:42] [Server thread/INFO]: Oraphium joined the game
+[00:36:11] [Server thread/INFO]: Oraphium lost connection: Killed
+[00:36:11] [Server thread/INFO]: Oraphium left the game
+[00:36:20] [Server thread/INFO]: Oraphium[local] logged in with entity id 204311 at (-457.30000001192093, 62.0, -724.6999999880791)
+[00:36:20] [Server thread/INFO]: Oraphium joined the game
+[00:36:49] [Server thread/INFO]: Oraphium was slain by Hanno23250
+[00:36:49] [Server thread/INFO]: Oraphium lost connection: Oraphium died
+[00:36:49] [Server thread/INFO]: Oraphium left the game
+[00:41:38] [Server thread/INFO]: Kicked Hanno23250: Kicked by an operator
+[00:41:38] [Server thread/INFO]: Hanno23250 lost connection: Kicked by an operator
+[00:41:38] [Server thread/INFO]: Hanno23250 left the game
+[00:43:27] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
+[00:43:27] [Server thread/INFO]: Invis_Macer left the game
+[00:44:17] [User Authenticator #24/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
+[00:44:21] [Server thread/INFO]: Hanno23250[/127.33.176.253:65010] logged in with entity id 206989 at (-455.1959373759603, 56.0, -726.5938506404614)
+[00:44:21] [Server thread/INFO]: Hanno23250 joined the game
+[00:44:29] [User Authenticator #25/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
+[00:44:34] [Server thread/INFO]: Invis_Macer[/127.200.165.142:61020] logged in with entity id 207283 at (-134.27453990883282, 60.43726341172627, -497.48695381917577)
+[00:44:34] [Server thread/INFO]: Invis_Macer joined the game
+[00:45:58] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
+[00:45:58] [Server thread/INFO]: Hanno23250 left the game
+[00:58:26] [User Authenticator #26/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
+[00:58:30] [Server thread/INFO]: Hanno23250[/127.33.176.253:65052] logged in with entity id 216777 at (-446.33128088628473, 64.16610926093821, -721.418796759473)
+[00:58:30] [Server thread/INFO]: Hanno23250 joined the game
+[00:59:46] [Server thread/WARN]: Hanno23250 moved wrongly!
+[01:00:15] [Server thread/INFO]: Invis_Macer has made the advancement [Sneak 100]
+[01:01:49] [Server thread/WARN]: Invis_Macer moved wrongly!
+[01:02:00] [Server thread/INFO]: Hanno23250 has made the advancement [Sneak 100]
+[01:14:29] [Server thread/INFO]: Hanno23250 has made the advancement [A Seedy Place]
+[01:17:27] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
+[01:17:27] [Server thread/INFO]: Invis_Macer left the game
+[01:17:40] [User Authenticator #27/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
+[01:17:45] [Server thread/INFO]: Invis_Macer[/127.200.165.142:49735] logged in with entity id 237771 at (-535.9174437215088, 131.0, -2118.410107404572)
+[01:17:45] [Server thread/INFO]: Invis_Macer joined the game
+[01:21:19] [Server thread/INFO]: Hanno23250 has made the advancement [The Parrots and the Bats]
+[01:25:44] [Server thread/INFO]: Oraphium[local] logged in with entity id 242737 at (-277.3819054375854, 86.0, -817.3560214882225)
+[01:25:44] [Server thread/INFO]: Oraphium joined the game
+[01:28:09] [Server thread/INFO]: Oraphium lost connection: Killed
+[01:28:09] [Server thread/INFO]: Oraphium left the game
+[01:29:02] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
+[01:29:02] [Server thread/INFO]: Hanno23250 left the game
+[01:29:15] [User Authenticator #28/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
+[01:29:28] [Server thread/INFO]: Hanno23250[/127.33.176.253:63192] logged in with entity id 246025 at (-277.69999998807907, 84.0, -823.4985587529009)
+[01:29:28] [Server thread/INFO]: Hanno23250 joined the game
+[01:37:20] [Server thread/INFO]: <Hanno23250> xaero-waypoint:Base:B:-442:64:-708:6:false:0:Internal-overworld
+[01:39:09] [Server thread/INFO]: <Invis_Macer> xaero-waypoint:Crepper Farm:C:241:63:-586:15:false:0:Internal-overworld
+[01:44:47] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
+[01:44:47] [Server thread/INFO]: Invis_Macer left the game
+[01:44:52] [User Authenticator #29/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
+[01:44:57] [Server thread/INFO]: Invis_Macer[/127.200.165.142:64951] logged in with entity id 258541 at (242.00640459240256, 63.0, -584.1969255393817)
+[01:44:57] [Server thread/INFO]: Invis_Macer joined the game
+[01:47:41] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
+[01:47:41] [Server thread/INFO]: Invis_Macer left the game
+[01:47:49] [User Authenticator #30/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
+[01:47:55] [Server thread/INFO]: Invis_Macer[/127.200.165.142:64974] logged in with entity id 260333 at (242.0304072068305, 63.0, -584.1173062674192)
+[01:47:55] [Server thread/INFO]: Invis_Macer joined the game
+[01:50:37] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (251.36050033569336, 63.875, -586.1826424598694) too far away from hit block class_2338{x=243, y=63, z=-587}.
+[01:50:38] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (252.27873516082764, 63.875, -586.4391630887985) too far away from hit block class_2338{x=244, y=63, z=-587}.
+[01:50:41] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (251.24830150604248, 63.875, -586.4042852520943) too far away from hit block class_2338{x=243, y=63, z=-587}.
+[01:51:26] [Server thread/INFO]: Oraphium[local] logged in with entity id 263816 at (-279.2770957709386, 87.0, -815.3582120862573)
+[01:51:26] [Server thread/INFO]: Oraphium joined the game
+[01:51:28] [Server thread/INFO]: <Hanno23250> xaero-waypoint:Base:B:-442:64:-708:6:false:0:Internal-overworld
+[01:53:18] [Server thread/WARN]: Hanno23250 moved wrongly!
+[01:54:05] [Server thread/INFO]: Oraphium lost connection: Killed
+[01:54:05] [Server thread/INFO]: Oraphium left the game
+[01:58:15] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
+[01:58:15] [Server thread/INFO]: Invis_Macer left the game
+[01:58:21] [User Authenticator #31/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
+[01:58:26] [Server thread/INFO]: Invis_Macer[/127.200.165.142:64751] logged in with entity id 269207 at (245.84326466495557, 64.875, -584.083173878873)
+[01:58:26] [Server thread/INFO]: Invis_Macer joined the game
+[02:05:53] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 274488 at (235.29511442940907, 71.0, -588.2712034670828)
+[02:05:53] [Server thread/INFO]: Iced_Storm joined the game
+[02:06:00] [Server thread/INFO]: Iced_Storm was speared by Hanno23250 using [ᴅöɴᴇʀꜱᴘɪᴇß]
+[02:06:00] [Server thread/INFO]: Iced_Storm lost connection: Iced_Storm died
+[02:06:00] [Server thread/INFO]: Iced_Storm left the game
+[02:07:26] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (285.1139945983887, 70.99000000953674, -582.8373770266771) too far away from hit block class_2338{x=245, y=70, z=-583}.
+[02:08:03] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (279.3128662109375, 70.99000000953674, -588.0933198928833) too far away from hit block class_2338{x=241, y=70, z=-589}.
+[02:08:15] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (279.5775604248047, 70.99000000953674, -588.1875) too far away from hit block class_2338{x=241, y=70, z=-589}.
+[02:09:21] [Server thread/INFO]: Oraphium[local] logged in with entity id 278728 at (41.69999998807907, 103.0, 0.5082835729398044)
+[02:09:21] [Server thread/INFO]: Oraphium joined the game
+[02:09:35] [Server thread/INFO]: Oraphium has made the advancement [Ice Bucket Challenge]
+[02:10:33] [Server thread/INFO]: Oraphium lost connection: Killed
+[02:10:33] [Server thread/INFO]: Oraphium left the game
+[02:10:35] [Server thread/INFO]: Oraphium[local] logged in with entity id 280088 at (41.27560752384587, 103.0, 3.23124649562319)
+[02:10:35] [Server thread/INFO]: Oraphium joined the game
+[02:10:52] [Server thread/INFO]: Oraphium lost connection: Killed
+[02:10:52] [Server thread/INFO]: Oraphium left the game
+[02:10:55] [Server thread/INFO]: Oraphium[local] logged in with entity id 280318 at (43.30000001192093, 103.0, 0.6531615126177586)
+[02:10:55] [Server thread/INFO]: Oraphium joined the game
+[02:10:59] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 280341 at (-455.3759786461594, 56.0, -726.037625746266)
+[02:10:59] [Server thread/INFO]: Iced_Storm joined the game
+[02:11:16] [Server thread/INFO]: Oraphium lost connection: Killed
+[02:11:16] [Server thread/INFO]: Oraphium left the game
+[02:11:18] [Server thread/INFO]: Oraphium[local] logged in with entity id 280592 at (43.43745175884488, 103.0, -2.606730461045995)
+[02:11:18] [Server thread/INFO]: Oraphium joined the game
+[02:11:25] [Server thread/INFO]: Oraphium lost connection: Killed
+[02:11:25] [Server thread/INFO]: Oraphium left the game
+[02:11:26] [Server thread/INFO]: Oraphium[local] logged in with entity id 280757 at (40.78749688385732, 103.0, 0.09525776643412821)
+[02:11:26] [Server thread/INFO]: Oraphium joined the game
+[02:11:34] [Server thread/WARN]: Invis_Macer moved too quickly! 16.970384808368458,-2.0955358638450576,5.226445265924781
+[02:11:52] [Server thread/INFO]: Oraphium was slain by Hanno23250
+[02:11:52] [Server thread/INFO]: Oraphium lost connection: Oraphium died
+[02:11:52] [Server thread/INFO]: Oraphium left the game
+[02:12:03] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
+[02:12:03] [Server thread/INFO]: Invis_Macer left the game
+[02:12:06] [Server thread/INFO]: Iced_Storm lost connection: Killed
+[02:12:06] [Server thread/INFO]: Iced_Storm left the game
+[02:12:10] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 281895 at (-457.20205484659493, 56.0, -726.393638509929)
+[02:12:10] [Server thread/INFO]: Iced_Storm joined the game
+[02:12:17] [User Authenticator #32/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
+[02:12:24] [Server thread/INFO]: Invis_Macer[/127.200.165.142:57953] logged in with entity id 282153 at (219.69715939301142, 60.20768480982322, -575.9892222678052)
+[02:12:24] [Server thread/INFO]: Invis_Macer joined the game
+[02:14:44] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (258.0, 71.0, -586.7913334965706) too far away from hit block class_2338{x=246, y=71, z=-587}.
+[02:16:45] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.5820732116699, 72.99000000953674, -575.30165797472) too far away from hit block class_2338{x=233, y=72, z=-576}.
+[02:16:45] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (274.29457092285156, 72.99000000953674, -575.2491016983986) too far away from hit block class_2338{x=234, y=72, z=-576}.
+[02:16:45] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (275.12993240356445, 72.99000000953674, -575.243636071682) too far away from hit block class_2338{x=235, y=72, z=-576}.
+[02:16:46] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (276.00121307373047, 72.99000000953674, -575.2317882180214) too far away from hit block class_2338{x=236, y=72, z=-576}.
+[02:16:46] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (277.2110786437988, 72.99000000953674, -575.2157419919968) too far away from hit block class_2338{x=237, y=72, z=-576}.
+[02:16:48] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (277.6542091369629, 72.99000000953674, -575.2756507396698) too far away from hit block class_2338{x=237, y=72, z=-576}.
+[02:16:50] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (277.0642890930176, 72.99000000953674, -575.4338667988777) too far away from hit block class_2338{x=237, y=72, z=-576}.
+[02:16:51] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (276.92052459716797, 72.99000000953674, -575.1659964323044) too far away from hit block class_2338{x=236, y=72, z=-576}.
+[02:16:51] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (275.98741912841797, 72.99000000953674, -575.3681724071503) too far away from hit block class_2338{x=235, y=72, z=-576}.
+[02:16:52] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (274.45581436157227, 72.99000000953674, -575.2111665606499) too far away from hit block class_2338{x=234, y=72, z=-576}.
+[02:16:52] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.9206848144531, 72.99000000953674, -575.3122490644455) too far away from hit block class_2338{x=233, y=72, z=-576}.
+[02:16:55] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.4196548461914, 72.99000000953674, -575.4849452972412) too far away from hit block class_2338{x=233, y=72, z=-576}.
+[02:16:57] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.11395263671875, 72.99000000953674, -576.3466494679451) too far away from hit block class_2338{x=233, y=72, z=-577}.
+[02:16:57] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.221435546875, 72.99000000953674, -578.2854763865471) too far away from hit block class_2338{x=233, y=72, z=-579}.
+[02:16:58] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.72917556762695, 72.99000000953674, -579.1004768610001) too far away from hit block class_2338{x=233, y=72, z=-580}.
+[02:16:58] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.5244827270508, 72.99000000953674, -580.1346461176872) too far away from hit block class_2338{x=233, y=72, z=-581}.
+[02:16:59] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.30045318603516, 72.99000000953674, -581.1447351574898) too far away from hit block class_2338{x=233, y=72, z=-582}.
+[02:16:59] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.30212783813477, 72.99000000953674, -582.2462900280952) too far away from hit block class_2338{x=233, y=72, z=-583}.
+[02:16:59] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.30391693115234, 72.99000000953674, -583.0728812813759) too far away from hit block class_2338{x=233, y=72, z=-584}.
+[02:16:59] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.30638122558594, 72.99000000953674, -584.1926431059837) too far away from hit block class_2338{x=233, y=72, z=-585}.
+[02:17:00] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.30823516845703, 72.99000000953674, -585.0342707633972) too far away from hit block class_2338{x=233, y=72, z=-586}.
+[02:17:00] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.3107109069824, 72.99000000953674, -586.1566961407661) too far away from hit block class_2338{x=233, y=72, z=-587}.
+[02:17:00] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.3093147277832, 72.99000000953674, -587.016836643219) too far away from hit block class_2338{x=233, y=72, z=-588}.
+[02:17:00] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.2979927062988, 72.99000000953674, -588.1502338647842) too far away from hit block class_2338{x=233, y=72, z=-589}.
+[02:17:00] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.2972221374512, 72.99000000953674, -589.2726257443428) too far away from hit block class_2338{x=233, y=72, z=-590}.
+[02:17:00] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.2972221374512, 72.99000000953674, -590.1144186854362) too far away from hit block class_2338{x=233, y=72, z=-591}.
+[02:17:01] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.2972221374512, 72.99000000953674, -591.2368091344833) too far away from hit block class_2338{x=233, y=72, z=-592}.
+[02:17:01] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.2972221374512, 72.99000000953674, -592.0786019563675) too far away from hit block class_2338{x=233, y=72, z=-593}.
+[02:17:01] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.29831314086914, 72.99000000953674, -593.2010081410408) too far away from hit block class_2338{x=233, y=72, z=-594}.
+[02:17:01] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.29943084716797, 72.99000000953674, -594.0428432822227) too far away from hit block class_2338{x=233, y=72, z=-595}.
+[02:17:01] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.91128158569336, 72.99000000953674, -595.1756201982498) too far away from hit block class_2338{x=233, y=72, z=-596}.
+[02:17:01] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (274.5489616394043, 72.99000000953674, -595.1341150403023) too far away from hit block class_2338{x=234, y=72, z=-596}.
+[02:17:01] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (274.6785087585449, 72.99000000953674, -594.9296590462327) too far away from hit block class_2338{x=234, y=72, z=-595}.
+[02:17:12] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
+[02:17:12] [Server thread/INFO]: Hanno23250 left the game
+[02:18:44] [User Authenticator #33/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
+[02:18:48] [Server thread/INFO]: Hanno23250[/127.33.176.253:50563] logged in with entity id 289845 at (234.03999190702407, 71.0625, -594.695175966264)
+[02:18:48] [Server thread/INFO]: Hanno23250 joined the game
+[02:19:02] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (291.1858139038086, 72.99000000953674, -595.261523604393) too far away from hit block class_2338{x=251, y=72, z=-596}.
+[02:19:04] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (292.18218994140625, 72.99000000953674, -595.5031674802303) too far away from hit block class_2338{x=252, y=72, z=-596}.
+[02:19:04] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (293.0202407836914, 72.99000000953674, -595.6328532397747) too far away from hit block class_2338{x=253, y=72, z=-596}.
+[02:20:07] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (275.52825927734375, 72.99000000953674, -595.3527590632439) too far away from hit block class_2338{x=235, y=72, z=-596}.
+[02:20:08] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (276.10395431518555, 72.99000000953674, -595.5601817667484) too far away from hit block class_2338{x=236, y=72, z=-596}.
+[02:21:31] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (275.26612091064453, 72.99000000953674, -595.9802784454077) too far away from hit block class_2338{x=235, y=72, z=-596}.
+[02:21:32] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (275.65343856811523, 72.99000000953674, -594.83285574615) too far away from hit block class_2338{x=235, y=72, z=-595}.
+[02:22:46] [Server thread/WARN]: Hanno23250 moved wrongly!
+[02:26:27] [Server thread/WARN]: Hanno23250 moved wrongly!
+[02:27:57] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (279.52725982666016, 72.99000000953674, -582.5575334727764) too far away from hit block class_2338{x=239, y=72, z=-583}.
+[02:28:09] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
+[02:28:09] [Server thread/INFO]: Hanno23250 left the game
+[02:36:44] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (282.03796005249023, 73.99000000953674, -581.0943812131882) too far away from hit block class_2338{x=244, y=73, z=-582}.
+[02:37:31] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (282.9822769165039, 73.99000000953674, -587.3608028292656) too far away from hit block class_2338{x=240, y=73, z=-588}.
+[02:37:35] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (290.00523376464844, 73.99000000953674, -585.6329064369202) too far away from hit block class_2338{x=246, y=73, z=-586}.
+[02:43:29] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2128ms or 42 ticks behind
+[02:44:01] [User Authenticator #34/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
+[02:44:05] [Server thread/INFO]: Hanno23250[/127.33.176.253:63692] logged in with entity id 304425 at (239.66703725478496, 73.0, -573.7945243180097)
+[02:44:05] [Server thread/INFO]: Hanno23250 joined the game
+[02:44:16] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
+[02:44:16] [Server thread/INFO]: Hanno23250 left the game
+[02:44:34] [User Authenticator #35/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
+[02:44:39] [Server thread/INFO]: Hanno23250[/127.33.176.253:63724] logged in with entity id 304769 at (234.00455570337184, 72.92159999847412, -573.5795566293621)
+[02:44:39] [Server thread/INFO]: Hanno23250 joined the game
+[02:44:43] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
+[02:44:43] [Server thread/INFO]: Hanno23250 left the game
+[02:44:54] [Server thread/INFO]: Nothing changed. The player is not an operator
+[02:44:57] [Server thread/INFO]: Iced_Storm was slain by Invis_Macer
+[02:44:57] [Server thread/INFO]: Iced_Storm lost connection: Iced_Storm died
+[02:44:57] [Server thread/INFO]: Iced_Storm left the game
+[02:45:05] [User Authenticator #36/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
+[02:45:07] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 305066 at (-456.69473955513075, 56.0, -726.559020505669)
+[02:45:07] [Server thread/INFO]: Iced_Storm joined the game
+[02:45:08] [Server thread/INFO]: Hanno23250[/127.33.176.253:54173] logged in with entity id 305100 at (227.61178836592543, 63.08576155122611, -572.4501902295599)
+[02:45:08] [Server thread/INFO]: Hanno23250 joined the game
+[02:45:32] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (273.610782623291, 75.99000000953674, -595.1584235429764) too far away from hit block class_2338{x=233, y=75, z=-596}.
+[02:49:16] [Worker-Main-24/ERROR]: Detected setBlock in a far chunk [20, 63], pos: class_2338{x=334, y=22, z=1022}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / minecraft:large_dripstone]
+[02:49:16] [Worker-Main-24/ERROR]: Detected setBlock in a far chunk [20, 63], pos: class_2338{x=334, y=22, z=1023}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / minecraft:large_dripstone]
+[02:49:16] [Worker-Main-24/ERROR]: Detected setBlock in a far chunk [20, 63], pos: class_2338{x=334, y=21, z=1023}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / minecraft:large_dripstone]
+[02:49:16] [Worker-Main-24/ERROR]: Detected setBlock in a far chunk [20, 63], pos: class_2338{x=334, y=20, z=1023}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / minecraft:large_dripstone]
+[02:49:16] [Worker-Main-24/ERROR]: Detected setBlock in a far chunk [20, 63], pos: class_2338{x=335, y=22, z=1022}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / minecraft:large_dripstone]
+[02:49:16] [Worker-Main-24/ERROR]: Detected setBlock in a far chunk [20, 63], pos: class_2338{x=335, y=22, z=1023}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / minecraft:large_dripstone]
+[02:49:16] [Worker-Main-24/ERROR]: Detected setBlock in a far chunk [20, 63], pos: class_2338{x=335, y=21, z=1023}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / minecraft:large_dripstone]
+[02:49:16] [Worker-Main-24/ERROR]: Detected setBlock in a far chunk [20, 63], pos: class_2338{x=335, y=20, z=1023}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / minecraft:large_dripstone]
+[02:49:16] [Worker-Main-24/ERROR]: Detected setBlock in a far chunk [21, 63], pos: class_2338{x=336, y=22, z=1022}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / minecraft:large_dripstone]
+[02:49:16] [Worker-Main-24/ERROR]: Detected setBlock in a far chunk [21, 63], pos: class_2338{x=336, y=22, z=1023}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / minecraft:large_dripstone]
+[02:49:16] [Worker-Main-24/ERROR]: Detected setBlock in a far chunk [21, 63], pos: class_2338{x=337, y=22, z=1023}, status: minecraft:features, currently generating: ResourceKey[minecraft:worldgen/placed_feature / minecraft:large_dripstone]
+[02:50:47] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (280.3866996765137, 75.99000000953674, -595.8193212896585) too far away from hit block class_2338{x=240, y=75, z=-596}.
+[02:54:35] [Server thread/WARN]: Hanno23250 moved wrongly!
+[02:55:08] [Server thread/WARN]: Hanno23250 moved wrongly!
+[02:55:26] [Server thread/WARN]: Hanno23250 moved wrongly!
+[02:57:53] [Server thread/INFO]: <Hanno23250> ᴅᴀᴀꜱ
+[03:01:23] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (285.4546585083008, 76.99000000953674, -582.8125) too far away from hit block class_2338{x=245, y=76, z=-583}.
+[03:01:24] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (284.6046485900879, 76.99000000953674, -582.8125) too far away from hit block class_2338{x=244, y=76, z=-583}.
+[03:04:22] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
+[03:04:22] [Server thread/INFO]: Hanno23250 left the game
+[03:04:31] [Server thread/INFO]: Unknown or incomplete command. See below for error
+[03:04:31] [Server thread/INFO]: playerr iced_storm kill<--[HERE]
+[03:04:38] [Server thread/INFO]: Iced_Storm lost connection: Killed
+[03:04:38] [Server thread/INFO]: Iced_Storm left the game
+[03:04:38] [Server thread/INFO]: Can only manipulate existing players
+[03:04:45] [User Authenticator #37/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
+[03:04:48] [Server thread/INFO]: Hanno23250[/127.33.176.253:62585] logged in with entity id 334369 at (-232.1796413167302, -49.0, -1153.6232175553162)
+[03:04:48] [Server thread/INFO]: Hanno23250 joined the game
+[03:05:13] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (251.0, 77.0, -587.2855635285378) too far away from hit block class_2338{x=240, y=77, z=-588}.
+[03:05:14] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (250.06009483337402, 77.0, -583.0) too far away from hit block class_2338{x=242, y=77, z=-583}.
+[03:05:14] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (251.30608367919922, 77.0, -583.0) too far away from hit block class_2338{x=243, y=77, z=-583}.
+[03:05:15] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (258.0, 77.0, -583.9921835148707) too far away from hit block class_2338{x=246, y=77, z=-584}.
+[03:05:15] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (258.0, 77.0, -584.0173169970512) too far away from hit block class_2338{x=246, y=77, z=-585}.
+[03:05:17] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (251.62179946899414, 77.0, -583.0) too far away from hit block class_2338{x=243, y=77, z=-583}.
+[03:05:31] [Server thread/WARN]: Hanno23250 moved wrongly!
+[03:08:23] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (279.7026023864746, 79.99000000953674, -581.0169098973274) too far away from hit block class_2338{x=241, y=79, z=-582}.
+[03:08:23] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (280.06822204589844, 79.99000000953674, -581.0791164636612) too far away from hit block class_2338{x=242, y=79, z=-582}.
+[03:16:37] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
+[03:16:37] [Server thread/INFO]: Invis_Macer left the game
+[03:16:47] [User Authenticator #38/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
+[03:16:52] [Server thread/INFO]: Invis_Macer[/127.200.165.142:58013] logged in with entity id 343197 at (242.04751219554836, 77.0625, -583.92109824758)
+[03:16:52] [Server thread/INFO]: Invis_Macer joined the game
+[03:17:27] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (280.2352523803711, 79.99000000953674, -588.1875) too far away from hit block class_2338{x=242, y=79, z=-589}.
+[03:17:28] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (279.3803901672363, 79.99000000953674, -588.1875) too far away from hit block class_2338{x=241, y=79, z=-589}.
+[03:21:00] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (258.0, 80.0, -586.3331958055496) too far away from hit block class_2338{x=246, y=80, z=-587}.
+[03:21:01] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (258.0, 80.0, -585.8096068799496) too far away from hit block class_2338{x=246, y=80, z=-586}.
+[03:28:49] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (279.30772399902344, 82.99000000953674, -588.0260654091835) too far away from hit block class_2338{x=241, y=82, z=-589}.
+[03:28:52] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (290.14635848999023, 82.99000000953674, -584.622997969389) too far away from hit block class_2338{x=246, y=82, z=-585}.
+[03:28:52] [Server thread/WARN]: Rejecting UseItemOnPacket from Invis_Macer: Location (290.06884384155273, 82.99000000953674, -585.0811740159988) too far away from hit block class_2338{x=246, y=82, z=-586}.
+[03:35:42] [Server thread/INFO]: Hanno23250 has made the advancement [Oh Shiny]
+[03:36:03] [Server thread/WARN]: Hanno23250 moved too quickly! 16.170817096551545,-7.479668198185536,1.348733540113301
+[03:36:06] [Server thread/WARN]: Invis_Macer moved too quickly! 2.1367280912363356,-9.72956724457589,1.588332851722953
+[03:36:35] [Server thread/WARN]: Hanno23250 moved wrongly!
+[03:54:02] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (243.625, 86.57446849346161, -591.5593518912792) too far away from hit block class_2338{x=243, y=85, z=-592}.
+[03:54:25] [Server thread/WARN]: Hanno23250 moved wrongly!
+[03:56:25] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
+[03:56:25] [Server thread/INFO]: Invis_Macer left the game
+[03:56:33] [User Authenticator #39/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
+[03:56:38] [Server thread/INFO]: Invis_Macer[/127.75.130.208:57558] logged in with entity id 361775 at (246.61907985392813, 86.0, -582.2317579683292)
+[03:56:38] [Server thread/INFO]: Invis_Macer joined the game
+[04:07:50] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 373955 at (243.30000001192093, 149.0, -585.3000000119209)
+[04:07:50] [Server thread/INFO]: Iced_Storm joined the game
+[04:08:22] [Server thread/INFO]: Iced_Storm was slain by Hanno23250 using [ᴅᴏʟᴘʜɪɴꜱ ɢʀᴀᴄᴇ]
+[04:08:22] [Server thread/INFO]: Iced_Storm lost connection: Iced_Storm died
+[04:08:22] [Server thread/INFO]: Iced_Storm left the game
+[04:09:04] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 374392 at (243.4923470261828, 149.0, -585.3000000119209)
+[04:09:04] [Server thread/INFO]: Iced_Storm joined the game
+[04:09:19] [Server thread/INFO]: Iced_Storm was slain by Hanno23250 using [ᴅᴏʟᴘʜɪɴꜱ ɢʀᴀᴄᴇ]
+[04:09:19] [Server thread/INFO]: Iced_Storm lost connection: Iced_Storm died
+[04:09:19] [Server thread/INFO]: Iced_Storm left the game
+[04:09:32] [Server thread/INFO]: <Hanno23250> ggs
+[04:09:51] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 375306 at (243.5, 149.0, -585.5)
+[04:09:51] [Server thread/INFO]: Iced_Storm joined the game
+[04:10:05] [Server thread/INFO]: Iced_Storm was smashed by Hanno23250 with [ᴅᴏʟᴘʜɪɴꜱ ɢʀᴀᴄᴇ]
+[04:10:06] [Server thread/INFO]: Iced_Storm lost connection: Iced_Storm died
+[04:10:06] [Server thread/INFO]: Iced_Storm left the game
+[04:10:13] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 375750 at (243.5, 149.0, -585.5)
+[04:10:13] [Server thread/INFO]: Iced_Storm joined the game
+[04:10:18] [Server thread/INFO]: [Hanno23250: Player Iced_Storm is already logged on]
+[04:10:26] [Server thread/INFO]: Iced_Storm was smashed by Hanno23250 with [ᴅᴏʟᴘʜɪɴꜱ ɢʀᴀᴄᴇ]
+[04:10:26] [Server thread/INFO]: Iced_Storm lost connection: Iced_Storm died
+[04:10:26] [Server thread/INFO]: Iced_Storm left the game
+[04:10:29] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 375806 at (243.5, 150.0, -585.5)
+[04:10:29] [Server thread/INFO]: Iced_Storm joined the game
+[04:10:35] [Server thread/INFO]: Iced_Storm was smashed by Hanno23250 with [ᴅᴏʟᴘʜɪɴꜱ ɢʀᴀᴄᴇ]
+[04:10:35] [Server thread/INFO]: Iced_Storm lost connection: Iced_Storm died
+[04:10:35] [Server thread/INFO]: Iced_Storm left the game
+[04:10:46] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 375892 at (243.5, 150.0, -585.5)
+[04:10:46] [Server thread/INFO]: Iced_Storm joined the game
+[04:10:55] [Server thread/INFO]: Iced_Storm was slain by Hanno23250
+[04:10:55] [Server thread/INFO]: Iced_Storm lost connection: Iced_Storm died
+[04:10:55] [Server thread/INFO]: Iced_Storm left the game
+[04:10:59] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 375931 at (243.5, 150.0, -585.5)
+[04:10:59] [Server thread/INFO]: Iced_Storm joined the game
+[04:11:12] [Server thread/INFO]: Iced_Storm was smashed by Hanno23250 with [ᴅᴏʟᴘʜɪɴꜱ ɢʀᴀᴄᴇ]
+[04:11:12] [Server thread/INFO]: Iced_Storm lost connection: Iced_Storm died
+[04:11:12] [Server thread/INFO]: Iced_Storm left the game
+[04:11:32] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 376068 at (243.3, 150.0, -586.3)
+[04:11:32] [Server thread/INFO]: Iced_Storm joined the game
+[04:11:41] [Server thread/INFO]: [Hanno23250: Player Iced_Storm is already logged on]
+[04:11:45] [Server thread/INFO]: Iced_Storm was smashed by Hanno23250 with [ᴅᴏʟᴘʜɪɴꜱ ɢʀᴀᴄᴇ]
+[04:11:45] [Server thread/INFO]: Iced_Storm lost connection: Iced_Storm died
+[04:11:45] [Server thread/INFO]: Iced_Storm left the game
+[04:11:49] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 376131 at (243.3, 149.0, -586.3)
+[04:11:49] [Server thread/INFO]: Iced_Storm joined the game
+[04:11:50] [Server thread/INFO]: [Hanno23250: Player Iced_Storm is already logged on]
+[04:12:08] [Server thread/INFO]: Iced_Storm was smashed by Hanno23250 with [ᴅᴏʟᴘʜɪɴꜱ ɢʀᴀᴄᴇ]
+[04:12:08] [Server thread/INFO]: Iced_Storm lost connection: Iced_Storm died
+[04:12:08] [Server thread/INFO]: Iced_Storm left the game
+[04:12:16] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 376249 at (243.3, 149.0, -586.3)
+[04:12:16] [Server thread/INFO]: Iced_Storm joined the game
+[04:12:23] [Server thread/INFO]: [Hanno23250: Player Iced_Storm is already logged on]
+[04:12:33] [Server thread/INFO]: Iced_Storm was smashed by Hanno23250 with [ᴅᴏʟᴘʜɪɴꜱ ɢʀᴀᴄᴇ]
+[04:12:33] [Server thread/INFO]: Iced_Storm lost connection: Iced_Storm died
+[04:12:33] [Server thread/INFO]: Iced_Storm left the game
+[04:12:48] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 376375 at (243.37, 149.0, -586.7)
+[04:12:48] [Server thread/INFO]: Iced_Storm joined the game
+[04:13:15] [Server thread/INFO]: Iced_Storm was smashed by Hanno23250 with [ᴅᴏʟᴘʜɪɴꜱ ɢʀᴀᴄᴇ]
+[04:13:15] [Server thread/INFO]: Iced_Storm lost connection: Iced_Storm died
+[04:13:15] [Server thread/INFO]: Iced_Storm left the game
+[04:13:49] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 376613 at (243.5, 149.0, -585.3)
+[04:13:49] [Server thread/INFO]: Iced_Storm joined the game
+[04:13:57] [Server thread/INFO]: Iced_Storm was slain by Hanno23250 using [ᴅᴏʟᴘʜɪɴꜱ ɢʀᴀᴄᴇ]
+[04:13:57] [Server thread/INFO]: Iced_Storm lost connection: Iced_Storm died
+[04:13:57] [Server thread/INFO]: Iced_Storm left the game
+[04:13:59] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 376655 at (243.5, 149.0, -585.3)
+[04:13:59] [Server thread/INFO]: Iced_Storm joined the game
+[04:14:11] [Server thread/INFO]: Iced_Storm was speared by Hanno23250 using [ᴅöɴᴇʀꜱᴘɪᴇß]
+[04:14:11] [Server thread/INFO]: Iced_Storm lost connection: Iced_Storm died
+[04:14:11] [Server thread/INFO]: Iced_Storm left the game
+[04:14:13] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 376726 at (243.5, 149.0, -585.3)
+[04:14:13] [Server thread/INFO]: Iced_Storm joined the game
+[04:14:17] [Server thread/INFO]: Iced_Storm was speared by Hanno23250 using [ᴅöɴᴇʀꜱᴘɪᴇß]
+[04:14:17] [Server thread/INFO]: Iced_Storm lost connection: Iced_Storm died
+[04:14:17] [Server thread/INFO]: Iced_Storm left the game
+[04:14:18] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 376752 at (243.5, 149.0, -585.3)
+[04:14:18] [Server thread/INFO]: Iced_Storm joined the game
+[04:14:46] [Server thread/INFO]: <Hanno23250> ./player Iced_Storm spawn at 243.5 149 -585.3
+[04:15:15] [Server thread/INFO]: Iced_Storm lost connection: Killed
+[04:15:15] [Server thread/INFO]: Iced_Storm left the game
+[04:15:26] [Server thread/INFO]: crepper[local] logged in with entity id 377013 at (243.5, 149.0, -585.3)
+[04:15:26] [Server thread/INFO]: crepper joined the game
+[04:15:45] [Server thread/INFO]: crepper lost connection: Killed
+[04:15:45] [Server thread/INFO]: crepper left the game
+[04:16:12] [Server thread/INFO]: <Invis_Macer> W
+[04:16:14] [Server thread/INFO]: Stopping the server
+[04:16:14] [Server thread/INFO]: Stopping server
+[04:16:14] [Server thread/INFO]: Saving players
+[04:16:14] [Server thread/INFO]: Invis_Macer lost connection: Server closed
+[04:16:14] [Server thread/INFO]: Invis_Macer left the game
+[04:16:14] [Server thread/INFO]: Saving worlds
+[04:16:14] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[04:16:14] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[04:16:14] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[04:16:14] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[04:16:14] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[04:16:14] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[04:16:14] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
