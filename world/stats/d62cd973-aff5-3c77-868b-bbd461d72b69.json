@@ -4,13 +4,13 @@
       "minecraft:player": 1
     },
     "minecraft:custom": {
-      "minecraft:time_since_rest": 1,
-      "minecraft:total_world_time": 79,
+      "minecraft:time_since_rest": 0,
+      "minecraft:total_world_time": 126,
       "minecraft:leave_game": 1,
-      "minecraft:damage_taken": 215,
-      "minecraft:play_time": 79,
+      "minecraft:damage_taken": 230,
+      "minecraft:play_time": 126,
       "minecraft:deaths": 1,
-      "minecraft:time_since_death": 1
+      "minecraft:time_since_death": 0
     }
   },
   "DataVersion": 4671

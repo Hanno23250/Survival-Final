@@ -7,6 +7,7 @@
   },
   "minecraft:adventure/adventuring_time": {
     "criteria": {
+      "minecraft:deep_ocean": "2026-08-03 14:27:45 +0200",
       "minecraft:cherry_grove": "2026-08-03 01:25:45 +0200",
       "minecraft:plains": "2026-07-25 19:29:06 +0200"
     },
