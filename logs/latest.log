@@ -1,5 +1,5 @@
-[08:47:02] [main/INFO]: Loading Minecraft 1.21.11 with Fabric Loader 0.19.3
-[08:47:02] [main/INFO]: Loading 66 mods:
+[20:56:45] [main/INFO]: Loading Minecraft 1.21.11 with Fabric Loader 0.19.3
+[20:56:46] [main/INFO]: Loading 66 mods:
 	- carpet 1.4.194+v251223
 	- chunky 1.4.55
 	- cicada 0.14.3+1.21.9-1.21.10
@@ -77,226 +77,78 @@
 	   \-- polymer-virtual-entity 0.15.2+1.21.11
 	        \-- polymer-common 0.15.2+1.21.11
 	             \-- packet_tweaker 0.6.0+1.21.10
-[08:47:02] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/McServer/MyMinecraftServer/libraries/net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
-[08:47:02] [main/INFO]: Compatibility level set to JAVA_17
-[08:47:02] [main/INFO]: Compatibility level set to JAVA_21
-[08:47:02] [main/WARN]: Reference map 'eg_invisible_frames.refmap.json' for eg_invisible_frames.mixins.json could not be read. If this is a development environment you can ignore this message
-[08:47:02] [main/WARN]: Reference map 'eg_invisible_frames.refmap.json' for eg_invisible_frames.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
-[08:47:03] [main/WARN]: Error loading class: net/minecraft/class_12225$class_12226 (java.lang.ClassNotFoundException: net/minecraft/class_12225$class_12226)
-[08:47:03] [main/WARN]: @Mixin target net.minecraft.class_12225$class_12226 was not found owo.mixins.json:braid.ClickableStyleFinderAccessor from mod owo
-[08:47:03] [main/WARN]: Error loading class: net/minecraft/class_1921 (java.lang.ClassNotFoundException: net/minecraft/class_1921)
-[08:47:03] [main/WARN]: @Mixin target net.minecraft.class_1921 was not found owo.mixins.json:braid.RenderTypeInvoker from mod owo
-[08:47:03] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/LanguageReader (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/LanguageReader)
-[08:47:03] [main/WARN]: @Mixin target xyz.nucleoid.server.translations.impl.language.LanguageReader was not found owo.mixins.json:extension.json5.LanguageReaderMixin from mod owo
-[08:47:03] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage)
-[08:47:03] [main/WARN]: Error loading class: com/wildfire/render/GenderArmorLayer (java.lang.ClassNotFoundException: com/wildfire/render/GenderArmorLayer)
-[08:47:03] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.4).
-[08:47:08] [main/INFO]: eg_invisible_frames.mixins.json:access.HangingEntityAccess from mod eg_invisible_frames->@Accessor[FIELD_GETTER]::invisible_frames$getDirection()Lnet/minecraft/class_2940; should be static as its target is
-[08:47:10] [main/INFO]: [Invisible Frames]: Mod is loading in a Fabric environment!
-[08:47:10] [main/INFO]: that's a CanPickUpLoot baby zombie, the most annoying thing ever. he runs around like crazy and picks up all your shit
-[08:47:11] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
-[08:47:12] [main/INFO]: Loaded 1488 recipes
-[08:47:12] [main/INFO]: Loaded 1585 advancements
-[08:47:13] [main/INFO]: Applied 0 biome modifications to 0 of 65 new biomes in 1.253 ms
-[08:47:13] [Server thread/INFO]: Starting minecraft server version 1.21.11
-[08:47:13] [Server thread/INFO]: Loading properties
-[08:47:13] [Server thread/INFO]: Default game type: SURVIVAL
-[08:47:13] [Server thread/INFO]: Generating keypair
-[08:47:13] [Server thread/INFO]: Starting Minecraft server on *:25565
-[08:47:13] [Server thread/INFO]: Preparing level "world"
-[08:47:13] [Server thread/INFO]: [CM] Loaded 6 settings from carpet.conf
-[08:47:13] [Server thread/INFO]: Loading 0 persistent chunks...
-[08:47:13] [Server thread/INFO]: Time elapsed: 2 ms
-[08:47:13] [Server thread/INFO]: Done (0.406s)! For help, type "help"
-[08:47:14] [Server thread/INFO]: [Not Secure] [Server] SquidServers Setup Complete
-[08:47:49] [User Authenticator #1/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
-[08:47:55] [Server thread/INFO]: Invis_Macer[/127.134.243.52:51575] logged in with entity id 17 at (-3367.699999988079, 194.0, 40.30000001192093)
-[08:47:56] [Server thread/INFO]: Invis_Macer joined the game
-[08:49:51] [Server thread/INFO]: Ominesbottle[local] logged in with entity id 972 at (-3366.4274226730295, 194.0, 41.67902213438202)
-[08:49:51] [Server thread/INFO]: Ominesbottle joined the game
-[09:05:43] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 15704 at (243.5, 149.0, -585.3)
-[09:05:43] [Server thread/INFO]: Iced_Storm joined the game
-[09:23:06] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
-[09:23:06] [Server thread/INFO]: Invis_Macer left the game
-[10:14:53] [User Authenticator #2/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
-[10:14:59] [Server thread/INFO]: Invis_Macer[/127.134.243.52:60260] logged in with entity id 98761 at (-455.66426289813097, 56.0, -727.2258744809012)
-[10:14:59] [Server thread/INFO]: Invis_Macer joined the game
-[10:15:17] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
-[10:15:17] [Server thread/INFO]: Invis_Macer left the game
-[10:44:09] [Server thread/INFO]: Invis_Macer (/127.134.243.52:60311) lost connection: Disconnected
-[10:44:18] [User Authenticator #3/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
-[10:44:24] [Server thread/INFO]: Invis_Macer[/127.134.243.52:60314] logged in with entity id 132651 at (-323.63572495868124, 62.0, -708.2895633775723)
-[10:44:24] [Server thread/INFO]: Invis_Macer joined the game
-[10:53:28] [Server thread/INFO]: Base[local] logged in with entity id 146531 at (-453.30000001192093, 56.0, -720.6379569868175)
-[10:53:28] [Server thread/INFO]: Base joined the game
-[10:54:24] [Server thread/INFO]: Ominesbottle lost connection: Killed
-[10:54:24] [Server thread/INFO]: Ominesbottle left the game
-[10:54:35] [Server thread/INFO]: Iced_Storm lost connection: Killed
-[10:54:35] [Server thread/INFO]: Iced_Storm left the game
-[10:54:44] [Server thread/INFO]: Base lost connection: Killed
-[10:54:44] [Server thread/INFO]: Base left the game
-[10:54:59] [Server thread/INFO]: Base[local] logged in with entity id 148495 at (-455.1296913177608, 56.0, -727.5910286881324)
-[10:54:59] [Server thread/INFO]: Base joined the game
-[10:55:04] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 148523 at (243.5, 149.0, -585.3)
-[10:55:04] [Server thread/INFO]: Iced_Storm joined the game
-[11:06:44] [Server thread/INFO]: Base lost connection: Killed
-[11:06:44] [Server thread/INFO]: Base left the game
-[11:06:46] [Server thread/INFO]: [Invis_Macer: Player Iced_Storm is already logged on]
-[11:06:54] [Server thread/INFO]: Iced_Storm lost connection: Killed
-[11:06:54] [Server thread/INFO]: Iced_Storm left the game
-[11:17:10] [Server thread/WARN]: Invis_Macer moved too quickly! 16.099429944149335,5.991275582623757,-5.023262559152499
-[11:31:54] [Server thread/WARN]: Invis_Macer moved wrongly!
-[11:32:00] [Server thread/WARN]: Invis_Macer moved wrongly!
-[11:40:00] [Server thread/INFO]: <Invis_Macer> w
-[11:50:36] [Server thread/WARN]: Invis_Macer moved wrongly!
-[11:52:22] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
-[11:52:22] [Server thread/INFO]: Invis_Macer left the game
-[11:52:37] [User Authenticator #4/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
-[11:52:42] [Server thread/INFO]: Invis_Macer[/127.134.243.52:59742] logged in with entity id 171746 at (-456.6779117777594, 56.0, -724.8846613614558)
-[11:52:42] [Server thread/INFO]: Invis_Macer joined the game
-[12:00:40] [Server thread/WARN]: Invis_Macer moved too quickly! 8.911824458341414,-4.668663092895784,1.728557998122028
-[12:01:08] [Server thread/WARN]: Invis_Macer moved too quickly! -1.093297252546563,10.138305561379237,0.11240606118735741
-[12:08:28] [Server thread/WARN]: Invis_Macer moved too quickly! -17.166630532498402,-2.560435377833983,-4.325137341345339
-[12:26:49] [Server thread/WARN]: Invis_Macer moved wrongly!
-[12:31:29] [Server thread/WARN]: Invis_Macer moved wrongly!
-[12:34:14] [Server thread/WARN]: Invis_Macer moved wrongly!
-[12:34:19] [Server thread/WARN]: Invis_Macer moved wrongly!
-[12:34:31] [Server thread/WARN]: Invis_Macer moved wrongly!
-[13:17:20] [Server thread/WARN]: Invis_Macer moved too quickly! 0.3182325470887122,-10.520231829824382,0.015141167728074834
-[13:19:36] [Server thread/WARN]: Invis_Macer moved too quickly! 0.8728340389286018,-10.082894515816804,-1.8011648489934942
-[13:23:38] [User Authenticator #5/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[13:23:41] [Server thread/INFO]: Hanno23250[/127.33.176.253:64463] logged in with entity id 203394 at (396.3540742081182, 140.58449894938576, -592.5662320732359)
-[13:23:41] [Server thread/INFO]: Hanno23250 joined the game
-[13:26:55] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 204031 at (243.5, 149.0, -585.3)
-[13:26:55] [Server thread/INFO]: Iced_Storm joined the game
-[13:26:57] [Server thread/WARN]: Invis_Macer moved too quickly! -18.338909257451462,-2.0817059671264104,-0.4183663085250373
-[13:27:01] [Server thread/WARN]: Invis_Macer moved too quickly! 16.45831374704366,1.1554861088321928,6.752798640455012
-[13:30:47] [Server thread/WARN]: Invis_Macer moved too quickly! 8.349200348032241,3.0660945761152902,4.674710576773691
-[13:30:50] [Server thread/WARN]: Invis_Macer moved too quickly! 17.339326389251312,5.208493824340252,1.3282393436260236
-[13:31:18] [Server thread/WARN]: Invis_Macer moved too quickly! 18.14700043631852,-2.5658718356388874,5.838041022087737
-[13:34:16] [Server thread/WARN]: Invis_Macer moved too quickly! 0.07357185901616958,-12.17111587272845,-0.11613731013676443
-[13:38:16] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[13:38:16] [Server thread/INFO]: Hanno23250 left the game
-[13:38:19] [User Authenticator #6/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[13:38:24] [Server thread/INFO]: Hanno23250[/127.33.176.253:58586] logged in with entity id 216102 at (389.423784475319, 160.0, -591.213362723689)
-[13:38:24] [Server thread/INFO]: Hanno23250 joined the game
-[13:43:02] [Server thread/WARN]: Invis_Macer moved too quickly! -4.566193578235925,8.819322105106522,2.9350110365537603
-[13:44:00] [Server thread/WARN]: Invis_Macer moved too quickly! -0.9632375380778058,-11.293920538254554,-1.5201018551091465
-[13:51:41] [Server thread/WARN]: Invis_Macer moved too quickly! 17.899407098173924,0.2962941225395639,2.0599113906480397
-[13:51:49] [Server thread/WARN]: Invis_Macer moved too quickly! 17.24245249759025,2.528859225834964,4.998024742684265
-[13:52:18] [Server thread/WARN]: Invis_Macer moved too quickly! -1.3965589406076333,-10.729463353206313,0.10266217871674144
-[13:55:28] [Server thread/WARN]: Invis_Macer moved too quickly! -2.2706153085068763,10.362798139533936,-0.7972551828813721
-[13:57:33] [Server thread/WARN]: Invis_Macer moved too quickly! -0.298009586391629,-9.967385094286414,3.54673888783077
-[13:58:08] [Server thread/WARN]: Invis_Macer moved too quickly! 16.756443583348755,-2.014765655571594,-8.195744334192796
-[13:58:48] [Server thread/WARN]: Invis_Macer moved too quickly! 10.763226162946012,5.429550853725459,-12.53602380762004
-[13:59:32] [Server thread/WARN]: Invis_Macer moved too quickly! 13.721451594335917,7.433528684035927,-8.024632016634996
-[14:01:06] [Server thread/INFO]: Bad_Omen[local] logged in with entity id 247317 at (-3366.5, 194.0, 41.5)
-[14:01:06] [Server thread/INFO]: Bad_Omen joined the game
-[14:02:17] [Server thread/WARN]: Invis_Macer moved too quickly! -0.20738053915579258,-9.330921515924917,-4.829405648193529
-[14:03:07] [Server thread/INFO]: Bad_Omen lost connection: Killed
-[14:03:07] [Server thread/INFO]: Bad_Omen left the game
-[14:04:15] [Server thread/WARN]: Invis_Macer moved wrongly!
-[14:12:36] [Server thread/WARN]: Invis_Macer moved too quickly! 14.294181632566506,-3.1476668475869474,-12.324594175436232
-[14:14:05] [Server thread/WARN]: Invis_Macer moved too quickly! -10.745162075095777,-2.222455365512772,-14.328903444234129
-[14:14:30] [Server thread/WARN]: Invis_Macer moved too quickly! 4.343555371603998,-17.69533019725614,-1.333354369276094
-[14:15:28] [Server thread/WARN]: Invis_Macer moved too quickly! 5.894375262780613,3.7014756331477656,-8.100327673390893
-[14:16:32] [Server thread/WARN]: Invis_Macer moved too quickly! 0.11791356168578204,-11.62161622671448,0.7314044978083984
-[14:16:54] [Server thread/WARN]: Invis_Macer moved too quickly! -0.009437252921998152,-2.6049345630640772,-19.189969418970577
-[14:17:12] [Server thread/WARN]: Invis_Macer moved too quickly! -3.660815810264012,-4.289177191211209,-17.082862980896607
-[14:18:26] [Server thread/WARN]: Invis_Macer moved too quickly! -8.369059219959581,2.067752456831954,7.275663975189673
-[14:18:52] [Server thread/WARN]: Invis_Macer moved too quickly! -2.800366528304494,-5.065623762160186,-17.119994253775076
-[14:19:41] [Server thread/WARN]: Invis_Macer moved too quickly! -13.46382872885306,1.9555808203271994,10.980524069115745
-[14:21:10] [Server thread/WARN]: Invis_Macer moved too quickly! -10.205907568250154,0.4960150311657685,15.334067028860773
-[14:22:00] [Server thread/WARN]: Invis_Macer moved too quickly! -0.8871363763341265,-1.349668737376021,18.53286072998617
-[14:22:48] [Server thread/WARN]: Invis_Macer moved too quickly! -0.44611120414748484,-6.30682078222344,16.396895978256907
-[14:23:12] [Server thread/WARN]: Invis_Macer moved too quickly! 1.727010307602768,-4.957287717886089,17.110017675416202
-[14:23:25] [Server thread/WARN]: Invis_Macer moved too quickly! -0.5506917294849529,2.2722734838851153,18.50153357357067
-[14:23:37] [Server thread/WARN]: Invis_Macer moved too quickly! -1.901635797476274,-1.634487516781391,18.148216604786285
-[14:23:46] [Server thread/WARN]: Invis_Macer moved too quickly! 0.5592591319549456,16.447849165733174,8.773486707715165
-[14:24:00] [Server thread/WARN]: Invis_Macer moved too quickly! -1.801281902298598,-2.695708135541892,18.09492309451889
-[14:24:23] [Server thread/WARN]: Invis_Macer moved too quickly! 2.7866770621272963,-7.171139510329581,17.005055915570665
-[14:24:47] [Server thread/WARN]: Invis_Macer moved too quickly! -1.8497907502977284,-2.828459124796666,18.245152751026126
-[14:25:04] [Server thread/WARN]: Invis_Macer moved too quickly! -3.792216231248233,7.010641750706327,15.760187060148837
-[14:25:14] [Server thread/WARN]: Invis_Macer moved too quickly! -2.443981421326697,10.70872717867978,16.161849121108844
-[14:26:17] [Server thread/WARN]: Invis_Macer moved too quickly! -1.9317532853748176,14.080638174522534,11.920417979447393
-[14:26:40] [Server thread/WARN]: Invis_Macer moved too quickly! -13.304646112556526,-5.298669300615657,11.813626869101881
-[14:26:46] [Server thread/WARN]: Invis_Macer moved too quickly! -2.3944735288784784,12.903846017438838,14.063955249300307
-[14:27:25] [Server thread/WARN]: Invis_Macer moved too quickly! -1.4318146805583467,-2.256564211122992,17.34005006289749
-[14:28:17] [Server thread/WARN]: Invis_Macer moved too quickly! -2.6457974118878838,-2.6438352450659295,18.713407759495453
-[14:28:27] [Server thread/WARN]: Invis_Macer moved too quickly! -7.6432682706919195,-14.815694306548096,7.589943045419204
-[14:28:29] [Server thread/WARN]: Invis_Macer moved too quickly! 0.0,-18.057010371654087,0.0
-[14:30:59] [Server thread/INFO]: Invis_Macer lost connection: Timed out
-[14:30:59] [Server thread/INFO]: Invis_Macer left the game
-[14:31:16] [User Authenticator #7/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
-[14:31:21] [Server thread/INFO]: Invis_Macer[/127.134.243.52:57063] logged in with entity id 325018 at (-494.93594783594847, 63.0, -716.3816794274256)
-[14:31:21] [Server thread/INFO]: Invis_Macer joined the game
-[14:40:05] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
-[14:40:05] [Server thread/INFO]: Invis_Macer left the game
-[14:49:40] [Server thread/WARN]: Hanno23250 moved wrongly!
-[14:50:46] [Server thread/INFO]: <Hanno23250> xaero-waypoint:Raid Farm:R:388:47:-621:8:false:0:External
-[14:50:49] [Server thread/INFO]: <Hanno23250> xaero-waypoint:Bad Omen Farm:O:-3368:89:40:7:false:0:External
-[14:50:52] [Server thread/INFO]: <Hanno23250> xaero-waypoint:End:E:1165:67:-927:14:false:0:External
-[14:50:55] [Server thread/INFO]: <Hanno23250> xaero-waypoint:Base:B:-442:64:-708:3:false:0:External
-[14:58:22] [Server thread/WARN]: Hanno23250 moved wrongly!
-[14:59:27] [Server thread/WARN]: Hanno23250 moved wrongly!
-[14:59:42] [Server thread/WARN]: Hanno23250 moved wrongly!
-[15:00:26] [Server thread/WARN]: Hanno23250 moved wrongly!
-[15:01:30] [Server thread/INFO]: Bad_Omen[local] logged in with entity id 358340 at (-3366.5, 194.0, 41.5)
-[15:01:30] [Server thread/INFO]: Bad_Omen joined the game
-[15:05:29] [Server thread/WARN]: Hanno23250 moved wrongly!
-[15:11:57] [Server thread/INFO]: Iced_Storm lost connection: Killed
-[15:11:57] [Server thread/INFO]: Iced_Storm left the game
-[15:13:58] [Server thread/WARN]: Hanno23250 moved wrongly!
-[15:14:02] [Server thread/WARN]: Hanno23250 moved wrongly!
-[15:15:17] [Server thread/WARN]: Hanno23250 moved wrongly!
-[15:19:43] [Server thread/WARN]: Hanno23250 moved wrongly!
-[15:21:23] [Server thread/WARN]: Hanno23250 moved wrongly!
-[15:22:58] [Server thread/WARN]: Hanno23250 moved wrongly!
-[15:24:28] [Server thread/INFO]: Bad_Omen lost connection: Killed
-[15:24:28] [Server thread/INFO]: Bad_Omen left the game
-[15:24:30] [Server thread/INFO]: Bad_Omen[local] logged in with entity id 382153 at (-3366.5, 194.0, 41.5)
-[15:24:30] [Server thread/INFO]: Bad_Omen joined the game
-[15:47:45] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[15:47:45] [Server thread/INFO]: Hanno23250 left the game
-[15:51:39] [User Authenticator #8/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[15:51:43] [Server thread/INFO]: Hanno23250[/127.33.176.253:57451] logged in with entity id 402789 at (392.03887754030717, 160.0, -590.5080663866071)
-[15:51:43] [Server thread/INFO]: Hanno23250 joined the game
-[16:00:26] [User Authenticator #9/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
-[16:00:31] [Server thread/INFO]: Invis_Macer[/127.134.243.52:53984] logged in with entity id 410337 at (-457.83850053581796, 56.0, -735.1501174438861)
-[16:00:31] [Server thread/INFO]: Invis_Macer joined the game
-[16:02:37] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[16:02:37] [Server thread/INFO]: Hanno23250 left the game
-[16:22:25] [User Authenticator #10/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[16:22:28] [Server thread/INFO]: Hanno23250[/127.33.176.253:49619] logged in with entity id 434116 at (391.42058498103876, 160.0, -592.9101235848931)
-[16:22:28] [Server thread/INFO]: Hanno23250 joined the game
-[16:31:48] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[16:31:48] [Server thread/INFO]: Hanno23250 left the game
-[16:36:39] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
-[16:36:39] [Server thread/INFO]: Invis_Macer left the game
-[17:34:58] [User Authenticator #11/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[17:35:01] [Server thread/INFO]: Hanno23250[/127.33.176.253:59004] logged in with entity id 480946 at (391.30000001192093, 171.5, -592.1927449221271)
-[17:35:01] [Server thread/INFO]: Hanno23250 joined the game
-[17:35:34] [User Authenticator #12/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
-[17:35:41] [Server thread/INFO]: Invis_Macer[/127.134.243.52:59010] logged in with entity id 482484 at (243.30000001192093, 149.0, -585.3000000119209)
-[17:35:41] [Server thread/INFO]: Invis_Macer joined the game
-[17:35:50] [Server thread/INFO]: Oraphium[local] logged in with entity id 482688 at (-453.30000001192093, 56.0, -724.2375000119209)
-[17:35:50] [Server thread/INFO]: Oraphium joined the game
-[17:36:28] [Server thread/INFO]: <Hanno23250> xaero-waypoint:Base N:B:-46:58:-89:18:false:0:External
-[17:36:31] [Server thread/INFO]: <Hanno23250> xaero-waypoint:Bad Omen Farm:R:-437:87:16:7:false:0:External
-[17:36:39] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
-[17:36:39] [Server thread/INFO]: Invis_Macer left the game
-[17:38:39] [Server thread/INFO]: Bad_Omen lost connection: Killed
-[17:38:39] [Server thread/INFO]: Bad_Omen left the game
-[17:38:40] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[17:38:40] [Server thread/INFO]: Hanno23250 left the game
-[18:19:20] [Server thread/INFO]: Stopping the server
-[18:19:20] [Server thread/INFO]: Stopping server
-[18:19:20] [Server thread/INFO]: Saving players
-[18:19:20] [Server thread/INFO]: Saving worlds
-[18:19:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[18:19:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[18:19:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[18:19:20] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[18:19:20] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[18:19:20] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[18:19:20] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[20:56:47] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/F:/Mc%20Server/MyMinecraftServer-copy/Survival/libraries/net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[20:56:52] [main/INFO]: Compatibility level set to JAVA_17
+[20:56:52] [main/INFO]: Compatibility level set to JAVA_21
+[20:56:53] [main/WARN]: Reference map 'eg_invisible_frames.refmap.json' for eg_invisible_frames.mixins.json could not be read. If this is a development environment you can ignore this message
+[20:56:53] [main/WARN]: Reference map 'eg_invisible_frames.refmap.json' for eg_invisible_frames.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[20:56:54] [main/WARN]: Error loading class: net/minecraft/class_12225$class_12226 (java.lang.ClassNotFoundException: net/minecraft/class_12225$class_12226)
+[20:56:54] [main/WARN]: @Mixin target net.minecraft.class_12225$class_12226 was not found owo.mixins.json:braid.ClickableStyleFinderAccessor from mod owo
+[20:56:54] [main/WARN]: Error loading class: net/minecraft/class_1921 (java.lang.ClassNotFoundException: net/minecraft/class_1921)
+[20:56:54] [main/WARN]: @Mixin target net.minecraft.class_1921 was not found owo.mixins.json:braid.RenderTypeInvoker from mod owo
+[20:56:54] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/LanguageReader (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/LanguageReader)
+[20:56:54] [main/WARN]: @Mixin target xyz.nucleoid.server.translations.impl.language.LanguageReader was not found owo.mixins.json:extension.json5.LanguageReaderMixin from mod owo
+[20:56:54] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage)
+[20:56:54] [main/WARN]: Error loading class: com/wildfire/render/GenderArmorLayer (java.lang.ClassNotFoundException: com/wildfire/render/GenderArmorLayer)
+[20:56:54] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.4).
+[20:57:06] [main/INFO]: eg_invisible_frames.mixins.json:access.HangingEntityAccess from mod eg_invisible_frames->@Accessor[FIELD_GETTER]::invisible_frames$getDirection()Lnet/minecraft/class_2940; should be static as its target is
+[20:57:10] [main/INFO]: [Invisible Frames]: Mod is loading in a Fabric environment!
+[20:57:10] [main/INFO]: DerGeistdesMatze - i will take the l
+[20:57:12] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[20:57:15] [main/INFO]: Loaded 1488 recipes
+[20:57:15] [main/INFO]: Loaded 1585 advancements
+[20:57:16] [main/INFO]: Applied 0 biome modifications to 0 of 65 new biomes in 2.907 ms
+[20:57:16] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[20:57:16] [Server thread/INFO]: Loading properties
+[20:57:16] [Server thread/INFO]: Default game type: SURVIVAL
+[20:57:16] [Server thread/INFO]: Generating keypair
+[20:57:16] [Server thread/INFO]: Starting Minecraft server on *:25565
+[20:57:16] [Server thread/INFO]: Preparing level "world"
+[20:57:16] [Server thread/INFO]: [CM] Loaded 6 settings from carpet.conf
+[20:57:18] [Server thread/INFO]: Loading 0 persistent chunks...
+[20:57:18] [Server thread/INFO]: Preparing spawn area: 100%
+[20:57:18] [Server thread/INFO]: Time elapsed: 201 ms
+[20:57:18] [Server thread/INFO]: Done (1.705s)! For help, type "help"
+[20:57:19] [Server thread/INFO]: [Not Secure] [Server] SquidServers Setup Complete
+[20:58:18] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[20:58:46] [User Authenticator #1/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
+[20:58:51] [Server thread/INFO]: Hanno23250[/127.33.176.253:61498] logged in with entity id 71 at (-3362.5905473172265, 66.0, 41.423443049037616)
+[20:58:51] [Server thread/INFO]: Hanno23250 joined the game
+[20:59:35] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
+[20:59:35] [Server thread/INFO]: Hanno23250 left the game
+[21:00:35] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[21:03:40] [User Authenticator #2/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
+[21:03:43] [Server thread/INFO]: Hanno23250[/127.33.176.253:50447] logged in with entity id 454 at (-3362.5905473172265, 66.0, 41.423443049037616)
+[21:03:44] [Server thread/INFO]: Hanno23250 joined the game
+[21:06:05] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
+[21:06:05] [Server thread/INFO]: Hanno23250 left the game
+[21:07:05] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[21:33:36] [User Authenticator #3/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
+[21:33:42] [Server thread/INFO]: Hanno23250[/127.33.176.253:53492] logged in with entity id 2066 at (-3307.078852184124, 123.3966298284073, 39.54575896410647)
+[21:33:42] [Server thread/INFO]: Hanno23250 joined the game
+[21:43:46] [Server thread/WARN]: Hanno23250 moved too quickly! 17.05473177096269,-2.0619334563634766,-3.297309075333601
+[21:46:54] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 10173 at (243.5, 149.0, -585.3)
+[21:46:54] [Server thread/INFO]: Iced_Storm joined the game
+[21:47:01] [Server thread/INFO]: Iced_Storm fell out of the world
+[21:47:01] [Server thread/INFO]: Iced_Storm lost connection: Iced_Storm died
+[21:47:01] [Server thread/INFO]: Iced_Storm left the game
+[21:59:40] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
+[21:59:40] [Server thread/INFO]: Hanno23250 left the game
+[22:00:40] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[22:28:23] [User Authenticator #4/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
+[22:28:27] [Server thread/INFO]: Hanno23250[/127.33.176.253:50878] logged in with entity id 19131 at (-454.89759329223807, 56.0, -726.461213141017)
+[22:28:27] [Server thread/INFO]: Hanno23250 joined the game
+[22:35:34] [Server thread/INFO]: Hanno23250 has reached the goal [The End... Again...]
+[22:38:19] [Server thread/WARN]: Hanno23250 moved too quickly! -9.661157905867197,1.1409371640881147,-19.040361394768894
+[22:38:28] [Server thread/INFO]: Hanno23250 has made the advancement [Free the End]
+[22:38:28] [Server thread/WARN]: Hanno23250 moved too quickly! 3.2389672221204897,1.2102545798206847,11.648416041018129
+[22:43:36] [Server thread/INFO]: Hanno23250 has completed the challenge [Great View From Up Here]
+[22:58:42] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
+[22:58:42] [Server thread/INFO]: Hanno23250 left the game
+[22:59:42] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[23:04:50] [User Authenticator #5/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
+[23:04:57] [Server thread/INFO]: Hanno23250[/127.33.176.253:64028] logged in with entity id 33048 at (-458.3042809323583, 56.0, -738.3494288257277)
+[23:04:57] [Server thread/INFO]: Hanno23250 joined the game
+[23:05:36] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
+[23:05:36] [Server thread/INFO]: Hanno23250 left the game
+[23:06:36] [Server thread/INFO]: Server empty for 60 seconds, pausing
