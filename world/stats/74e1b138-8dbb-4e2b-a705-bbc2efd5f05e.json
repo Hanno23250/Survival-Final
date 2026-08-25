@@ -1,16 +1,24 @@
 {
   "stats": {
     "minecraft:killed_by": {
-      "minecraft:player": 1
+      "minecraft:player": 3
     },
     "minecraft:custom": {
+      "minecraft:minecart_one_cm": 4308,
       "minecraft:time_since_rest": 1,
-      "minecraft:total_world_time": 777087,
-      "minecraft:leave_game": 15,
-      "minecraft:damage_taken": 460,
-      "minecraft:play_time": 777087,
-      "minecraft:deaths": 2,
-      "minecraft:time_since_death": 1
+      "minecraft:walk_one_cm": 1298,
+      "minecraft:leave_game": 18,
+      "minecraft:damage_taken": 1200,
+      "minecraft:play_time": 778341,
+      "minecraft:jump": 16,
+      "minecraft:time_since_death": 1,
+      "minecraft:sprint_one_cm": 1657,
+      "minecraft:fall_one_cm": 440,
+      "minecraft:total_world_time": 778341,
+      "minecraft:fly_one_cm": 5444,
+      "minecraft:crouch_one_cm": 24,
+      "minecraft:sneak_time": 15,
+      "minecraft:deaths": 4
     }
   },
   "DataVersion": 4671

@@ -1,5 +1,23 @@
 {
   "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 711,
+      "minecraft:time_since_rest": 60543,
+      "minecraft:walk_one_cm": 40,
+      "minecraft:total_world_time": 631168,
+      "minecraft:leave_game": 49,
+      "minecraft:damage_taken": 4838,
+      "minecraft:damage_dealt": 6,
+      "minecraft:play_time": 631168,
+      "minecraft:deaths": 18,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 60543,
+      "minecraft:drop": 9
+    },
+    "minecraft:used": {
+      "minecraft:diamond_pickaxe": 5964,
+      "minecraft:netherite_pickaxe": 29
+    },
     "minecraft:picked_up": {
       "minecraft:bookshelf": 17,
       "minecraft:netherrack": 64,
@@ -10,6 +28,13 @@
       "minecraft:stone": 28,
       "minecraft:diamond_pickaxe": 5
     },
+    "minecraft:mined": {
+      "minecraft:obsidian": 29,
+      "minecraft:stone": 5964
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 18
+    },
     "minecraft:dropped": {
       "minecraft:netherite_pickaxe": 1,
       "minecraft:obsidian": 29,
@@ -17,28 +42,6 @@
       "minecraft:diamond_pickaxe": 3,
       "minecraft:oak_door": 1,
       "minecraft:bookshelf": 17
-    },
-    "minecraft:mined": {
-      "minecraft:obsidian": 29,
-      "minecraft:stone": 5964
-    },
-    "minecraft:custom": {
-      "minecraft:time_since_rest": 52197,
-      "minecraft:total_world_time": 622822,
-      "minecraft:leave_game": 47,
-      "minecraft:damage_taken": 4838,
-      "minecraft:damage_dealt": 6,
-      "minecraft:play_time": 622822,
-      "minecraft:deaths": 18,
-      "minecraft:time_since_death": 52197,
-      "minecraft:drop": 9
-    },
-    "minecraft:used": {
-      "minecraft:diamond_pickaxe": 5964,
-      "minecraft:netherite_pickaxe": 29
-    },
-    "minecraft:killed_by": {
-      "minecraft:player": 18
     }
   },
   "DataVersion": 4671
