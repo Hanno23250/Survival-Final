@@ -1,5 +1,5 @@
-[21:29:37] [main/INFO]: Loading Minecraft 1.21.11 with Fabric Loader 0.19.3
-[21:29:38] [main/INFO]: Loading 66 mods:
+[10:25:51] [main/INFO]: Loading Minecraft 1.21.11 with Fabric Loader 0.19.3
+[10:25:51] [main/INFO]: Loading 66 mods:
 	- carpet 1.4.194+v251223
 	- chunky 1.4.55
 	- cicada 0.14.3+1.21.9-1.21.10
@@ -77,151 +77,105 @@
 	   \-- polymer-virtual-entity 0.15.2+1.21.11
 	        \-- polymer-common 0.15.2+1.21.11
 	             \-- packet_tweaker 0.6.0+1.21.10
-[21:29:38] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/F:/Mc%20Server/MyMinecraftServer-copy/Survival/libraries/net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
-[21:29:38] [main/INFO]: Compatibility level set to JAVA_17
-[21:29:38] [main/INFO]: Compatibility level set to JAVA_21
-[21:29:38] [main/WARN]: Reference map 'eg_invisible_frames.refmap.json' for eg_invisible_frames.mixins.json could not be read. If this is a development environment you can ignore this message
-[21:29:38] [main/WARN]: Reference map 'eg_invisible_frames.refmap.json' for eg_invisible_frames.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
-[21:29:38] [main/WARN]: Error loading class: net/minecraft/class_12225$class_12226 (java.lang.ClassNotFoundException: net/minecraft/class_12225$class_12226)
-[21:29:38] [main/WARN]: @Mixin target net.minecraft.class_12225$class_12226 was not found owo.mixins.json:braid.ClickableStyleFinderAccessor from mod owo
-[21:29:38] [main/WARN]: Error loading class: net/minecraft/class_1921 (java.lang.ClassNotFoundException: net/minecraft/class_1921)
-[21:29:38] [main/WARN]: @Mixin target net.minecraft.class_1921 was not found owo.mixins.json:braid.RenderTypeInvoker from mod owo
-[21:29:38] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/LanguageReader (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/LanguageReader)
-[21:29:38] [main/WARN]: @Mixin target xyz.nucleoid.server.translations.impl.language.LanguageReader was not found owo.mixins.json:extension.json5.LanguageReaderMixin from mod owo
-[21:29:38] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage)
-[21:29:39] [main/WARN]: Error loading class: com/wildfire/render/GenderArmorLayer (java.lang.ClassNotFoundException: com/wildfire/render/GenderArmorLayer)
-[21:29:39] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.4).
-[21:29:52] [main/INFO]: eg_invisible_frames.mixins.json:access.HangingEntityAccess from mod eg_invisible_frames->@Accessor[FIELD_GETTER]::invisible_frames$getDirection()Lnet/minecraft/class_2940; should be static as its target is
-[21:29:56] [main/INFO]: [Invisible Frames]: Mod is loading in a Fabric environment!
-[21:29:56] [main/INFO]: Blodhgarm: Did you know it took four switcheroos to implement MatrixStackTransformer in the correct package?
-[21:29:58] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
-[21:30:03] [main/INFO]: Loaded 1488 recipes
-[21:30:03] [main/INFO]: Loaded 1585 advancements
-[21:30:03] [main/INFO]: Applied 0 biome modifications to 0 of 65 new biomes in 3.318 ms
-[21:30:03] [Server thread/INFO]: Starting minecraft server version 1.21.11
-[21:30:03] [Server thread/INFO]: Loading properties
-[21:30:03] [Server thread/INFO]: Default game type: SURVIVAL
-[21:30:03] [Server thread/INFO]: Generating keypair
-[21:30:03] [Server thread/INFO]: Starting Minecraft server on *:25565
-[21:30:03] [Server thread/INFO]: Preparing level "world"
-[21:30:03] [Server thread/INFO]: [CM] Loaded 6 settings from carpet.conf
-[21:30:05] [Server thread/INFO]: Loading 98 persistent chunks...
-[21:30:06] [Server thread/INFO]: Preparing spawn area: 9%
-[21:30:06] [Server thread/INFO]: Preparing spawn area: 9%
-[21:30:06] [Server thread/INFO]: Preparing spawn area: 9%
-[21:30:07] [Server thread/INFO]: Preparing spawn area: 54%
-[21:30:07] [Server thread/INFO]: Time elapsed: 1725 ms
-[21:30:07] [Server thread/INFO]: Done (3.836s)! For help, type "help"
-[21:30:08] [User Authenticator #1/INFO]: UUID of player Oraphium is f44204a2-7310-43c3-b60b-ee25773c28a2
-[21:30:09] [Server thread/INFO]: Disconnecting Oraphium (/127.25.185.214:60054): You are not white-listed on this server!
-[21:30:09] [Server thread/INFO]: Oraphium (/127.25.185.214:60054) lost connection: You are not white-listed on this server!
-[21:30:09] [Server thread/INFO]: [Not Secure] [Server] SquidServers Setup Complete
-[21:30:09] [Server thread/WARN]: handleDisconnection() called twice
-[21:30:24] [User Authenticator #2/INFO]: UUID of player Oraphium is f44204a2-7310-43c3-b60b-ee25773c28a2
-[21:30:24] [Server thread/INFO]: Disconnecting Oraphium (/127.25.185.214:60074): You are not white-listed on this server!
-[21:30:24] [Server thread/INFO]: Oraphium (/127.25.185.214:60074) lost connection: You are not white-listed on this server!
-[21:30:24] [Server thread/WARN]: handleDisconnection() called twice
-[21:30:28] [Server thread/INFO]: Added Oraphium to the whitelist
-[21:30:30] [User Authenticator #3/INFO]: UUID of player Oraphium is f44204a2-7310-43c3-b60b-ee25773c28a2
-[21:30:35] [Server thread/INFO]: Oraphium[/127.25.185.214:60080] logged in with entity id 158 at (-453.30000001192093, 56.0, -724.2375000119209)
-[21:30:35] [Server thread/INFO]: Oraphium joined the game
-[21:30:39] [Server thread/INFO]: Oraphium lost connection: Disconnected
-[21:30:39] [Server thread/INFO]: Oraphium left the game
-[21:30:48] [User Authenticator #4/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[21:30:50] [Server thread/INFO]: Hanno23250[/127.25.185.214:51662] logged in with entity id 460 at (-918.7836622242534, 66.0, -500.7008399696409)
-[21:30:50] [Server thread/INFO]: Hanno23250 joined the game
-[21:32:28] [Server thread/INFO]: Villager class_1646['Villager'/1586, l='ServerLevel[world]', x=-917.69, y=69.69, z=-509.66] died, message: 'Villager was shot by a skull from Wither'
-[21:32:49] [User Authenticator #5/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
-[21:32:55] [Server thread/INFO]: Invis_Macer[/127.69.242.213:51677] logged in with entity id 2537 at (-917.5984407099975, 59.91653286515534, -493.4473387077482)
-[21:32:55] [Server thread/INFO]: Invis_Macer joined the game
-[21:32:59] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[21:32:59] [Server thread/INFO]: Hanno23250 left the game
-[21:33:02] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
-[21:33:02] [Server thread/INFO]: Invis_Macer left the game
-[21:33:05] [User Authenticator #6/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[21:33:08] [Server thread/INFO]: Hanno23250[/127.25.185.214:51696] logged in with entity id 2692 at (-926.7998215612336, 63.0, -508.5182349760187)
-[21:33:08] [Server thread/INFO]: Hanno23250 joined the game
-[21:34:31] [User Authenticator #7/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
-[21:34:37] [Server thread/INFO]: Invis_Macer[/127.69.242.213:51714] logged in with entity id 4461 at (-916.0214743672781, 57.90685581829867, -493.53181866193125)
-[21:34:37] [Server thread/INFO]: Invis_Macer joined the game
-[21:35:19] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
-[21:35:19] [Server thread/INFO]: Invis_Macer left the game
-[21:35:28] [User Authenticator #8/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
-[21:35:34] [Server thread/INFO]: Invis_Macer[/127.69.242.213:56461] logged in with entity id 5987 at (-958.1104045024642, 58.340023979125505, -531.6565149334184)
-[21:35:34] [Server thread/INFO]: Invis_Macer joined the game
-[21:36:26] [Server thread/WARN]: Hanno23250 moved wrongly!
-[21:37:08] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[21:37:08] [Server thread/INFO]: Hanno23250 left the game
-[21:40:56] [User Authenticator #9/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[21:40:58] [Server thread/INFO]: Hanno23250[/127.25.185.214:56502] logged in with entity id 10687 at (-839.5423317234784, 98.85627174671973, -561.0880140719303)
-[21:40:58] [Server thread/INFO]: Hanno23250 joined the game
-[21:43:23] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[21:43:23] [Server thread/INFO]: Hanno23250 left the game
-[21:43:31] [User Authenticator #10/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[21:43:34] [Server thread/INFO]: Hanno23250[/127.25.185.214:64095] logged in with entity id 14300 at (-934.0996584625259, 59.72104852659614, -519.9022013212559)
-[21:43:34] [Server thread/INFO]: Hanno23250 joined the game
-[21:43:55] [Server thread/WARN]: Invis_Macer moved wrongly!
-[21:47:50] [Server thread/WARN]: Hanno23250 moved wrongly!
-[21:49:33] [Server thread/WARN]: Hanno23250 moved wrongly!
-[21:50:31] [Server thread/WARN]: Hanno23250 moved wrongly!
-[21:50:37] [Server thread/WARN]: Invis_Macer moved too quickly! 12.531465154376633,-1.647881138666662,-12.360795642616438
-[21:51:16] [Server thread/WARN]: Rejecting UseItemOnPacket from Hanno23250: Location (-906.7915420532227, 71.625, -510.59560799598694) too far away from hit block class_2338{x=-919, y=71, z=-511}.
-[21:52:33] [Server thread/INFO]: Villager class_1646['Villager'/23604, l='ServerLevel[world]', x=-456.41, y=56.06, z=-721.50] died, message: 'Villager was slain by Hanno23250'
-[21:58:13] [Server thread/INFO]: Villager class_1646['Farmer'/23583, l='ServerLevel[world]', x=-911.79, y=67.79, z=-509.14] died, message: 'Farmer suffocated in a wall'
-[22:00:47] [Server thread/WARN]: Hanno23250 moved wrongly!
-[22:00:58] [Server thread/INFO]: Villager class_1646['Villager'/14280, l='ServerLevel[world]', x=-918.89, y=70.19, z=-508.35] died, message: 'Villager was slain by Hanno23250'
-[22:01:32] [Server thread/WARN]: Hanno23250 moved wrongly!
-[22:01:55] [Server thread/INFO]: [Hanno23250: Whitelisted players can only be spawned by operators]
-[22:01:59] [Server thread/INFO]: Removed Oraphium from the whitelist
-[22:02:02] [Server thread/INFO]: Oraphium[local] logged in with entity id 33323 at (-455.71405400253235, 56.0, -720.8569048686721)
-[22:02:02] [Server thread/INFO]: Oraphium joined the game
-[22:02:44] [Server thread/WARN]: Invis_Macer moved wrongly!
-[22:02:51] [Server thread/WARN]: Invis_Macer moved too quickly! 7.214584351025223,-0.1943232855870889,8.598755248353825
-[22:03:12] [Server thread/INFO]: <Hanno23250> -919 66 -501
-[22:06:14] [Server thread/INFO]: Villager class_1646['Farmer'/32914, l='ServerLevel[world]', x=-449.07, y=57.19, z=-713.64] died, message: 'Farmer was slain by Hanno23250'
-[22:06:45] [Server thread/INFO]: Villager class_1646['Villager'/32911, l='ServerLevel[world]', x=-450.95, y=57.19, z=-714.85] died, message: 'Villager was slain by Hanno23250'
-[22:07:49] [Server thread/INFO]: <Hanno23250> -919 66 -501
-[22:07:49] [Server thread/INFO]: <Hanno23250> -919 66 -501
-[22:07:50] [Server thread/INFO]: <Hanno23250> -919 66 -501
-[22:07:50] [Server thread/INFO]: <Hanno23250> -919 66 -501
-[22:07:50] [Server thread/INFO]: <Hanno23250> -919 66 -501
-[22:07:52] [Server thread/INFO]: <Hanno23250> -919 66 -501
-[22:08:56] [Server thread/INFO]: Oraphium lost connection: Killed
-[22:08:56] [Server thread/INFO]: Oraphium left the game
-[22:13:27] [User Authenticator #11/INFO]: UUID of player Iced_Storm is 74e1b138-8dbb-4e2b-a705-bbc2efd5f05e
-[22:13:27] [Server thread/INFO]: Disconnecting Iced_Storm (/127.254.92.25:54043): You are not white-listed on this server!
-[22:13:27] [Server thread/INFO]: Iced_Storm (/127.254.92.25:54043) lost connection: You are not white-listed on this server!
-[22:13:27] [Server thread/WARN]: handleDisconnection() called twice
-[22:18:42] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
-[22:18:42] [Server thread/INFO]: Invis_Macer left the game
-[22:19:22] [User Authenticator #12/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
-[22:19:28] [Server thread/INFO]: Invis_Macer[/127.69.242.213:54071] logged in with entity id 46300 at (-918.6641392603577, 66.0, -500.9880064356671)
-[22:19:28] [Server thread/INFO]: Invis_Macer joined the game
-[22:19:55] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[22:19:55] [Server thread/INFO]: Hanno23250 left the game
-[22:20:06] [User Authenticator #13/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[22:20:08] [Server thread/INFO]: Hanno23250[/127.25.185.214:54095] logged in with entity id 46894 at (-689.7620002103423, 118.63455681775726, -525.7097857137135)
-[22:20:08] [Server thread/INFO]: Hanno23250 joined the game
-[22:20:14] [Server thread/INFO]: Villager class_1646['Farmer'/29214, l='ServerLevel[world]', x=-917.69, y=69.69, z=-509.66] died, message: 'Farmer was shot by a skull from Wither'
-[22:20:29] [Server thread/INFO]: Villager class_1646['Villager'/32913, l='ServerLevel[world]', x=-921.55, y=71.00, z=-509.40] died, message: 'Villager was shot by a skull from Wither'
-[22:22:23] [Server thread/WARN]: Hanno23250 moved wrongly!
-[22:28:19] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[22:28:19] [Server thread/INFO]: Hanno23250 left the game
-[22:32:27] [User Authenticator #14/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[22:32:29] [Server thread/INFO]: Hanno23250[/127.25.185.214:55308] logged in with entity id 53739 at (-924.3345160670477, 63.0, -508.21917377760906)
-[22:32:29] [Server thread/INFO]: Hanno23250 joined the game
-[22:39:59] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[22:39:59] [Server thread/INFO]: Hanno23250 left the game
-[22:40:20] [Server thread/INFO]: Stopping the server
-[22:40:20] [Server thread/INFO]: Stopping server
-[22:40:20] [Server thread/INFO]: Saving players
-[22:40:20] [Server thread/INFO]: Invis_Macer lost connection: Server closed
-[22:40:20] [Server thread/INFO]: Invis_Macer left the game
-[22:40:20] [Server thread/INFO]: Saving worlds
-[22:40:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[22:40:21] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[22:40:21] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[22:40:21] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[22:40:21] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[22:40:21] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[22:40:21] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[10:25:51] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/McServer/MyMinecraftServer/libraries/net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[10:25:51] [main/INFO]: Compatibility level set to JAVA_17
+[10:25:51] [main/INFO]: Compatibility level set to JAVA_21
+[10:25:51] [main/WARN]: Reference map 'eg_invisible_frames.refmap.json' for eg_invisible_frames.mixins.json could not be read. If this is a development environment you can ignore this message
+[10:25:51] [main/WARN]: Reference map 'eg_invisible_frames.refmap.json' for eg_invisible_frames.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[10:25:52] [main/WARN]: Error loading class: net/minecraft/class_12225$class_12226 (java.lang.ClassNotFoundException: net/minecraft/class_12225$class_12226)
+[10:25:52] [main/WARN]: @Mixin target net.minecraft.class_12225$class_12226 was not found owo.mixins.json:braid.ClickableStyleFinderAccessor from mod owo
+[10:25:52] [main/WARN]: Error loading class: net/minecraft/class_1921 (java.lang.ClassNotFoundException: net/minecraft/class_1921)
+[10:25:52] [main/WARN]: @Mixin target net.minecraft.class_1921 was not found owo.mixins.json:braid.RenderTypeInvoker from mod owo
+[10:25:52] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/LanguageReader (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/LanguageReader)
+[10:25:52] [main/WARN]: @Mixin target xyz.nucleoid.server.translations.impl.language.LanguageReader was not found owo.mixins.json:extension.json5.LanguageReaderMixin from mod owo
+[10:25:52] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage)
+[10:25:52] [main/WARN]: Error loading class: com/wildfire/render/GenderArmorLayer (java.lang.ClassNotFoundException: com/wildfire/render/GenderArmorLayer)
+[10:25:52] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.4).
+[10:25:56] [main/INFO]: eg_invisible_frames.mixins.json:access.HangingEntityAccess from mod eg_invisible_frames->@Accessor[FIELD_GETTER]::invisible_frames$getDirection()Lnet/minecraft/class_2940; should be static as its target is
+[10:25:58] [main/INFO]: [Invisible Frames]: Mod is loading in a Fabric environment!
+[10:25:58] [main/INFO]: My Seethenhagen factory makes 331 pounds of licorice per hour
+[10:25:59] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[10:26:00] [main/INFO]: Loaded 1488 recipes
+[10:26:01] [main/INFO]: Loaded 1585 advancements
+[10:26:01] [main/INFO]: Applied 0 biome modifications to 0 of 65 new biomes in 1.233 ms
+[10:26:01] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[10:26:01] [Server thread/INFO]: Loading properties
+[10:26:01] [Server thread/INFO]: Default game type: SURVIVAL
+[10:26:01] [Server thread/INFO]: Generating keypair
+[10:26:01] [Server thread/INFO]: Starting Minecraft server on *:25565
+[10:26:01] [Server thread/INFO]: Preparing level "world"
+[10:26:01] [Server thread/INFO]: [CM] Loaded 6 settings from carpet.conf
+[10:26:02] [Server thread/INFO]: Loading 98 persistent chunks...
+[10:26:02] [Server thread/INFO]: Preparing spawn area: 9%
+[10:26:02] [Server thread/INFO]: Preparing spawn area: 54%
+[10:26:02] [Server thread/INFO]: Time elapsed: 599 ms
+[10:26:02] [Server thread/INFO]: Done (1.325s)! For help, type "help"
+[10:26:03] [Server thread/INFO]: [Not Secure] [Server] SquidServers Setup Complete
+[10:27:02] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[10:29:01] [User Authenticator #1/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
+[10:29:08] [Server thread/INFO]: Invis_Macer[/127.38.46.184:51329] logged in with entity id 304 at (-461.0758260783763, 69.0, -696.6999999880791)
+[10:29:08] [Server thread/INFO]: Invis_Macer joined the game
+[10:36:35] [Server thread/WARN]: Invis_Macer moved too quickly! -9.663738527762803,-0.0404821846579182,3.487142380399632
+[10:59:09] [Server thread/WARN]: Invis_Macer moved too quickly! 7.968201195487779,23.2340863864204,21.787761658884506
+[11:02:09] [Server thread/INFO]: GigaChat[local] logged in with entity id 28591 at (-456.6265756375005, 56.0, -732.5114456040134)
+[11:02:09] [Server thread/INFO]: GigaChat joined the game
+[11:16:11] [Server thread/INFO]: GigaChat was slain by Invis_Macer
+[11:16:11] [Server thread/INFO]: GigaChat lost connection: GigaChat died
+[11:16:11] [Server thread/INFO]: GigaChat left the game
+[11:16:21] [Server thread/INFO]: GigaChat[local] logged in with entity id 35318 at (-456.79764345921313, 56.0, -733.5152421306437)
+[11:16:21] [Server thread/INFO]: GigaChat joined the game
+[11:24:05] [Server thread/WARN]: Invis_Macer moved too quickly! -1.069880537828226,0.6747486836187875,-18.209025201002987
+[11:27:57] [Server thread/WARN]: Invis_Macer moved wrongly!
+[11:31:59] [Server thread/WARN]: Invis_Macer moved wrongly!
+[11:32:41] [Server thread/WARN]: Invis_Macer moved wrongly!
+[11:33:48] [Server thread/WARN]: Invis_Macer moved wrongly!
+[11:36:46] [Server thread/INFO]: Invis_Macer lost connection: Timed out
+[11:36:46] [Server thread/INFO]: Invis_Macer left the game
+[11:37:10] [User Authenticator #2/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
+[11:37:16] [Server thread/INFO]: Invis_Macer[/127.38.46.184:59196] logged in with entity id 45269 at (-617.5830550989101, -2.297524020232704, -1373.986802413101)
+[11:37:16] [Server thread/INFO]: Invis_Macer joined the game
+[11:38:22] [Server thread/WARN]: Invis_Macer moved wrongly!
+[11:48:19] [Server thread/WARN]: Invis_Macer moved too quickly! 3.2814194909625485,-2.7871323850372036,10.412612216734487
+[11:49:13] [Server thread/WARN]: Invis_Macer moved wrongly!
+[11:53:23] [Server thread/WARN]: Invis_Macer moved wrongly!
+[11:54:58] [Server thread/INFO]: GigaChat was slain by Invis_Macer
+[11:54:58] [Server thread/INFO]: GigaChat lost connection: GigaChat died
+[11:54:58] [Server thread/INFO]: GigaChat left the game
+[11:55:08] [Server thread/INFO]: GigaChat[local] logged in with entity id 56783 at (-456.70016976210155, 56.0, -730.6218574778047)
+[11:55:08] [Server thread/INFO]: GigaChat joined the game
+[12:09:49] [Server thread/WARN]: Invis_Macer moved too quickly! 7.063071112315583,7.655668917294662,-2.0048261560526726
+[12:10:50] [Server thread/WARN]: Invis_Macer moved too quickly! -17.308660903901682,-2.5249928262417427,-2.6090332840027486
+[12:10:54] [Server thread/WARN]: Invis_Macer moved too quickly! -18.49398009862486,-1.9607064121191513,-2.4323600802237024
+[12:11:15] [Server thread/WARN]: Invis_Macer moved too quickly! -17.995687301220926,2.308544145163779,-1.1677320957682014
+[12:11:43] [Server thread/INFO]: GigaChat was slain by Invis_Macer
+[12:11:43] [Server thread/INFO]: GigaChat lost connection: GigaChat died
+[12:11:43] [Server thread/INFO]: GigaChat left the game
+[12:11:54] [Server thread/INFO]: GigaChat[local] logged in with entity id 69299 at (-456.8035049956498, 56.0, -731.6177800072352)
+[12:11:54] [Server thread/INFO]: GigaChat joined the game
+[12:33:02] [Server thread/WARN]: Invis_Macer moved too quickly! -1.7546327394765058,-10.62492871221842,1.5731664416236981
+[12:33:28] [Server thread/WARN]: Invis_Macer moved too quickly! -0.0071286700257928715,-12.0098484772287,-0.4837963093309554
+[12:36:35] [Server thread/WARN]: Invis_Macer moved too quickly! -17.13093254870671,-0.7099461634280146,-37.692499083017765
+[12:36:37] [Server thread/WARN]: Invis_Macer moved too quickly! -10.409689885688294,-2.7647633679601142,-15.561188554207092
+[12:36:42] [Server thread/WARN]: Invis_Macer moved too quickly! -12.677522836817957,-5.985499132412684,-22.168314023532957
+[12:36:46] [Server thread/WARN]: Invis_Macer moved too quickly! -14.036142859717074,-5.561348827400195,-22.335955067653686
+[12:36:49] [Server thread/WARN]: Invis_Macer moved too quickly! -17.278259589602044,-1.5480178030198317,-29.908080735588783
+[12:37:32] [Server thread/WARN]: Invis_Macer moved too quickly! 14.756883821255542,18.03780002692713,33.8141621985053
+[12:37:34] [Server thread/WARN]: Invis_Macer moved too quickly! 6.036650649152307,-1.2789875991935276,18.800288928527834
+[12:37:43] [Server thread/WARN]: Invis_Macer moved too quickly! 13.295267513618,-5.108873017242956,20.624712160735044
+[12:37:47] [Server thread/WARN]: Invis_Macer moved too quickly! -0.34142429988247613,-12.387000987478345,-0.7361418108083626
+[12:41:17] [Server thread/INFO]: GigaChat was slain by Invis_Macer
+[12:41:17] [Server thread/INFO]: GigaChat lost connection: GigaChat died
+[12:41:17] [Server thread/INFO]: GigaChat left the game
+[12:41:34] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
+[12:41:34] [Server thread/INFO]: Invis_Macer left the game
+[12:41:46] [Server thread/INFO]: Stopping the server
+[12:41:46] [Server thread/INFO]: Stopping server
+[12:41:46] [Server thread/INFO]: Saving players
+[12:41:46] [Server thread/INFO]: Saving worlds
+[12:41:46] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[12:41:46] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[12:41:46] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[12:41:46] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[12:41:46] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[12:41:46] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[12:41:46] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
