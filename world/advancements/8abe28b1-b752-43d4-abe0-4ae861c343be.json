@@ -4666,5 +4666,11 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/diamond": {
+    "criteria": {
+      "has_diamond_block": "2026-08-27 00:30:08 +0200"
+    },
+    "done": true
+  },
   "DataVersion": 4671
 }
