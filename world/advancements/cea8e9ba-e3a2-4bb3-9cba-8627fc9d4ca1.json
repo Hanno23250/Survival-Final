@@ -16,6 +16,7 @@
       "minecraft:lush_caves": "2026-08-24 19:01:27 +0200",
       "minecraft:deep_cold_ocean": "2026-08-24 18:58:57 +0200",
       "minecraft:frozen_ocean": "2026-08-24 21:27:21 +0200",
+      "minecraft:desert": "2026-08-26 18:08:19 +0200",
       "minecraft:frozen_river": "2026-08-24 21:27:23 +0200",
       "minecraft:windswept_forest": "2026-08-04 01:33:43 +0200",
       "minecraft:ocean": "2026-07-25 18:41:48 +0200",
@@ -26,6 +27,7 @@
       "minecraft:old_growth_spruce_taiga": "2026-08-03 01:06:22 +0200",
       "minecraft:snowy_beach": "2026-08-24 21:27:24 +0200",
       "minecraft:bamboo_jungle": "2026-08-24 21:32:25 +0200",
+      "minecraft:warm_ocean": "2026-08-26 18:22:22 +0200",
       "minecraft:deep_lukewarm_ocean": "2026-08-02 21:13:18 +0200",
       "minecraft:flower_forest": "2026-07-25 19:06:29 +0200",
       "minecraft:savanna_plateau": "2026-08-03 21:32:43 +0200",
@@ -1107,11 +1109,13 @@
       "minecraft:pillager": "2026-07-27 11:41:13 +0200",
       "minecraft:blaze": "2026-08-02 03:28:16 +0200",
       "minecraft:skeleton": "2026-07-25 18:54:54 +0200",
+      "minecraft:parched": "2026-08-26 18:23:11 +0200",
       "minecraft:bogged": "2026-08-02 14:35:14 +0200",
       "minecraft:ghast": "2026-08-02 03:08:12 +0200",
       "minecraft:hoglin": "2026-08-02 16:57:16 +0200",
       "minecraft:breeze": "2026-08-02 18:26:13 +0200",
       "minecraft:vindicator": "2026-08-04 00:27:00 +0200",
+      "minecraft:zombie_horse": "2026-08-26 20:07:07 +0200",
       "minecraft:magma_cube": "2026-08-02 23:45:30 +0200",
       "minecraft:spider": "2026-07-25 18:50:22 +0200",
       "minecraft:piglin_brute": "2026-08-02 03:18:40 +0200",
@@ -1122,6 +1126,7 @@
       "minecraft:zombified_piglin": "2026-08-02 03:10:39 +0200",
       "minecraft:witch": "2026-08-03 18:43:21 +0200",
       "minecraft:wither_skeleton": "2026-08-02 03:27:17 +0200",
+      "minecraft:husk": "2026-08-26 18:22:40 +0200",
       "minecraft:ender_dragon": "2026-08-04 22:38:28 +0200",
       "minecraft:shulker": "2026-08-02 21:53:47 +0200",
       "minecraft:cave_spider": "2026-08-02 18:39:17 +0200",
@@ -5139,6 +5144,192 @@
   "minecraft:recipes/misc/copper_ingot_from_blasting_copper_ore": {
     "criteria": {
       "has_copper_ore": "2026-08-25 22:22:31 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/redstone_lamp": {
+    "criteria": {
+      "has_glowstone": "2026-08-26 14:13:22 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/honey_bottle": {
+    "criteria": {
+      "has_honey_block": "2026-08-26 15:34:15 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/slime_ball": {
+    "criteria": {
+      "has_slime_block": "2026-08-26 15:34:22 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bamboo_planks": {
+    "criteria": {
+      "has_logs": "2026-08-26 16:09:04 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/bamboo_sign": {
+    "criteria": {
+      "has_planks": "2026-08-26 16:09:05 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/bamboo_door": {
+    "criteria": {
+      "has_planks": "2026-08-26 16:09:05 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/bamboo_fence": {
+    "criteria": {
+      "has_planks": "2026-08-26 16:09:05 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/bamboo_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-08-26 16:09:05 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/bamboo_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-08-26 16:09:05 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bamboo_slab": {
+    "criteria": {
+      "has_planks": "2026-08-26 16:09:05 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/bamboo_button": {
+    "criteria": {
+      "has_planks": "2026-08-26 16:09:05 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/bamboo_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-08-26 16:09:05 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bamboo_stairs": {
+    "criteria": {
+      "has_planks": "2026-08-26 16:09:05 +0200"
+    },
+    "done": true
+  },
+  "minecraft:nether/fast_travel": {
+    "criteria": {
+      "travelled": "2026-08-26 17:45:48 +0200"
+    },
+    "done": true
+  },
+  "minecraft:nether/obtain_crying_obsidian": {
+    "criteria": {
+      "crying_obsidian": "2026-08-26 18:08:07 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/respawn_anchor": {
+    "criteria": {
+      "has_obsidian": "2026-08-26 18:08:07 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/orange_glazed_terracotta": {
+    "criteria": {
+      "has_orange_terracotta": "2026-08-26 18:10:35 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/dune_armor_trim_smithing_template_smithing_trim": {
+    "criteria": {
+      "has_smithing_trim_template": "2026-08-26 18:10:42 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/dune_armor_trim_smithing_template": {
+    "criteria": {
+      "has_dune_armor_trim_smithing_template": "2026-08-26 18:10:42 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone_slab": {
+    "criteria": {
+      "has_cut_sandstone": "2026-08-26 18:10:51 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone_slab_from_cut_sandstone_stonecutting": {
+    "criteria": {
+      "has_cut_sandstone": "2026-08-26 18:10:51 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/warped_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-08-26 18:13:43 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/warped_button": {
+    "criteria": {
+      "has_planks": "2026-08-26 18:13:43 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/warped_stairs": {
+    "criteria": {
+      "has_planks": "2026-08-26 18:13:43 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/warped_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-08-26 18:13:43 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/warped_sign": {
+    "criteria": {
+      "has_planks": "2026-08-26 18:13:43 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/warped_door": {
+    "criteria": {
+      "has_planks": "2026-08-26 18:13:43 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/warped_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-08-26 18:13:43 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/warped_slab": {
+    "criteria": {
+      "has_planks": "2026-08-26 18:13:43 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/warped_fence": {
+    "criteria": {
+      "has_planks": "2026-08-26 18:13:43 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/diamond": {
+    "criteria": {
+      "has_diamond_block": "2026-08-26 19:52:12 +0200"
     },
     "done": true
   },

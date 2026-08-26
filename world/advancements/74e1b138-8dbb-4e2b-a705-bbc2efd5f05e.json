@@ -19,5 +19,11 @@
     },
     "done": true
   },
+  "minecraft:adventure/minecraft_trials_edition": {
+    "criteria": {
+      "minecraft_trials_edition": "2026-08-26 18:24:19 +0200"
+    },
+    "done": true
+  },
   "DataVersion": 4671
 }
