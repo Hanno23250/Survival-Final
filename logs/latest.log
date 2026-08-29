@@ -1,5 +1,5 @@
-[01:51:30] [main/INFO]: Loading Minecraft 1.21.11 with Fabric Loader 0.19.3
-[01:51:30] [main/INFO]: Loading 66 mods:
+[17:17:23] [main/INFO]: Loading Minecraft 1.21.11 with Fabric Loader 0.19.3
+[17:17:24] [main/INFO]: Loading 69 mods:
 	- carpet 1.4.194+v251223
 	- chunky 1.4.55
 	- cicada 0.14.3+1.21.9-1.21.10
@@ -51,6 +51,9 @@
 	   \-- fabric-transitive-access-wideners-v1 7.1.0+014c8cec3e
 	- fabricloader 0.19.3
 	   \-- mixinextras 0.5.4
+	- gca_wrapper 1.0.6
+	   |-- gca 2.12.8-mc1.21.11+build.97
+	   \-- jep_jep 2.24
 	- java 21
 	- minecraft 1.21.11
 	- owo 0.13.0+1.21.11
@@ -77,110 +80,283 @@
 	   \-- polymer-virtual-entity 0.15.2+1.21.11
 	        \-- polymer-common 0.15.2+1.21.11
 	             \-- packet_tweaker 0.6.0+1.21.10
-[01:51:30] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/F:/Mc%20Server/MyMinecraftServer-copy/Survival/libraries/net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
-[01:51:30] [main/INFO]: Compatibility level set to JAVA_17
-[01:51:30] [main/INFO]: Compatibility level set to JAVA_21
-[01:51:30] [main/WARN]: Reference map 'eg_invisible_frames.refmap.json' for eg_invisible_frames.mixins.json could not be read. If this is a development environment you can ignore this message
-[01:51:30] [main/WARN]: Reference map 'eg_invisible_frames.refmap.json' for eg_invisible_frames.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
-[01:51:31] [main/WARN]: Error loading class: net/minecraft/class_12225$class_12226 (java.lang.ClassNotFoundException: net/minecraft/class_12225$class_12226)
-[01:51:31] [main/WARN]: @Mixin target net.minecraft.class_12225$class_12226 was not found owo.mixins.json:braid.ClickableStyleFinderAccessor from mod owo
-[01:51:31] [main/WARN]: Error loading class: net/minecraft/class_1921 (java.lang.ClassNotFoundException: net/minecraft/class_1921)
-[01:51:31] [main/WARN]: @Mixin target net.minecraft.class_1921 was not found owo.mixins.json:braid.RenderTypeInvoker from mod owo
-[01:51:31] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/LanguageReader (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/LanguageReader)
-[01:51:31] [main/WARN]: @Mixin target xyz.nucleoid.server.translations.impl.language.LanguageReader was not found owo.mixins.json:extension.json5.LanguageReaderMixin from mod owo
-[01:51:31] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage)
-[01:51:31] [main/WARN]: Error loading class: com/wildfire/render/GenderArmorLayer (java.lang.ClassNotFoundException: com/wildfire/render/GenderArmorLayer)
-[01:51:31] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.4).
-[01:51:41] [main/INFO]: eg_invisible_frames.mixins.json:access.HangingEntityAccess from mod eg_invisible_frames->@Accessor[FIELD_GETTER]::invisible_frames$getDirection()Lnet/minecraft/class_2940; should be static as its target is
-[01:51:45] [main/INFO]: [Invisible Frames]: Mod is loading in a Fabric environment!
-[01:51:45] [main/INFO]: Noaaan: It's surprising how much knowledge is lost by the simple fact that people don't know it
-[01:51:46] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
-[01:51:50] [main/INFO]: Loaded 1488 recipes
-[01:51:50] [main/INFO]: Loaded 1585 advancements
-[01:51:50] [main/INFO]: Applied 0 biome modifications to 0 of 65 new biomes in 2.189 ms
-[01:51:50] [Server thread/INFO]: Starting minecraft server version 1.21.11
-[01:51:50] [Server thread/INFO]: Loading properties
-[01:51:50] [Server thread/INFO]: Default game type: SURVIVAL
-[01:51:50] [Server thread/INFO]: Generating keypair
-[01:51:50] [Server thread/INFO]: Starting Minecraft server on *:25565
-[01:51:51] [Server thread/INFO]: Preparing level "world"
-[01:51:51] [Server thread/INFO]: [CM] Loaded 6 settings from carpet.conf
-[01:51:52] [Server thread/INFO]: Loading 116 persistent chunks...
-[01:51:52] [Server thread/INFO]: Preparing spawn area: 7%
-[01:51:52] [Server thread/INFO]: Preparing spawn area: 7%
-[01:51:53] [Server thread/INFO]: Preparing spawn area: 7%
-[01:51:53] [Server thread/INFO]: Preparing spawn area: 7%
-[01:51:54] [Server thread/INFO]: Preparing spawn area: 7%
-[01:51:54] [Server thread/INFO]: Preparing spawn area: 19%
-[01:51:55] [Server thread/INFO]: Time elapsed: 2903 ms
-[01:51:55] [Server thread/INFO]: Done (3.890s)! For help, type "help"
-[01:51:56] [Server thread/INFO]: [Not Secure] [Server] SquidServers Setup Complete
-[01:51:58] [User Authenticator #1/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
-[01:52:03] [Server thread/INFO]: Hanno23250[/127.25.185.214:53125] logged in with entity id 99 at (-354.09335164797136, 128.0, -384.467937198654)
-[01:52:04] [Server thread/INFO]: Hanno23250 joined the game
-[01:52:06] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3148ms or 62 ticks behind
-[01:54:16] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 2614 at (-335.59988511223645, 255.0, -383.6006362283249)
-[01:54:16] [Server thread/INFO]: Iced_Storm joined the game
-[01:55:04] [Server thread/INFO]: Iced_Storm lost connection: Killed
-[01:55:04] [Server thread/INFO]: Iced_Storm left the game
-[01:59:19] [Server thread/WARN]: Hanno23250 moved wrongly!
-[02:00:53] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 11496 at (-335.38, 255.0, -382.88)
-[02:00:53] [Server thread/INFO]: Iced_Storm joined the game
-[02:00:59] [Server thread/INFO]: Iced_Storm lost connection: Killed
-[02:00:59] [Server thread/INFO]: Iced_Storm left the game
-[02:01:16] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 15791 at (-335.5, 255.0, -383.5)
-[02:01:16] [Server thread/INFO]: Iced_Storm joined the game
-[02:01:19] [Server thread/INFO]: Iced_Storm lost connection: Killed
-[02:01:19] [Server thread/INFO]: Iced_Storm left the game
-[02:01:21] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 16995 at (-335.5, 255.0, -383.5)
-[02:01:21] [Server thread/INFO]: Iced_Storm joined the game
-[02:02:56] [Server thread/INFO]: Iced_Storm lost connection: Killed
-[02:02:56] [Server thread/INFO]: Iced_Storm left the game
-[02:06:29] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 32864 at (-335.5, 255.0, -383.5)
-[02:06:29] [Server thread/INFO]: Iced_Storm joined the game
-[02:07:04] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2000ms or 40 ticks behind
-[02:07:25] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 6464ms or 129 ticks behind
-[02:07:39] [Server thread/INFO]: Iced_Storm lost connection: Killed
-[02:07:39] [Server thread/INFO]: Iced_Storm left the game
-[02:07:45] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5054ms or 101 ticks behind
-[02:09:01] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 47339 at (-335.5, 255.0, -383.5)
-[02:09:01] [Server thread/INFO]: Iced_Storm joined the game
-[02:09:35] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2016ms or 40 ticks behind
-[02:09:58] [Server thread/INFO]: Iced_Storm lost connection: Killed
-[02:09:58] [Server thread/INFO]: Iced_Storm left the game
-[02:09:58] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 7354ms or 147 ticks behind
-[02:13:17] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 61648 at (-335.5, 255.0, -383.5)
-[02:13:17] [Server thread/INFO]: Iced_Storm joined the game
-[02:14:08] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2027ms or 40 ticks behind
-[02:14:25] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2689ms or 53 ticks behind
-[02:14:43] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2675ms or 53 ticks behind
-[02:15:03] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5480ms or 109 ticks behind
-[02:15:12] [Server thread/INFO]: Iced_Storm lost connection: Killed
-[02:15:12] [Server thread/INFO]: Iced_Storm left the game
-[02:15:21] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3043ms or 60 ticks behind
-[02:16:49] [Server thread/WARN]: Hanno23250 moved wrongly!
-[02:17:46] [Server thread/INFO]: Iced_Storm[local] logged in with entity id 84248 at (-335.5, 255.0, -383.5)
-[02:17:46] [Server thread/INFO]: Iced_Storm joined the game
-[02:18:50] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2007ms or 40 ticks behind
-[02:19:08] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2573ms or 51 ticks behind
-[02:19:27] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4714ms or 94 ticks behind
-[02:19:51] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 8185ms or 163 ticks behind
-[02:20:16] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 10079ms or 201 ticks behind
-[02:20:45] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 14475ms or 289 ticks behind
-[02:21:16] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 15904ms or 318 ticks behind
-[02:21:25] [Server thread/INFO]: Iced_Storm lost connection: Killed
-[02:21:25] [Server thread/INFO]: Iced_Storm left the game
-[02:21:37] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 6040ms or 120 ticks behind
-[02:23:45] [Server thread/INFO]: Hanno23250 lost connection: Disconnected
-[02:23:45] [Server thread/INFO]: Hanno23250 left the game
-[02:23:52] [Server thread/INFO]: Stopping the server
-[02:23:52] [Server thread/INFO]: Stopping server
-[02:23:52] [Server thread/INFO]: Saving players
-[02:23:52] [Server thread/INFO]: Saving worlds
-[02:23:52] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[02:23:53] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[02:23:53] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[02:23:53] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[02:23:53] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[02:23:53] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[02:23:53] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[17:17:26] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/F:/Mc%20Server/MyMinecraftServer-copy/Survival/libraries/net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[17:17:32] [main/INFO]: Compatibility level set to JAVA_17
+[17:17:32] [main/INFO]: Compatibility level set to JAVA_21
+[17:17:32] [main/WARN]: Reference map 'eg_invisible_frames.refmap.json' for eg_invisible_frames.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:17:32] [main/WARN]: Reference map 'eg_invisible_frames.refmap.json' for eg_invisible_frames.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:17:33] [main/WARN]: Error loading class: net/minecraft/class_12225$class_12226 (java.lang.ClassNotFoundException: net/minecraft/class_12225$class_12226)
+[17:17:33] [main/WARN]: @Mixin target net.minecraft.class_12225$class_12226 was not found owo.mixins.json:braid.ClickableStyleFinderAccessor from mod owo
+[17:17:33] [main/WARN]: Error loading class: net/minecraft/class_1921 (java.lang.ClassNotFoundException: net/minecraft/class_1921)
+[17:17:33] [main/WARN]: @Mixin target net.minecraft.class_1921 was not found owo.mixins.json:braid.RenderTypeInvoker from mod owo
+[17:17:33] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/LanguageReader (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/LanguageReader)
+[17:17:33] [main/WARN]: @Mixin target xyz.nucleoid.server.translations.impl.language.LanguageReader was not found owo.mixins.json:extension.json5.LanguageReaderMixin from mod owo
+[17:17:33] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage)
+[17:17:33] [main/WARN]: Error loading class: com/wildfire/render/GenderArmorLayer (java.lang.ClassNotFoundException: com/wildfire/render/GenderArmorLayer)
+[17:17:33] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.4).
+[17:17:42] [main/INFO]: eg_invisible_frames.mixins.json:access.HangingEntityAccess from mod eg_invisible_frames->@Accessor[FIELD_GETTER]::invisible_frames$getDirection()Lnet/minecraft/class_2940; should be static as its target is
+[17:17:44] [main/INFO]: [Invisible Frames]: Mod is loading in a Fabric environment!
+[17:17:45] [main/INFO]: Don't use Forge, use Froge!
+[17:17:46] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[17:17:49] [main/INFO]: Loaded 1488 recipes
+[17:17:49] [main/INFO]: Loaded 1585 advancements
+[17:17:49] [main/INFO]: Checking old config files...
+[17:17:49] [main/INFO]: Applied 0 biome modifications to 0 of 65 new biomes in 4.555 ms
+[17:17:49] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[17:17:49] [Server thread/INFO]: Loading properties
+[17:17:49] [Server thread/INFO]: Default game type: SURVIVAL
+[17:17:49] [Server thread/INFO]: Generating keypair
+[17:17:49] [Server thread/INFO]: Starting Minecraft server on *:25565
+[17:17:49] [Server thread/INFO]: Preparing level "world"
+[17:17:49] [Server thread/INFO]: [CM] Loaded 9 settings from carpet.conf
+[17:17:49] [Server thread/INFO]: Initializing config: welcome.json
+[17:17:49] [Server thread/INFO]: Initializing config: bot.json
+[17:17:49] [Server thread/INFO]: Initializing config: bot_group.json
+[17:17:49] [Server thread/INFO]: Initializing config: controller.json
+[17:17:49] [Server thread/INFO]: Initializing config: location.json
+[17:17:49] [Server thread/INFO]: Initializing config: todo.json
+[17:17:49] [Server thread/INFO]: Initializing config: wlist.json
+[17:17:49] [Server thread/INFO]: Initializing config: blist.json
+[17:17:49] [Server thread/INFO]: Initializing config: residents.json
+[17:17:50] [Server thread/INFO]: Loading 60 persistent chunks...
+[17:17:50] [Server thread/INFO]: Preparing spawn area: 14%
+[17:17:51] [Server thread/INFO]: Preparing spawn area: 14%
+[17:17:51] [Server thread/INFO]: Preparing spawn area: 14%
+[17:17:52] [Server thread/INFO]: Time elapsed: 1287 ms
+[17:17:52] [Server thread/INFO]: Done (2.159s)! For help, type "help"
+[17:17:52] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:17:52] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:17:52] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:17:52] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:17:52] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:17:52] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:17:52] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:17:52] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:17:52] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:17:52] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:17:52] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:17:52] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:17:52] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:17:52] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:17:52] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:17:52] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:17:52] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:17:52] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:17:52] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:17:52] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:17:52] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:17:52] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:17:52] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:17:52] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:17:52] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:17:52] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:17:52] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:17:52] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:17:52] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:17:52] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:17:52] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:17:52] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:17:52] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:17:52] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:17:52] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:17:52] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:17:53] [Server thread/INFO]: [Not Secure] [Server] SquidServers Setup Complete
+[17:17:57] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:17:57] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:17:59] [User Authenticator #1/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
+[17:18:08] [Server thread/INFO]: Hanno23250[/127.25.185.214:49772] logged in with entity id 91 at (-455.69992688743326, 56.0, -728.6323584616441)
+[17:18:08] [Server thread/INFO]: Hanno23250 joined the game
+[17:18:09] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:18:09] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:18:09] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2042ms or 40 ticks behind
+[17:18:13] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:18:13] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory true<--[HERE]
+[17:18:16] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
+[17:18:16] [Server thread/INFO]: carpet [setDefault] openRealPlayerInventory false<--[HERE]
+[17:18:20] [Server thread/INFO]: Rule Real Player Inventory (openRealPlayerInventory) will now default to false
+[17:18:21] [Server thread/INFO]: Rule Real Player Inventory (openRealPlayerInventory) will now default to false
+[17:18:21] [Server thread/INFO]: Rule Real Player Inventory (openRealPlayerInventory) will now default to false
+[17:18:22] [Server thread/INFO]: Rule Real Player Inventory (openRealPlayerInventory) will now default to false
+[17:18:23] [Server thread/INFO]: Invis_Macer (/127.235.210.91:57137) lost connection: Disconnected
+[17:18:25] [User Authenticator #2/INFO]: UUID of player Invis_Macer is 8abe28b1-b752-43d4-abe0-4ae861c343be
+[17:18:32] [Server thread/INFO]: Invis_Macer[/127.235.210.91:57155] logged in with entity id 304 at (-455.67093066954794, 56.0, -727.9706023099681)
+[17:18:32] [Server thread/INFO]: Invis_Macer joined the game
+[17:19:48] [Server thread/INFO]: Rule Real Player Inventory (openRealPlayerInventory) will now default to true
+[17:23:50] [Server thread/WARN]: Hanno23250 moved wrongly!
+[17:25:21] [Server thread/WARN]: Invis_Macer moved too quickly! -17.295707089668895,-2.1939825590649775,-7.004744711946842
+[17:27:39] [Server thread/INFO]: Iron_afk[local] logged in with entity id 10251 at (18.85587126172507, 142.0, -54.48611615511847)
+[17:27:39] [Server thread/INFO]: Iron_afk joined the game
+[17:29:12] [Server thread/INFO]: Invis_Macer lost connection: Disconnected
+[17:29:12] [Server thread/INFO]: Invis_Macer left the game
+[17:29:53] [Server thread/WARN]: Couldn't find profile with name: iron_afk2
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Couldn't find any profile with name iron_afk2
+	at knot//com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:103)
+	at knot//com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:56)
+	at knot//com.mojang.authlib.yggdrasil.YggdrasilGameProfileRepository.findProfileByName(YggdrasilGameProfileRepository.java:110)
+	at knot//net.minecraft.class_3312.method_14509(class_3312.java:75)
+	at knot//net.minecraft.class_3312.method_14515(class_3312.java:136)
+	at knot//net.minecraft.class_3321.method_14546(class_3321.java:246)
+	at knot//carpet.commands.PlayerCommand.cantSpawn(PlayerCommand.java:204)
+	at knot//carpet.commands.PlayerCommand.spawn(PlayerCommand.java:270)
+	at knot//com.mojang.brigadier.context.ContextChain.runExecutable$mixinextras$wrapped$10(ContextChain.java:73)
+	at knot//com.mojang.brigadier.context.ContextChain.mixinextras$bridge$runExecutable$mixinextras$wrapped$10$11(ContextChain.java)
+	at knot//com.mojang.brigadier.context.ContextChain.wrapMethod$zlh000$fabric-entity-events-v1$onRunExecutable(ContextChain.java:1057)
+	at knot//com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java)
+	at knot//net.minecraft.class_8865.method_54416(class_8865.java:29)
+	at knot//net.minecraft.class_8865.execute(class_8865.java:13)
+	at knot//net.minecraft.class_8856.method_54405(class_8856.java:8)
+	at knot//net.minecraft.class_8847.method_54388$mixinextras$wrapped$8(class_8847.java:8)
+	at knot//net.minecraft.class_8847.mixinextras$bridge$method_54388$mixinextras$wrapped$8$9(class_8847.java)
+	at knot//net.minecraft.class_8847.wrapMethod$zlg000$fabric-entity-events-v1$onExecute(class_8847.java:549)
+	at knot//net.minecraft.class_8847.method_54388(class_8847.java)
+	at knot//net.minecraft.class_8854.method_54390(class_8854.java:106)
+	at knot//net.minecraft.class_2170.method_54313(class_2170.java:430)
+	at knot//net.minecraft.class_2170.method_9249(class_2170.java:362)
+	at knot//net.minecraft.class_3244.method_58590(class_3244.java:1568)
+	at knot//net.minecraft.class_3244.method_44356(class_3244.java:1556)
+	at knot//net.minecraft.class_3738.run(class_3738.java:18)
+	at knot//net.minecraft.class_1255.method_18859(class_1255.java:169)
+	at knot//net.minecraft.class_4093.method_18859(class_4093.java:23)
+	at knot//net.minecraft.server.MinecraftServer.method_24306(MinecraftServer.java:948)
+	at knot//net.minecraft.server.MinecraftServer.method_18859(MinecraftServer.java:191)
+	at knot//net.minecraft.class_1255.method_16075(class_1255.java:143)
+	at knot//net.minecraft.server.MinecraftServer.method_20415(MinecraftServer.java:930)
+	at knot//net.minecraft.server.MinecraftServer.method_16075(MinecraftServer.java:924)
+	at knot//net.minecraft.class_1255.method_18857(class_1255.java:152)
+	at knot//net.minecraft.server.MinecraftServer.method_18857(MinecraftServer.java:884)
+	at knot//net.minecraft.server.MinecraftServer.method_16208(MinecraftServer.java:895)
+	at knot//net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:777)
+	at knot//net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:301)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[17:29:53] [Server thread/WARN]: Could not lookup user whitelist entry for Iron_afk2
+com.mojang.authlib.yggdrasil.ProfileNotFoundException: Server did not find the requested profile
+	at knot//com.mojang.authlib.yggdrasil.YggdrasilGameProfileRepository.findProfilesByNames(YggdrasilGameProfileRepository.java:80)
+	at knot//net.minecraft.class_3321.method_14538(class_3321.java:55)
+	at knot//net.minecraft.class_3321.method_14546(class_3321.java:267)
+	at knot//carpet.commands.PlayerCommand.cantSpawn(PlayerCommand.java:204)
+	at knot//carpet.commands.PlayerCommand.spawn(PlayerCommand.java:270)
+	at knot//com.mojang.brigadier.context.ContextChain.runExecutable$mixinextras$wrapped$10(ContextChain.java:73)
+	at knot//com.mojang.brigadier.context.ContextChain.mixinextras$bridge$runExecutable$mixinextras$wrapped$10$11(ContextChain.java)
+	at knot//com.mojang.brigadier.context.ContextChain.wrapMethod$zlh000$fabric-entity-events-v1$onRunExecutable(ContextChain.java:1057)
+	at knot//com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java)
+	at knot//net.minecraft.class_8865.method_54416(class_8865.java:29)
+	at knot//net.minecraft.class_8865.execute(class_8865.java:13)
+	at knot//net.minecraft.class_8856.method_54405(class_8856.java:8)
+	at knot//net.minecraft.class_8847.method_54388$mixinextras$wrapped$8(class_8847.java:8)
+	at knot//net.minecraft.class_8847.mixinextras$bridge$method_54388$mixinextras$wrapped$8$9(class_8847.java)
+	at knot//net.minecraft.class_8847.wrapMethod$zlg000$fabric-entity-events-v1$onExecute(class_8847.java:549)
+	at knot//net.minecraft.class_8847.method_54388(class_8847.java)
+	at knot//net.minecraft.class_8854.method_54390(class_8854.java:106)
+	at knot//net.minecraft.class_2170.method_54313(class_2170.java:430)
+	at knot//net.minecraft.class_2170.method_9249(class_2170.java:362)
+	at knot//net.minecraft.class_3244.method_58590(class_3244.java:1568)
+	at knot//net.minecraft.class_3244.method_44356(class_3244.java:1556)
+	at knot//net.minecraft.class_3738.run(class_3738.java:18)
+	at knot//net.minecraft.class_1255.method_18859(class_1255.java:169)
+	at knot//net.minecraft.class_4093.method_18859(class_4093.java:23)
+	at knot//net.minecraft.server.MinecraftServer.method_24306(MinecraftServer.java:948)
+	at knot//net.minecraft.server.MinecraftServer.method_18859(MinecraftServer.java:191)
+	at knot//net.minecraft.class_1255.method_16075(class_1255.java:143)
+	at knot//net.minecraft.server.MinecraftServer.method_20415(MinecraftServer.java:930)
+	at knot//net.minecraft.server.MinecraftServer.method_16075(MinecraftServer.java:924)
+	at knot//net.minecraft.class_1255.method_18857(class_1255.java:152)
+	at knot//net.minecraft.server.MinecraftServer.method_18857(MinecraftServer.java:884)
+	at knot//net.minecraft.server.MinecraftServer.method_16208(MinecraftServer.java:895)
+	at knot//net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:777)
+	at knot//net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:301)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[17:29:53] [Server thread/WARN]: Couldn't find profile with name: iron_afk2
+com.mojang.authlib.exceptions.MinecraftClientHttpException: Couldn't find any profile with name iron_afk2
+	at knot//com.mojang.authlib.minecraft.client.MinecraftClient.readInputStream(MinecraftClient.java:103)
+	at knot//com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:56)
+	at knot//com.mojang.authlib.yggdrasil.YggdrasilGameProfileRepository.findProfileByName(YggdrasilGameProfileRepository.java:110)
+	at knot//net.minecraft.class_3312.method_14509(class_3312.java:75)
+	at knot//net.minecraft.class_3312.method_14515(class_3312.java:136)
+	at knot//net.minecraft.class_3321.method_14546(class_3321.java:246)
+	at knot//carpet.patches.EntityPlayerMPFake.mixinextras$bridge$method_14546$33(EntityPlayerMPFake.java)
+	at knot//carpet.patches.EntityPlayerMPFake.wrapOperation$bdl000$gca$useOfflineUUID(EntityPlayerMPFake.java:1086)
+	at knot//carpet.patches.EntityPlayerMPFake.createFake(EntityPlayerMPFake.java:65)
+	at knot//carpet.commands.PlayerCommand.spawn(PlayerCommand.java:317)
+	at knot//com.mojang.brigadier.context.ContextChain.runExecutable$mixinextras$wrapped$10(ContextChain.java:73)
+	at knot//com.mojang.brigadier.context.ContextChain.mixinextras$bridge$runExecutable$mixinextras$wrapped$10$11(ContextChain.java)
+	at knot//com.mojang.brigadier.context.ContextChain.wrapMethod$zlh000$fabric-entity-events-v1$onRunExecutable(ContextChain.java:1057)
+	at knot//com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java)
+	at knot//net.minecraft.class_8865.method_54416(class_8865.java:29)
+	at knot//net.minecraft.class_8865.execute(class_8865.java:13)
+	at knot//net.minecraft.class_8856.method_54405(class_8856.java:8)
+	at knot//net.minecraft.class_8847.method_54388$mixinextras$wrapped$8(class_8847.java:8)
+	at knot//net.minecraft.class_8847.mixinextras$bridge$method_54388$mixinextras$wrapped$8$9(class_8847.java)
+	at knot//net.minecraft.class_8847.wrapMethod$zlg000$fabric-entity-events-v1$onExecute(class_8847.java:549)
+	at knot//net.minecraft.class_8847.method_54388(class_8847.java)
+	at knot//net.minecraft.class_8854.method_54390(class_8854.java:106)
+	at knot//net.minecraft.class_2170.method_54313(class_2170.java:430)
+	at knot//net.minecraft.class_2170.method_9249(class_2170.java:362)
+	at knot//net.minecraft.class_3244.method_58590(class_3244.java:1568)
+	at knot//net.minecraft.class_3244.method_44356(class_3244.java:1556)
+	at knot//net.minecraft.class_3738.run(class_3738.java:18)
+	at knot//net.minecraft.class_1255.method_18859(class_1255.java:169)
+	at knot//net.minecraft.class_4093.method_18859(class_4093.java:23)
+	at knot//net.minecraft.server.MinecraftServer.method_24306(MinecraftServer.java:948)
+	at knot//net.minecraft.server.MinecraftServer.method_18859(MinecraftServer.java:191)
+	at knot//net.minecraft.class_1255.method_16075(class_1255.java:143)
+	at knot//net.minecraft.server.MinecraftServer.method_20415(MinecraftServer.java:930)
+	at knot//net.minecraft.server.MinecraftServer.method_16075(MinecraftServer.java:924)
+	at knot//net.minecraft.class_1255.method_18857(class_1255.java:152)
+	at knot//net.minecraft.server.MinecraftServer.method_18857(MinecraftServer.java:884)
+	at knot//net.minecraft.server.MinecraftServer.method_16208(MinecraftServer.java:895)
+	at knot//net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:777)
+	at knot//net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:301)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[17:29:53] [Server thread/WARN]: Could not lookup user whitelist entry for Iron_afk2
+com.mojang.authlib.yggdrasil.ProfileNotFoundException: Server did not find the requested profile
+	at knot//com.mojang.authlib.yggdrasil.YggdrasilGameProfileRepository.findProfilesByNames(YggdrasilGameProfileRepository.java:80)
+	at knot//net.minecraft.class_3321.method_14538(class_3321.java:55)
+	at knot//net.minecraft.class_3321.method_14546(class_3321.java:267)
+	at knot//carpet.patches.EntityPlayerMPFake.mixinextras$bridge$method_14546$33(EntityPlayerMPFake.java)
+	at knot//carpet.patches.EntityPlayerMPFake.wrapOperation$bdl000$gca$useOfflineUUID(EntityPlayerMPFake.java:1086)
+	at knot//carpet.patches.EntityPlayerMPFake.createFake(EntityPlayerMPFake.java:65)
+	at knot//carpet.commands.PlayerCommand.spawn(PlayerCommand.java:317)
+	at knot//com.mojang.brigadier.context.ContextChain.runExecutable$mixinextras$wrapped$10(ContextChain.java:73)
+	at knot//com.mojang.brigadier.context.ContextChain.mixinextras$bridge$runExecutable$mixinextras$wrapped$10$11(ContextChain.java)
+	at knot//com.mojang.brigadier.context.ContextChain.wrapMethod$zlh000$fabric-entity-events-v1$onRunExecutable(ContextChain.java:1057)
+	at knot//com.mojang.brigadier.context.ContextChain.runExecutable(ContextChain.java)
+	at knot//net.minecraft.class_8865.method_54416(class_8865.java:29)
+	at knot//net.minecraft.class_8865.execute(class_8865.java:13)
+	at knot//net.minecraft.class_8856.method_54405(class_8856.java:8)
+	at knot//net.minecraft.class_8847.method_54388$mixinextras$wrapped$8(class_8847.java:8)
+	at knot//net.minecraft.class_8847.mixinextras$bridge$method_54388$mixinextras$wrapped$8$9(class_8847.java)
+	at knot//net.minecraft.class_8847.wrapMethod$zlg000$fabric-entity-events-v1$onExecute(class_8847.java:549)
+	at knot//net.minecraft.class_8847.method_54388(class_8847.java)
+	at knot//net.minecraft.class_8854.method_54390(class_8854.java:106)
+	at knot//net.minecraft.class_2170.method_54313(class_2170.java:430)
+	at knot//net.minecraft.class_2170.method_9249(class_2170.java:362)
+	at knot//net.minecraft.class_3244.method_58590(class_3244.java:1568)
+	at knot//net.minecraft.class_3244.method_44356(class_3244.java:1556)
+	at knot//net.minecraft.class_3738.run(class_3738.java:18)
+	at knot//net.minecraft.class_1255.method_18859(class_1255.java:169)
+	at knot//net.minecraft.class_4093.method_18859(class_4093.java:23)
+	at knot//net.minecraft.server.MinecraftServer.method_24306(MinecraftServer.java:948)
+	at knot//net.minecraft.server.MinecraftServer.method_18859(MinecraftServer.java:191)
+	at knot//net.minecraft.class_1255.method_16075(class_1255.java:143)
+	at knot//net.minecraft.server.MinecraftServer.method_20415(MinecraftServer.java:930)
+	at knot//net.minecraft.server.MinecraftServer.method_16075(MinecraftServer.java:924)
+	at knot//net.minecraft.class_1255.method_18857(class_1255.java:152)
+	at knot//net.minecraft.server.MinecraftServer.method_18857(MinecraftServer.java:884)
+	at knot//net.minecraft.server.MinecraftServer.method_16208(MinecraftServer.java:895)
+	at knot//net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:777)
+	at knot//net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:301)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[17:29:53] [Server thread/INFO]: Iron_afk2[local] logged in with entity id 12977 at (158.69999998807907, 63.0, -440.30000001192093)
+[17:29:54] [Server thread/INFO]: Iron_afk2 joined the game
+[17:30:02] [Server thread/INFO]: Rule Real Player Inventory (openRealPlayerInventory) will now default to false
+[17:30:21] [Server thread/INFO]: Stopping the server
+[17:30:21] [Server thread/INFO]: Stopping server
+[17:30:21] [Server thread/INFO]: Saving players
+[17:30:21] [Server thread/INFO]: Saving worlds
+[17:30:21] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[17:30:21] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[17:30:21] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[17:30:21] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[17:30:21] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[17:30:21] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[17:30:21] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved

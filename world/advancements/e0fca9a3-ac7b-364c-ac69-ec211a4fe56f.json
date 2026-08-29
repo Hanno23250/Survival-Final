@@ -1,0 +1,15 @@
+{
+  "minecraft:nether/explore_nether": {
+    "criteria": {
+      "minecraft:soul_sand_valley": "2026-08-29 16:39:55 +0200"
+    },
+    "done": false
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-08-29 16:39:54 +0200"
+    },
+    "done": true
+  },
+  "DataVersion": 4671
+}

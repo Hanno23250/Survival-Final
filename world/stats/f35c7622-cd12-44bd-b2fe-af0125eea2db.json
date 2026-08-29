@@ -1,10 +1,19 @@
 {
   "stats": {
     "minecraft:custom": {
-      "minecraft:time_since_rest": 143777,
-      "minecraft:total_world_time": 143777,
-      "minecraft:play_time": 143777,
-      "minecraft:time_since_death": 143777
+      "minecraft:time_since_rest": 225905,
+      "minecraft:total_world_time": 383965,
+      "minecraft:leave_game": 7,
+      "minecraft:damage_taken": 279,
+      "minecraft:play_time": 383965,
+      "minecraft:deaths": 1,
+      "minecraft:time_since_death": 225905
+    },
+    "minecraft:killed_by": {
+      "minecraft:creeper": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:spruce_planks": 4
     }
   },
   "DataVersion": 4671
