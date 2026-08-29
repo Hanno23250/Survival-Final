@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "uuid": "f44204a2-7310-43c3-b60b-ee25773c28a2",
+    "name": "Oraphium",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]

@@ -1,22 +1,50 @@
 {
   "stats": {
-    "minecraft:crafted": {
-      "minecraft:bucket": 6,
-      "minecraft:iron_chestplate": 1
-    },
     "minecraft:killed_by": {
       "minecraft:player": 3
     },
-    "minecraft:killed": {
-      "minecraft:zombie": 1
-    },
-    "minecraft:picked_up": {
-      "minecraft:water_bucket": 2,
-      "minecraft:bucket": 5
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 48561,
+      "minecraft:leave_game": 33,
+      "minecraft:mob_kills": 1,
+      "minecraft:damage_taken": 28869,
+      "minecraft:open_shulker_box": 46,
+      "minecraft:damage_absorbed": 25,
+      "minecraft:time_since_death": 72671,
+      "minecraft:aviate_one_cm": 805570,
+      "minecraft:open_enderchest": 5,
+      "minecraft:sleep_in_bed": 1,
+      "minecraft:total_world_time": 868008,
+      "minecraft:swim_one_cm": 51249,
+      "minecraft:crouch_one_cm": 5292,
+      "minecraft:climb_one_cm": 307,
+      "minecraft:deaths": 5,
+      "minecraft:minecart_one_cm": 4308,
+      "minecraft:interact_with_crafting_table": 5,
+      "minecraft:walk_one_cm": 44872,
+      "minecraft:play_noteblock": 6,
+      "minecraft:walk_under_water_one_cm": 26507,
+      "minecraft:play_time": 868008,
+      "minecraft:damage_dealt": 196,
+      "minecraft:jump": 654,
+      "minecraft:drop": 14,
+      "minecraft:sprint_one_cm": 51051,
+      "minecraft:open_chest": 1,
+      "minecraft:fall_one_cm": 306527,
+      "minecraft:tune_noteblock": 12,
+      "minecraft:fly_one_cm": 187948,
+      "minecraft:walk_on_water_one_cm": 16790,
+      "minecraft:sneak_time": 1478
     },
     "minecraft:dropped": {
       "minecraft:water_bucket": 13,
       "minecraft:enchanted_golden_apple": 4
+    },
+    "minecraft:killed": {
+      "minecraft:zombie": 1
+    },
+    "minecraft:mined": {
+      "minecraft:birch_leaves": 2
     },
     "minecraft:used": {
       "minecraft:golden_apple": 6,
@@ -31,41 +59,13 @@
       "minecraft:air": 545,
       "minecraft:firework_rocket": 299
     },
-    "minecraft:custom": {
-      "minecraft:time_since_rest": 38383,
-      "minecraft:leave_game": 25,
-      "minecraft:mob_kills": 1,
-      "minecraft:damage_taken": 28869,
-      "minecraft:open_shulker_box": 46,
-      "minecraft:damage_absorbed": 25,
-      "minecraft:time_since_death": 62493,
-      "minecraft:aviate_one_cm": 805570,
-      "minecraft:open_enderchest": 5,
-      "minecraft:sleep_in_bed": 1,
-      "minecraft:total_world_time": 857830,
-      "minecraft:swim_one_cm": 51249,
-      "minecraft:crouch_one_cm": 5292,
-      "minecraft:climb_one_cm": 307,
-      "minecraft:deaths": 5,
-      "minecraft:minecart_one_cm": 4308,
-      "minecraft:interact_with_crafting_table": 5,
-      "minecraft:walk_one_cm": 44872,
-      "minecraft:play_noteblock": 6,
-      "minecraft:walk_under_water_one_cm": 26507,
-      "minecraft:play_time": 857830,
-      "minecraft:damage_dealt": 196,
-      "minecraft:jump": 654,
-      "minecraft:drop": 14,
-      "minecraft:sprint_one_cm": 51051,
-      "minecraft:open_chest": 1,
-      "minecraft:fall_one_cm": 306527,
-      "minecraft:tune_noteblock": 12,
-      "minecraft:fly_one_cm": 187948,
-      "minecraft:walk_on_water_one_cm": 16790,
-      "minecraft:sneak_time": 1478
+    "minecraft:crafted": {
+      "minecraft:bucket": 6,
+      "minecraft:iron_chestplate": 1
     },
-    "minecraft:mined": {
-      "minecraft:birch_leaves": 2
+    "minecraft:picked_up": {
+      "minecraft:water_bucket": 2,
+      "minecraft:bucket": 5
     }
   },
   "DataVersion": 4671

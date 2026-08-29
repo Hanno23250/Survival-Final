@@ -4780,5 +4780,17 @@
     },
     "done": true
   },
+  "minecraft:adventure/honey_block_slide": {
+    "criteria": {
+      "honey_block_slide": "2026-08-28 23:21:33 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/honey_bottle": {
+    "criteria": {
+      "has_honey_block": "2026-08-28 23:21:36 +0200"
+    },
+    "done": true
+  },
   "DataVersion": 4671
 }
