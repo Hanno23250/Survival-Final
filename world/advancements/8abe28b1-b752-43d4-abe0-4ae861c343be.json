@@ -794,6 +794,7 @@
       "minecraft:slime": "2026-08-02 18:42:08 +0200",
       "minecraft:phantom": "2026-08-03 18:35:13 +0200",
       "minecraft:zombified_piglin": "2026-08-03 19:39:29 +0200",
+      "minecraft:witch": "2026-08-29 23:53:10 +0200",
       "minecraft:wither_skeleton": "2026-08-25 20:07:18 +0200",
       "minecraft:ender_dragon": "2026-08-02 21:41:29 +0200",
       "minecraft:shulker": "2026-08-02 21:58:30 +0200",
@@ -4818,7 +4819,8 @@
   },
   "minecraft:husbandry/bred_all_animals": {
     "criteria": {
-      "minecraft:sheep": "2026-08-29 11:31:40 +0200"
+      "minecraft:sheep": "2026-08-29 11:31:40 +0200",
+      "minecraft:bee": "2026-08-29 19:08:15 +0200"
     },
     "done": false
   },
@@ -4855,6 +4857,90 @@
   "minecraft:recipes/food/cooked_chicken_from_smoking": {
     "criteria": {
       "has_chicken": "2026-08-29 15:08:57 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cherry_planks": {
+    "criteria": {
+      "has_log": "2026-08-29 18:38:17 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cherry_wood": {
+    "criteria": {
+      "has_log": "2026-08-29 18:38:17 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/yellow_dye_from_wildflowers": {
+    "criteria": {
+      "has_wildflowers": "2026-08-29 19:03:25 +0200"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/silk_touch_nest": {
+    "criteria": {
+      "silk_touch_nest": "2026-08-29 19:03:40 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/suspicious_stew_from_lily_of_the_valley": {
+    "criteria": {
+      "has_lily_of_the_valley": "2026-08-29 19:10:56 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/white_dye_from_lily_of_the_valley": {
+    "criteria": {
+      "has_lily_of_the_valley": "2026-08-29 19:10:56 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/yellow_dye_from_sunflower": {
+    "criteria": {
+      "has_sunflower": "2026-08-29 20:49:04 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/pink_bed": {
+    "criteria": {
+      "has_pink_wool": "2026-08-29 23:53:21 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/pink_carpet": {
+    "criteria": {
+      "has_pink_wool": "2026-08-29 23:53:21 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/pink_banner": {
+    "criteria": {
+      "has_pink_wool": "2026-08-29 23:53:21 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_stone_bricks_from_vine": {
+    "criteria": {
+      "has_vine": "2026-08-30 00:15:54 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_cobblestone_from_vine": {
+    "criteria": {
+      "has_vine": "2026-08-30 00:15:54 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/bordure_indented_banner_pattern": {
+    "criteria": {
+      "has_vines": "2026-08-30 00:15:54 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/packed_mud": {
+    "criteria": {
+      "has_mud": "2026-08-30 14:35:45 +0200"
     },
     "done": true
   },

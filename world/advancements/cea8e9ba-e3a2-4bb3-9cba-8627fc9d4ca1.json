@@ -19,6 +19,7 @@
       "minecraft:desert": "2026-08-26 18:08:19 +0200",
       "minecraft:frozen_river": "2026-08-24 21:27:23 +0200",
       "minecraft:windswept_forest": "2026-08-04 01:33:43 +0200",
+      "minecraft:deep_frozen_ocean": "2026-08-31 13:47:02 +0200",
       "minecraft:ocean": "2026-07-25 18:41:48 +0200",
       "minecraft:jungle": "2026-08-03 21:33:36 +0200",
       "minecraft:sunflower_plains": "2026-07-25 18:40:43 +0200",
@@ -34,6 +35,7 @@
       "minecraft:savanna_plateau": "2026-08-03 21:32:43 +0200",
       "minecraft:beach": "2026-07-25 18:39:32 +0200",
       "minecraft:dark_forest": "2026-08-03 02:50:07 +0200",
+      "minecraft:sparse_jungle": "2026-08-31 13:47:56 +0200",
       "minecraft:river": "2026-07-25 18:39:45 +0200",
       "minecraft:lukewarm_ocean": "2026-08-02 21:13:32 +0200",
       "minecraft:stony_shore": "2026-07-25 19:10:07 +0200",
@@ -1126,6 +1128,7 @@
       "minecraft:wither": "2026-08-25 21:33:54 +0200",
       "minecraft:slime": "2026-08-02 18:41:50 +0200",
       "minecraft:evoker": "2026-08-04 03:51:13 +0200",
+      "minecraft:phantom": "2026-08-31 13:38:32 +0200",
       "minecraft:zombified_piglin": "2026-08-02 03:10:39 +0200",
       "minecraft:witch": "2026-08-03 18:43:21 +0200",
       "minecraft:wither_skeleton": "2026-08-02 03:27:17 +0200",
@@ -1136,6 +1139,7 @@
       "minecraft:piglin": "2026-08-02 03:11:15 +0200",
       "minecraft:enderman": "2026-07-26 03:02:58 +0200",
       "minecraft:silverfish": "2026-08-02 19:35:46 +0200",
+      "minecraft:endermite": "2026-08-29 19:08:35 +0200",
       "minecraft:vex": "2026-08-04 03:51:17 +0200",
       "minecraft:zombie": "2026-07-25 18:55:04 +0200",
       "minecraft:drowned": "2026-08-03 02:13:34 +0200",
@@ -5538,6 +5542,162 @@
   "minecraft:recipes/redstone/crimson_fence_gate": {
     "criteria": {
       "has_planks": "2026-08-29 16:23:33 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/dye_gray_harness": {
+    "criteria": {
+      "has_needed_dye": "2026-08-29 18:34:01 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/dye_gray_bed": {
+    "criteria": {
+      "has_needed_dye": "2026-08-29 18:34:01 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/gray_candle": {
+    "criteria": {
+      "has_gray_dye": "2026-08-29 18:34:01 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/dye_gray_carpet": {
+    "criteria": {
+      "has_needed_dye": "2026-08-29 18:34:01 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/gray_bundle": {
+    "criteria": {
+      "has_gray_dye": "2026-08-29 18:34:01 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_gray_wool": {
+    "criteria": {
+      "has_needed_dye": "2026-08-29 18:34:01 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/gray_bed": {
+    "criteria": {
+      "has_gray_wool": "2026-08-29 18:34:02 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/gray_carpet": {
+    "criteria": {
+      "has_gray_wool": "2026-08-29 18:34:02 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/gray_banner": {
+    "criteria": {
+      "has_gray_wool": "2026-08-29 18:34:02 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_stone_bricks_from_vine": {
+    "criteria": {
+      "has_vine": "2026-08-30 00:35:18 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_cobblestone_from_vine": {
+    "criteria": {
+      "has_vine": "2026-08-30 00:35:18 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/bordure_indented_banner_pattern": {
+    "criteria": {
+      "has_vines": "2026-08-30 00:35:18 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/green_dye": {
+    "criteria": {
+      "has_cactus": "2026-08-30 12:55:29 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/pink_dye_from_cactus_flower": {
+    "criteria": {
+      "has_cactus_flower": "2026-08-30 13:02:02 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/suspicious_stew_from_oxeye_daisy": {
+    "criteria": {
+      "has_oxeye_daisy": "2026-08-30 13:49:35 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/flower_banner_pattern": {
+    "criteria": {
+      "has_oxeye_daisy": "2026-08-30 13:49:35 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/light_gray_dye_from_oxeye_daisy": {
+    "criteria": {
+      "has_oxeye_daisy": "2026-08-30 13:49:35 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/packed_mud": {
+    "criteria": {
+      "has_mud": "2026-08-30 14:07:34 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/suspicious_stew_from_allium": {
+    "criteria": {
+      "has_allium": "2026-08-30 14:51:38 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/magenta_dye_from_allium": {
+    "criteria": {
+      "has_allium": "2026-08-30 14:51:38 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/dye_light_blue_carpet": {
+    "criteria": {
+      "has_needed_dye": "2026-08-31 13:45:03 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/dye_light_blue_harness": {
+    "criteria": {
+      "has_needed_dye": "2026-08-31 13:45:03 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/dye_light_blue_bed": {
+    "criteria": {
+      "has_needed_dye": "2026-08-31 13:45:03 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_light_blue_wool": {
+    "criteria": {
+      "has_needed_dye": "2026-08-31 13:45:03 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/light_blue_candle": {
+    "criteria": {
+      "has_light_blue_dye": "2026-08-31 13:45:03 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/light_blue_bundle": {
+    "criteria": {
+      "has_light_blue_dye": "2026-08-31 13:45:03 +0200"
     },
     "done": true
   },

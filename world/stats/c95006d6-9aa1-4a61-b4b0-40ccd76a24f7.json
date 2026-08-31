@@ -1,16 +1,16 @@
 {
   "stats": {
     "minecraft:killed_by": {
-      "minecraft:player": 2
+      "minecraft:player": 3
     },
     "minecraft:custom": {
-      "minecraft:time_since_rest": 436268,
-      "minecraft:total_world_time": 454436,
-      "minecraft:leave_game": 9,
-      "minecraft:damage_taken": 440,
-      "minecraft:play_time": 454436,
-      "minecraft:deaths": 2,
-      "minecraft:time_since_death": 436268
+      "minecraft:time_since_rest": 1,
+      "minecraft:total_world_time": 454709,
+      "minecraft:leave_game": 10,
+      "minecraft:damage_taken": 702,
+      "minecraft:play_time": 454709,
+      "minecraft:deaths": 3,
+      "minecraft:time_since_death": 1
     }
   },
   "DataVersion": 4671

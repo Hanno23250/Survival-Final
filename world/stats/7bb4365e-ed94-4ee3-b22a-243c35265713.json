@@ -1,0 +1,30 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:pillager": 2392,
+      "minecraft:evoker": 517,
+      "minecraft:witch": 505,
+      "minecraft:vindicator": 1950
+    },
+    "minecraft:used": {
+      "minecraft:golden_sword": 75,
+      "minecraft:ominous_bottle": 148,
+      "minecraft:firework_rocket": 74
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 48570,
+      "minecraft:total_world_time": 48570,
+      "minecraft:mob_kills": 5364,
+      "minecraft:play_time": 48570,
+      "minecraft:raid_trigger": 73,
+      "minecraft:raid_win": 65,
+      "minecraft:time_since_death": 48570
+    },
+    "minecraft:picked_up": {
+      "minecraft:ominous_bottle": 74,
+      "minecraft:golden_sword": 74,
+      "minecraft:firework_rocket": 74
+    }
+  },
+  "DataVersion": 4671
+}
