@@ -3,22 +3,30 @@
     "minecraft:killed_by": {
       "minecraft:player": 18
     },
+    "minecraft:mined": {
+      "minecraft:obsidian": 29,
+      "minecraft:stone": 5964
+    },
+    "minecraft:killed": {
+      "minecraft:salmon": 1
+    },
     "minecraft:custom": {
-      "minecraft:time_since_rest": 10862,
-      "minecraft:walk_one_cm": 7479,
-      "minecraft:leave_game": 54,
+      "minecraft:time_since_rest": 10921,
+      "minecraft:walk_one_cm": 7530,
+      "minecraft:leave_game": 55,
       "minecraft:walk_under_water_one_cm": 93,
       "minecraft:mob_kills": 1,
       "minecraft:damage_taken": 4838,
-      "minecraft:play_time": 656537,
+      "minecraft:play_time": 656596,
       "minecraft:damage_dealt": 36,
-      "minecraft:jump": 64,
-      "minecraft:time_since_death": 9724,
+      "minecraft:jump": 66,
+      "minecraft:time_since_death": 9783,
       "minecraft:drop": 19,
-      "minecraft:sprint_one_cm": 17945,
+      "minecraft:sprint_one_cm": 18087,
       "minecraft:open_chest": 6,
-      "minecraft:total_world_time": 656537,
-      "minecraft:fly_one_cm": 273705,
+      "minecraft:fall_one_cm": 220,
+      "minecraft:total_world_time": 656596,
+      "minecraft:fly_one_cm": 274067,
       "minecraft:walk_on_water_one_cm": 2113,
       "minecraft:crouch_one_cm": 433,
       "minecraft:sneak_time": 741,
@@ -35,13 +43,6 @@
       "minecraft:oak_door": 1,
       "minecraft:bookshelf": 17,
       "minecraft:soul_sand": 7
-    },
-    "minecraft:killed": {
-      "minecraft:salmon": 1
-    },
-    "minecraft:mined": {
-      "minecraft:obsidian": 29,
-      "minecraft:stone": 5964
     },
     "minecraft:used": {
       "minecraft:stone": 1,
