@@ -1,35 +1,37 @@
 {
   "stats": {
-    "minecraft:killed_by": {
-      "minecraft:player": 18
-    },
-    "minecraft:mined": {
-      "minecraft:obsidian": 29,
-      "minecraft:stone": 5964
-    },
-    "minecraft:killed": {
-      "minecraft:salmon": 1
+    "minecraft:used": {
+      "minecraft:stone": 1,
+      "minecraft:repeating_command_block": 3,
+      "minecraft:redstone_block": 3,
+      "minecraft:diamond_pickaxe": 5964,
+      "minecraft:anvil": 1,
+      "minecraft:enchanted_golden_apple": 1,
+      "minecraft:netherite_pickaxe": 29,
+      "minecraft:command_block": 4,
+      "minecraft:dirt": 1
     },
     "minecraft:custom": {
-      "minecraft:time_since_rest": 10921,
-      "minecraft:walk_one_cm": 7530,
-      "minecraft:leave_game": 55,
+      "minecraft:time_since_rest": 23198,
+      "minecraft:walk_one_cm": 8577,
+      "minecraft:leave_game": 57,
       "minecraft:walk_under_water_one_cm": 93,
       "minecraft:mob_kills": 1,
       "minecraft:damage_taken": 4838,
-      "minecraft:play_time": 656596,
+      "minecraft:play_time": 668873,
       "minecraft:damage_dealt": 36,
-      "minecraft:jump": 66,
-      "minecraft:time_since_death": 9783,
+      "minecraft:jump": 89,
+      "minecraft:time_since_death": 22060,
       "minecraft:drop": 19,
-      "minecraft:sprint_one_cm": 18087,
+      "minecraft:sprint_one_cm": 20193,
       "minecraft:open_chest": 6,
-      "minecraft:fall_one_cm": 220,
-      "minecraft:total_world_time": 656596,
-      "minecraft:fly_one_cm": 274067,
+      "minecraft:fall_one_cm": 440,
+      "minecraft:total_world_time": 668873,
+      "minecraft:fly_one_cm": 286811,
+      "minecraft:interact_with_anvil": 1,
       "minecraft:walk_on_water_one_cm": 2113,
-      "minecraft:crouch_one_cm": 433,
-      "minecraft:sneak_time": 741,
+      "minecraft:crouch_one_cm": 639,
+      "minecraft:sneak_time": 898,
       "minecraft:deaths": 20
     },
     "minecraft:dropped": {
@@ -43,16 +45,6 @@
       "minecraft:oak_door": 1,
       "minecraft:bookshelf": 17,
       "minecraft:soul_sand": 7
-    },
-    "minecraft:used": {
-      "minecraft:stone": 1,
-      "minecraft:repeating_command_block": 3,
-      "minecraft:redstone_block": 3,
-      "minecraft:diamond_pickaxe": 5964,
-      "minecraft:enchanted_golden_apple": 1,
-      "minecraft:netherite_pickaxe": 29,
-      "minecraft:command_block": 4,
-      "minecraft:dirt": 1
     },
     "minecraft:picked_up": {
       "minecraft:soul_sand": 5,
@@ -70,6 +62,16 @@
       "minecraft:obsidian": 29,
       "minecraft:oak_door": 1,
       "minecraft:gunpowder": 321
+    },
+    "minecraft:killed": {
+      "minecraft:salmon": 1
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 18
+    },
+    "minecraft:mined": {
+      "minecraft:obsidian": 29,
+      "minecraft:stone": 5964
     }
   },
   "DataVersion": 4671

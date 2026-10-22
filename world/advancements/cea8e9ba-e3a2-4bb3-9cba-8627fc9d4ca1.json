@@ -7,34 +7,24 @@
   },
   "minecraft:adventure/adventuring_time": {
     "criteria": {
-      "minecraft:cold_ocean": "2026-08-02 22:25:39 +0200",
       "minecraft:snowy_slopes": "2026-08-03 00:59:35 +0200",
       "minecraft:old_growth_pine_taiga": "2026-08-03 02:49:56 +0200",
-      "minecraft:forest": "2026-07-25 17:37:08 +0200",
       "minecraft:taiga": "2026-08-03 01:05:51 +0200",
       "minecraft:deep_ocean": "2026-07-25 18:43:01 +0200",
-      "minecraft:lush_caves": "2026-08-24 19:01:27 +0200",
-      "minecraft:deep_cold_ocean": "2026-08-24 18:58:57 +0200",
-      "minecraft:frozen_ocean": "2026-08-24 21:27:21 +0200",
-      "minecraft:desert": "2026-08-26 18:08:19 +0200",
+      "minecraft:eroded_badlands": "2026-10-17 21:00:33 +0200",
       "minecraft:frozen_river": "2026-08-24 21:27:23 +0200",
-      "minecraft:windswept_forest": "2026-08-04 01:33:43 +0200",
-      "minecraft:deep_frozen_ocean": "2026-08-31 13:47:02 +0200",
-      "minecraft:ocean": "2026-07-25 18:41:48 +0200",
-      "minecraft:jungle": "2026-08-03 21:33:36 +0200",
       "minecraft:sunflower_plains": "2026-07-25 18:40:43 +0200",
       "minecraft:cherry_grove": "2026-07-25 19:10:59 +0200",
       "minecraft:birch_forest": "2026-08-03 01:06:05 +0200",
       "minecraft:windswept_hills": "2026-08-29 01:30:35 +0200",
-      "minecraft:old_growth_spruce_taiga": "2026-08-03 01:06:22 +0200",
-      "minecraft:snowy_beach": "2026-08-24 21:27:24 +0200",
       "minecraft:bamboo_jungle": "2026-08-24 21:32:25 +0200",
-      "minecraft:warm_ocean": "2026-08-26 18:22:22 +0200",
-      "minecraft:deep_lukewarm_ocean": "2026-08-02 21:13:18 +0200",
-      "minecraft:flower_forest": "2026-07-25 19:06:29 +0200",
+      "minecraft:wooded_badlands": "2026-10-17 20:59:07 +0200",
+      "minecraft:badlands": "2026-10-17 20:59:31 +0200",
       "minecraft:savanna_plateau": "2026-08-03 21:32:43 +0200",
       "minecraft:beach": "2026-07-25 18:39:32 +0200",
       "minecraft:dark_forest": "2026-08-03 02:50:07 +0200",
+      "minecraft:stony_peaks": "2026-10-17 20:56:31 +0200",
+      "minecraft:mangrove_swamp": "2026-10-17 21:01:59 +0200",
       "minecraft:sparse_jungle": "2026-08-31 13:47:56 +0200",
       "minecraft:river": "2026-07-25 18:39:45 +0200",
       "minecraft:lukewarm_ocean": "2026-08-02 21:13:32 +0200",
@@ -42,15 +32,33 @@
       "minecraft:snowy_plains": "2026-08-24 21:27:51 +0200",
       "minecraft:dripstone_caves": "2026-08-02 14:34:40 +0200",
       "minecraft:snowy_taiga": "2026-08-24 19:50:59 +0200",
+      "minecraft:grove": "2026-08-03 01:05:40 +0200",
+      "minecraft:swamp": "2026-10-17 18:48:45 +0200",
+      "minecraft:jagged_peaks": "2026-08-03 00:59:41 +0200",
+      "minecraft:cold_ocean": "2026-08-02 22:25:39 +0200",
+      "minecraft:forest": "2026-07-25 17:37:08 +0200",
+      "minecraft:lush_caves": "2026-08-24 19:01:27 +0200",
+      "minecraft:deep_cold_ocean": "2026-08-24 18:58:57 +0200",
+      "minecraft:frozen_ocean": "2026-08-24 21:27:21 +0200",
+      "minecraft:desert": "2026-08-26 18:08:19 +0200",
+      "minecraft:windswept_forest": "2026-08-04 01:33:43 +0200",
+      "minecraft:deep_frozen_ocean": "2026-08-31 13:47:02 +0200",
+      "minecraft:ocean": "2026-07-25 18:41:48 +0200",
+      "minecraft:jungle": "2026-08-03 21:33:36 +0200",
+      "minecraft:old_growth_spruce_taiga": "2026-08-03 01:06:22 +0200",
+      "minecraft:snowy_beach": "2026-08-24 21:27:24 +0200",
+      "minecraft:windswept_savanna": "2026-10-17 20:31:37 +0200",
+      "minecraft:warm_ocean": "2026-08-26 18:22:22 +0200",
+      "minecraft:deep_lukewarm_ocean": "2026-08-02 21:13:18 +0200",
+      "minecraft:flower_forest": "2026-07-25 19:06:29 +0200",
       "minecraft:frozen_peaks": "2026-08-03 02:51:31 +0200",
       "minecraft:old_growth_birch_forest": "2026-08-03 01:05:54 +0200",
       "minecraft:deep_dark": "2026-08-03 01:01:53 +0200",
-      "minecraft:grove": "2026-08-03 01:05:40 +0200",
       "minecraft:meadow": "2026-08-03 00:58:56 +0200",
       "minecraft:windswept_gravelly_hills": "2026-08-29 01:30:27 +0200",
       "minecraft:savanna": "2026-08-02 21:14:08 +0200",
       "minecraft:plains": "2026-07-25 18:35:34 +0200",
-      "minecraft:jagged_peaks": "2026-08-03 00:59:41 +0200"
+      "minecraft:pale_garden": "2026-10-17 20:40:11 +0200"
     },
     "done": false
   },
@@ -1139,6 +1147,7 @@
       "minecraft:piglin": "2026-08-02 03:11:15 +0200",
       "minecraft:enderman": "2026-07-26 03:02:58 +0200",
       "minecraft:silverfish": "2026-08-02 19:35:46 +0200",
+      "minecraft:stray": "2026-10-17 16:16:52 +0200",
       "minecraft:endermite": "2026-08-29 19:08:35 +0200",
       "minecraft:vex": "2026-08-04 03:51:17 +0200",
       "minecraft:zombie": "2026-07-25 18:55:04 +0200",
@@ -4171,6 +4180,7 @@
   },
   "minecraft:husbandry/bred_all_animals": {
     "criteria": {
+      "minecraft:horse": "2026-10-17 18:18:57 +0200",
       "minecraft:turtle": "2026-08-29 15:04:31 +0200",
       "minecraft:sheep": "2026-08-03 01:21:19 +0200"
     },
@@ -5698,6 +5708,162 @@
   "minecraft:recipes/tools/light_blue_bundle": {
     "criteria": {
       "has_light_blue_dye": "2026-08-31 13:45:03 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/magenta_stained_glass_pane": {
+    "criteria": {
+      "has_glass": "2026-10-17 11:54:58 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/spire_armor_trim_smithing_template": {
+    "criteria": {
+      "has_spire_armor_trim_smithing_template": "2026-10-17 11:57:57 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/spire_armor_trim_smithing_template_smithing_trim": {
+    "criteria": {
+      "has_smithing_trim_template": "2026-10-17 11:57:57 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/dye_light_gray_harness": {
+    "criteria": {
+      "has_needed_dye": "2026-10-17 14:23:44 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/dye_light_gray_bed": {
+    "criteria": {
+      "has_needed_dye": "2026-10-17 14:23:44 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/light_gray_bundle": {
+    "criteria": {
+      "has_light_gray_dye": "2026-10-17 14:23:44 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_light_gray_wool": {
+    "criteria": {
+      "has_needed_dye": "2026-10-17 14:23:44 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/dye_light_gray_carpet": {
+    "criteria": {
+      "has_needed_dye": "2026-10-17 14:23:44 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/light_gray_candle": {
+    "criteria": {
+      "has_light_gray_dye": "2026-10-17 14:23:44 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/salvage_sherd": {
+    "criteria": {
+      "has_sherd": "2026-10-17 16:55:58 +0200"
+    },
+    "done": false
+  },
+  "minecraft:recipes/building_blocks/nether_bricks": {
+    "criteria": {
+      "has_nether_brick": "2026-10-17 17:48:05 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/suspicious_stew_from_lily_of_the_valley": {
+    "criteria": {
+      "has_lily_of_the_valley": "2026-10-17 20:07:22 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/white_dye_from_lily_of_the_valley": {
+    "criteria": {
+      "has_lily_of_the_valley": "2026-10-17 20:07:22 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/resin_brick": {
+    "criteria": {
+      "has_resin_clump": "2026-10-17 20:40:35 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/resin_block": {
+    "criteria": {
+      "has_resin_clump": "2026-10-17 20:40:35 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/wild_armor_trim_smithing_template": {
+    "criteria": {
+      "has_wild_armor_trim_smithing_template": "2026-10-17 20:52:08 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/wild_armor_trim_smithing_template_smithing_trim": {
+    "criteria": {
+      "has_smithing_trim_template": "2026-10-17 20:52:08 +0200"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/place_dried_ghast_in_water": {
+    "criteria": {
+      "place_dried_ghast_in_water": "2026-10-17 22:17:39 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/yellow_bed": {
+    "criteria": {
+      "has_yellow_wool": "2026-10-17 23:02:20 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/yellow_banner": {
+    "criteria": {
+      "has_yellow_wool": "2026-10-17 23:02:20 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/yellow_carpet": {
+    "criteria": {
+      "has_yellow_wool": "2026-10-17 23:02:20 +0200"
+    },
+    "done": true
+  },
+  "better_ghast_harness:unlock_recipes": {
+    "criteria": {
+      "has_harness": "2026-10-17 23:35:20 +0200"
+    },
+    "done": true
+  },
+  "better_ghast_harness:tier_5": {
+    "criteria": {
+      "crafted_tier5": "2026-10-17 23:36:23 +0200"
+    },
+    "done": true
+  },
+  "better_ghast_harness:completionist": {
+    "criteria": {
+      "enchanted_t5": "2026-10-17 23:36:50 +0200"
+    },
+    "done": false
+  },
+  "better_ghast_harness:enchanted_harness": {
+    "criteria": {
+      "enchanted_harness": "2026-10-17 23:36:50 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/spear_many_mobs": {
+    "criteria": {
+      "spear_many_mobs": "2026-10-18 17:55:49 +0200"
     },
     "done": true
   },

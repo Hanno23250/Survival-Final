@@ -1,0 +1,9 @@
+{
+  "base_speed": 0.05,
+  "speed_multiplier": {
+    "level_1": 1.5,
+    "level_2": 2.0,
+    "level_3": 3.0
+  },
+  "check_interval": 20
+}

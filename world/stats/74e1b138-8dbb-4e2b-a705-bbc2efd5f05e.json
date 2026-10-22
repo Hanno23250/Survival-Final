@@ -1,30 +1,37 @@
 {
   "stats": {
+    "minecraft:mined": {
+      "minecraft:birch_leaves": 2
+    },
+    "minecraft:dropped": {
+      "minecraft:water_bucket": 13,
+      "minecraft:enchanted_golden_apple": 4
+    },
     "minecraft:custom": {
-      "minecraft:time_since_rest": 1,
-      "minecraft:leave_game": 55,
+      "minecraft:time_since_rest": 0,
+      "minecraft:leave_game": 56,
       "minecraft:mob_kills": 2952,
-      "minecraft:damage_taken": 30550,
+      "minecraft:damage_taken": 30850,
       "minecraft:open_shulker_box": 46,
       "minecraft:damage_absorbed": 185,
-      "minecraft:time_since_death": 1,
+      "minecraft:time_since_death": 0,
       "minecraft:aviate_one_cm": 805570,
       "minecraft:open_enderchest": 5,
       "minecraft:interact_with_furnace": 9,
       "minecraft:sleep_in_bed": 1,
-      "minecraft:total_world_time": 1621408,
+      "minecraft:total_world_time": 1621590,
       "minecraft:swim_one_cm": 51249,
       "minecraft:crouch_one_cm": 5292,
       "minecraft:climb_one_cm": 307,
-      "minecraft:deaths": 10,
+      "minecraft:deaths": 11,
       "minecraft:raid_win": 33,
       "minecraft:minecart_one_cm": 4308,
-      "minecraft:damage_resisted": 746,
+      "minecraft:damage_resisted": 946,
       "minecraft:interact_with_crafting_table": 5,
       "minecraft:walk_one_cm": 44872,
       "minecraft:play_noteblock": 6,
       "minecraft:walk_under_water_one_cm": 26507,
-      "minecraft:play_time": 1621408,
+      "minecraft:play_time": 1621590,
       "minecraft:damage_dealt": 196,
       "minecraft:jump": 681,
       "minecraft:drop": 14,
@@ -37,12 +44,8 @@
       "minecraft:sneak_time": 1728,
       "minecraft:raid_trigger": 42
     },
-    "minecraft:dropped": {
-      "minecraft:water_bucket": 13,
-      "minecraft:enchanted_golden_apple": 4
-    },
-    "minecraft:mined": {
-      "minecraft:birch_leaves": 2
+    "minecraft:killed_by": {
+      "minecraft:player": 9
     },
     "minecraft:picked_up": {
       "minecraft:ominous_bottle": 80,
@@ -52,17 +55,6 @@
       "minecraft:bucket": 5,
       "minecraft:gold_nugget": 128,
       "minecraft:rotten_flesh": 29
-    },
-    "minecraft:killed": {
-      "minecraft:zombie": 1,
-      "minecraft:pillager": 1321,
-      "minecraft:evoker": 281,
-      "minecraft:witch": 281,
-      "minecraft:vindicator": 1068
-    },
-    "minecraft:crafted": {
-      "minecraft:bucket": 6,
-      "minecraft:iron_chestplate": 1
     },
     "minecraft:used": {
       "minecraft:ominous_bottle": 87,
@@ -79,8 +71,16 @@
       "minecraft:netherite_spear": 15,
       "minecraft:air": 545
     },
-    "minecraft:killed_by": {
-      "minecraft:player": 8
+    "minecraft:killed": {
+      "minecraft:zombie": 1,
+      "minecraft:pillager": 1321,
+      "minecraft:evoker": 281,
+      "minecraft:witch": 281,
+      "minecraft:vindicator": 1068
+    },
+    "minecraft:crafted": {
+      "minecraft:bucket": 6,
+      "minecraft:iron_chestplate": 1
     }
   },
   "DataVersion": 4671
