@@ -5410,5 +5410,11 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/grindstone": {
+    "criteria": {
+      "has_stone_slab": "2026-10-26 22:02:00 +0100"
+    },
+    "done": true
+  },
   "DataVersion": 4671
 }
