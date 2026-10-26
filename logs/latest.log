@@ -813,3 +813,31 @@
 [22:29:42] [Server thread/INFO]: Time elapsed: 1078 ms
 [22:29:42] [Server thread/INFO]: Done (1.811s)! For help, type "help"
 [22:29:43] [Server thread/INFO]: [Not Secure] [Server] SquidServers Setup Complete
+[22:30:42] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[22:31:05] [User Authenticator #1/INFO]: UUID of player Hanno23250 is cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1
+[22:31:06] [Server thread/INFO]: Hanno23250[/127.42.14.207:35537] logged in with entity id 29 at (219.95585632750863, 88.83522380848845, -183.099741736832)
+[22:31:06] [Server thread/INFO]: Hanno23250 joined the game
+[22:31:18] [Server thread/INFO]: Stopping the server
+[22:31:18] [Server thread/INFO]: Starting shutdown process...
+[22:31:18] [Server thread/INFO]: Closing storage...
+[22:31:18] [Server thread/INFO]: Goodbye!
+[22:31:18] [Server thread/INFO]: Stopping server
+[22:31:18] [Server thread/INFO]: Saving players
+[22:31:18] [Server thread/INFO]: Hanno23250 lost connection: Server closed
+[22:31:18] [Server thread/INFO]: Hanno23250 left the game
+[22:31:18] [Server thread/INFO]: Saving worlds
+[22:31:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[22:31:19] [spark-monitoring-2-thread-1/INFO]: [STDERR]: Uncaught exception thrown in thread spark-monitoring-2-thread-1
+[22:31:19] [spark-monitoring-2-thread-1/INFO]: [STDERR]: java.util.concurrent.CancellationException
+[22:31:19] [spark-monitoring-2-thread-1/INFO]: [STDERR]: 	at java.base/java.util.concurrent.FutureTask.report(FutureTask.java:121)
+[22:31:19] [spark-monitoring-2-thread-1/INFO]: [STDERR]: 	at java.base/java.util.concurrent.FutureTask.get(FutureTask.java:191)
+[22:31:19] [spark-monitoring-2-thread-1/INFO]: [STDERR]: 	at knot//me.lucko.spark.common.util.SparkScheduledThreadPoolExecutor.afterExecute(SparkScheduledThreadPoolExecutor.java:48)
+[22:31:19] [spark-monitoring-2-thread-1/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+[22:31:19] [spark-monitoring-2-thread-1/INFO]: [STDERR]: 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+[22:31:19] [spark-monitoring-2-thread-1/INFO]: [STDERR]: 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[22:31:19] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[22:31:19] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[22:31:19] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[22:31:19] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[22:31:19] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[22:31:19] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
