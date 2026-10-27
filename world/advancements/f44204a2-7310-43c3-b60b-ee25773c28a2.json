@@ -9,6 +9,7 @@
     "criteria": {
       "minecraft:cold_ocean": "2026-08-28 22:12:42 +0200",
       "minecraft:forest": "2026-08-28 22:02:12 +0200",
+      "minecraft:deep_frozen_ocean": "2026-10-27 21:02:12 +0100",
       "minecraft:ocean": "2026-08-28 22:14:38 +0200",
       "minecraft:deep_ocean": "2026-08-03 14:27:45 +0200",
       "minecraft:cherry_grove": "2026-08-03 01:25:45 +0200",
@@ -403,6 +404,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/copper_nugget_from_blasting": {
+    "criteria": {
+      "has_copper_chestplate": "2026-10-17 22:07:29 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/blue_dye": {
     "criteria": {
       "has_lapis_lazuli": "2026-10-17 22:07:53 +0200"
@@ -412,12 +419,6 @@
   "minecraft:recipes/building_blocks/lapis_block": {
     "criteria": {
       "has_lapis_lazuli": "2026-10-17 22:07:53 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/copper_nugget_from_blasting": {
-    "criteria": {
-      "has_copper_chestplate": "2026-10-17 22:07:29 +0200"
     },
     "done": true
   },

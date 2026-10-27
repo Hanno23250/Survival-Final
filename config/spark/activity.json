@@ -1,6 +1,42 @@
 [
   {
     "user": {
+      "type": "other",
+      "name": "Server"
+    },
+    "time": 1793132498072,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/frqiljIdNr"
+    }
+  },
+  {
+    "user": {
+      "type": "other",
+      "name": "Server"
+    },
+    "time": 1793131609449,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/q8Tt1z7jod"
+    }
+  },
+  {
+    "user": {
+      "type": "other",
+      "name": "Server"
+    },
+    "time": 1793129483564,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/4UehTm0C6l"
+    }
+  },
+  {
+    "user": {
       "type": "player",
       "name": "Hanno23250",
       "uniqueId": "cea8e9ba-e3a2-4bb3-9cba-8627fc9d4ca1"
