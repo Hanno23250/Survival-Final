@@ -4829,6 +4829,7 @@
   "minecraft:husbandry/bred_all_animals": {
     "criteria": {
       "minecraft:horse": "2026-10-17 17:57:22 +0200",
+      "minecraft:turtle": "2026-10-27 10:52:18 +0100",
       "minecraft:sheep": "2026-08-29 11:31:40 +0200",
       "minecraft:bee": "2026-08-29 19:08:15 +0200"
     },
@@ -5413,6 +5414,12 @@
   "minecraft:recipes/decorations/grindstone": {
     "criteria": {
       "has_stone_slab": "2026-10-26 22:02:00 +0100"
+    },
+    "done": true
+  },
+  "minecraft:nether/distract_piglin": {
+    "criteria": {
+      "distract_piglin": "2026-10-27 11:28:08 +0100"
     },
     "done": true
   },
