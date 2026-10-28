@@ -1,21 +1,23 @@
 {
   "stats": {
-    "minecraft:picked_up": {
-      "minecraft:cactus_flower": 4,
-      "minecraft:cactus": 265
-    },
     "minecraft:killed_by": {
-      "minecraft:player": 3
+      "minecraft:player": 8
+    },
+    "minecraft:picked_up": {
+      "minecraft:cactus_flower": 44,
+      "minecraft:stick": 144,
+      "minecraft:spruce_fence": 344,
+      "minecraft:cactus": 3244
     },
     "minecraft:custom": {
       "minecraft:damage_resisted": 156,
-      "minecraft:time_since_rest": 8746,
-      "minecraft:total_world_time": 99250,
-      "minecraft:leave_game": 5,
-      "minecraft:damage_taken": 872,
-      "minecraft:play_time": 99250,
-      "minecraft:deaths": 3,
-      "minecraft:time_since_death": 8746
+      "minecraft:time_since_rest": 1,
+      "minecraft:total_world_time": 301866,
+      "minecraft:leave_game": 10,
+      "minecraft:damage_taken": 2198,
+      "minecraft:play_time": 301866,
+      "minecraft:deaths": 8,
+      "minecraft:time_since_death": 1
     }
   },
   "DataVersion": 4671
