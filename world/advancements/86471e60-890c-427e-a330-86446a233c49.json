@@ -7,6 +7,7 @@
   },
   "minecraft:adventure/adventuring_time": {
     "criteria": {
+      "minecraft:ocean": "2026-10-28 16:06:15 +0100",
       "minecraft:plains": "2026-10-25 20:13:34 +0100"
     },
     "done": false
@@ -14,6 +15,18 @@
   "minecraft:adventure/root": {
     "criteria": {
       "killed_by_something": "2026-10-25 20:18:56 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/green_dye": {
+    "criteria": {
+      "has_cactus": "2026-10-28 16:15:13 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/pink_dye_from_cactus_flower": {
+    "criteria": {
+      "has_cactus_flower": "2026-10-28 17:01:28 +0100"
     },
     "done": true
   },
